@@ -1,16 +1,16 @@
 {
  "as_of": "2026-11-30",
- "generated_at": "2026-11-30T13:52:01+00:00",
+ "generated_at": "2026-11-30T21:52:36+00:00",
  "verdict": "No panic, no bottom to call",
  "count": 2,
  "total": 5,
  "backtested": false,
  "drawdown": {
-  "pct": -6.5166,
+  "pct": -5.9262,
   "peak_date": "2026-10-06",
   "in_drawdown": false,
   "threshold_pct": -10.0,
-  "data_date": "2026-11-27"
+  "data_date": "2026-11-30"
  },
  "base_verdict": "No panic, no bottom to call",
  "catalyst": {
@@ -24,7 +24,7 @@
   "trading_days_since": 5,
   "window_trading_days": 30,
   "watch": {
-   "note": "Headlines report that Jensen Huang has returned as Nvidia CEO, with the stock reported to have jumped 32% following the reinstatement.",
+   "note": "Headlines report that Jensen Huang was reinstated as Nvidia CEO and is testifying before Congress this week, with Nvidia weighing board changes.",
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-30",
    "days_since_seen": 0
@@ -34,65 +34,59 @@
  "override": {
   "capped": false,
   "reasons": [],
-  "hy_level": 3.77,
-  "hy_change": 1.12,
-  "data_date": "2026-11-26"
+  "hy_level": 3.68,
+  "hy_change": 1.03,
+  "data_date": "2026-11-27"
  },
  "digest": {
-  "summary": "The S&P 500 is 6.5% below its one-year high, and headlines describe a strong late-November rebound, with the S&P 500 up 5.6% in the holiday-shortened week and Friday's rally lifting Nvidia. Much of the attention is on Nvidia, where reports say Jensen Huang has returned as CEO and the stock jumped, and on Congressional scrutiny of him this week. Headlines also cover AI-related selloffs at neocloud providers, which face possible Nasdaq-100 removal, and a Nasdaq-100 reconstitution. The headlines do not directly state a Fed policy stance.",
+  "summary": "US stocks were under pressure over the past month, with the S&P 500 about 5.9% below its one-year high. Headlines point to AI and chip worries, including reports that November was the worst month for tech stocks since 2008 as concerns about the sustainability of the AI boom weighed on investors. Nvidia shares fell after reports tied to CEO Jensen Huang's return and congressional scrutiny of chip exports to China. Communication services, the leading sector, was reported to be holding up, with cybersecurity and Alphabet gains cited in the headlines.",
   "fed_tone": "unclear",
-  "fed_note": "Headlines point to a focus on labor market data to evaluate the Fed's policy path, but do not state a clear Fed direction.",
-  "sector_note": "The headlines do not say why the leading communication services sector is holding up.",
+  "fed_note": "The Fed headlines are routine releases (consumer credit thresholds, discount rate minutes, and October FOMC minutes) and do not state a clear direction for policy.",
+  "sector_note": "The headlines say cybersecurity stocks surged and chip names extended a rebound, but they do not explain the communication services sector's strength beyond Alphabet's gain and Netflix news.",
   "systemic_flag": false,
   "systemic_event": "",
   "huang_return_reported": true,
-  "huang_note": "Headlines report that Jensen Huang has returned as Nvidia CEO, with the stock reported to have jumped 32% following the reinstatement.",
+  "huang_note": "Headlines report that Jensen Huang was reinstated as Nvidia CEO and is testifying before Congress this week, with Nvidia weighing board changes.",
   "sources": [
    {
-    "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
-    "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+    "title": "Wall Street tech stocks suffer worst November in 18 years",
+    "url": "https://finnhub.io/api/news?id=6886d541850fae4f8b05ec7e2889fa94e888064396e7df3a089f403a90c9e9c3",
+    "source": "Yahoo",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Stock Market Today: Dow Rises, Alphabet Surges As AI Trade Heats Up; These Plays Offers Entries (Live Coverage)",
+    "url": "https://finnhub.io/api/news?id=ca9fb641621bc7ffc08b239cbc0f0fe85dd4c22d72a16f5980404a5c078dffd8",
+    "source": "Yahoo",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Nvidia Stocks Slip 1.28% as Huang Faces Capitol Hill Week and GTC DC Opens",
+    "url": "https://finnhub.io/api/news?id=5829f14924c55b31e5a77e22d87339046a01eb2a117fe7847fe759ae78a613da",
+    "source": "Yahoo",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Nvidia Weighs Sweeping Board Shake-Up Following Jensen Huang\u2019s Reinstatement: Report",
+    "url": "https://finnhub.io/api/news?id=44fe732a3cfcc41e6c357d5613769989151c7c39b514d4d40ec765e219366121",
+    "source": "Yahoo",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "What lawmakers say they'll ask Jensen Huang during his appearances this week",
+    "url": "https://finnhub.io/api/news?id=b92bc7115ebe41023763ebe6cf42b598281769f2e066ac76e40fa6c75e1b0902",
+    "source": "Yahoo",
+    "date": "2026-11-30"
+   },
+   {
+    "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+    "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
     "source": "CNBC",
-    "date": "2026-11-29"
-   },
-   {
-    "title": "4 big things we're watching in the stock market in the week ahead",
-    "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-    "source": "CNBC",
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week",
-    "url": "https://finnhub.io/api/news?id=18486bd34d5e4efd1174dbe6284ee147cc03a9f0ef7d65739c0bdb2b943203cd",
-    "source": "Yahoo",
     "date": "2026-11-30"
    },
    {
-    "title": "US Equity Investors to Focus on Labor Market This Week To Map Fed's Policy Path Amid Nvidia CEO's Congressional Testimony",
-    "url": "https://finnhub.io/api/news?id=9510cbf7b77c23e0d925af2830d95c845cf1387882b3e60c7688aae41a7dc025",
-    "source": "Yahoo",
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Futures rise amid renewed AI optimism; Huang saga in focus - what\u2019s moving markets",
-    "url": "https://finnhub.io/api/news?id=e1e3a6ed1eb78eb604a7a2b819ffa8a35183fba43ee10d69b3e23d8e1de7125f",
-    "source": "Yahoo",
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Nebius, CoreWeave Risk Nasdaq-100 Removal After AI Selloff",
-    "url": "https://finnhub.io/api/news?id=62d9725b80ae5c4f2e6a5e1a7a135d8e354f15fa3680082a19a448485de6e05c",
-    "source": "Yahoo",
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Jensen Huang Returns to Nvidia and the Stock Jumps 32%. Here's Why I'm Still Not Buying.",
-    "url": "https://finnhub.io/api/news?id=d0681190e8dfe03740f35912b6d2628862b2d564a4a3ae214117e9bbfa8b5696",
-    "source": "Yahoo",
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street",
-    "url": "https://finnhub.io/api/news?id=8a5881c8d9e4db71354da1913853b5d46c8e44fe9f96c13888d93d5816cf81d8",
+    "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+    "url": "https://finnhub.io/api/news?id=0718a72ec28b3bd1831e7d4e95e7cd74dd8bd58344d4f43eff86d89682b49d18",
     "source": "Yahoo",
     "date": "2026-11-30"
    }
@@ -103,7 +97,7 @@
    "key": "vix",
    "name": "VIX above 30",
    "met": true,
-   "value": "23.9",
+   "value": "22.0",
    "threshold": "closed above 30 in the last 10 trading days",
    "data_date": "2026-11-30",
    "detail": "10-day peak 35.9 on 2026-11-20",
@@ -613,7 +607,7 @@
      ],
      [
       "2026-11-30",
-      23.92
+      21.96
      ]
     ],
     "threshold": 30.0
@@ -623,18 +617,14 @@
    "key": "fed",
    "name": "Fed not signaling hikes",
    "met": false,
-   "value": "+0.61 pts",
+   "value": "+0.69 pts",
    "threshold": "2y yield minus Fed upper target <= +0.10 pts, no hike in 56 days",
-   "data_date": "2026-11-25",
-   "detail": "2y 4.61%, Fed upper target 4.00%",
+   "data_date": "2026-11-27",
+   "detail": "2y 4.69%, Fed upper target 4.00%",
    "stale": false,
    "spark": {
     "label": "2-year yield minus Fed target, pts",
     "points": [
-     [
-      "2026-05-27",
-      0.25
-     ],
      [
       "2026-05-28",
       0.24
@@ -1134,6 +1124,10 @@
      [
       "2026-11-25",
       0.61
+     ],
+     [
+      "2026-11-27",
+      0.69
      ]
     ],
     "threshold": 0.1
@@ -1143,10 +1137,10 @@
    "key": "margin",
    "name": "Margin debt deleveraging",
    "met": false,
-   "value": "-3.6% margin debt, -23.2% fund futures",
+   "value": "-3.6% margin debt, -21.7% fund futures",
    "threshold": "margin debt 10% or more below its 12-month high",
    "data_date": "2026-10-31",
-   "detail": "FINRA: $1.448T in October 2026; CFTC: leveraged funds, 4-week average to Nov 17, 2026 (shown for reference, does not count yet)",
+   "detail": "FINRA: $1.448T in October 2026; CFTC: leveraged funds, 4-week average to Nov 24, 2026 (shown for reference, does not count yet)",
    "stale": false,
    "spark": {
     "label": "Margin debt vs its 12-month high, %",
@@ -1253,10 +1247,6 @@
      {
       "label": "Leveraged funds' S&P 500 futures vs 26-week high, %",
       "points": [
-       [
-        "2025-11-25",
-        0.0
-       ],
        [
         "2025-12-02",
         0.0
@@ -1460,6 +1450,10 @@
        [
         "2026-11-17",
         -23.2139
+       ],
+       [
+        "2026-11-24",
+        -21.7321
        ]
       ],
       "threshold": -15.0
@@ -1471,18 +1465,14 @@
    "key": "sector",
    "name": "A clear leading sector",
    "met": false,
-   "value": "XLC +11.2 pts vs SPY",
+   "value": "XLC +11.5 pts vs SPY",
    "threshold": "top sector beats SPY by 5+ pts over 20 days, top on 10 of the last 15 days",
-   "data_date": "2026-11-27",
-   "detail": "XLC was the top sector on 1 of the last 15 trading days",
+   "data_date": "2026-11-30",
+   "detail": "XLC was the top sector on 2 of the last 15 trading days",
    "stale": false,
    "spark": {
     "label": "XLC return minus SPY over 20 days, pts",
     "points": [
-     [
-      "2026-05-28",
-      -4.8636
-     ],
      [
       "2026-05-29",
       -5.8544
@@ -1982,6 +1972,10 @@
      [
       "2026-11-27",
       11.2133
+     ],
+     [
+      "2026-11-30",
+      11.5269
      ]
     ],
     "threshold": 5.0
@@ -2009,11 +2003,6 @@
   }
  ],
  "market": [
-  [
-   "2024-10-31",
-   555.81,
-   0.0
-  ],
   [
    "2024-11-01",
    558.16,
@@ -2401,7 +2390,7 @@
   ],
   [
    "2025-02-26",
-   583.09,
+   583.08,
    -3.0
   ],
   [
@@ -4608,89 +4597,107 @@
    "2026-11-27",
    728.32,
    -6.52
+  ],
+  [
+   "2026-11-30",
+   732.92,
+   -5.93
   ]
  ],
  "errors": {},
- "session": "before_open",
+ "session": "after_close",
  "news_scores": {
   "as_of": "2026-11-30",
   "window_days": 20,
   "macro": {
    "name": "Market overall",
-   "score": 2.87,
+   "score": 2.15,
    "tone": "positive",
-   "stories": 193,
+   "stories": 197,
    "reactions": {
-    "confirmed": 34,
-    "faded": 8,
+    "confirmed": 53,
+    "faded": 21,
     "muted": 62,
-    "pending": 89
+    "pending": 61
    },
    "top": [
     {
      "kind": "report",
-     "title": "Coherent Corp. (COHR) Pulls Off a Jaw-Dropping Comeback",
-     "url": "https://finnhub.io/api/news?id=707f218e1ae16edd54da546ba318fdc9eaaebd435fe7bedccb0489a90cb40fa7",
+     "title": "Sector Update: Energy Stocks Rise Monday Afternoon",
+     "url": "https://finnhub.io/api/news?id=5a30db622acf3d8ebd6b11f635d1e76d08491cb84dc681b67d8bcf8b3758ff2b",
      "source": "Yahoo",
-     "published": "2026-11-28T06:21+00:00",
+     "published": "2026-11-30T18:44+00:00",
      "headlines": 1,
      "direction": "positive",
-     "channel": "growth",
+     "channel": "other",
      "points": 1.0,
+     "reaction": "confirmed",
+     "change": 0.63
+    },
+    {
+     "kind": "report",
+     "title": "What Is Going on With Taiwan Semiconductor Stock on Friday?",
+     "url": "https://finnhub.io/api/news?id=8ca80a354288651f4f0c7607f2336ace40b3b1492568c462543cbf2a66372c58",
+     "source": "Benzinga",
+     "published": "2026-11-27T09:01+00:00",
+     "headlines": 1,
+     "direction": "positive",
+     "channel": "earnings",
+     "points": 0.79,
      "reaction": "pending",
      "change": null
     },
     {
      "kind": "report",
-     "title": "Stock Market Today: Bargain Hunters Hand Wall Street Its Best Week Since April 2025, but Nvidia (NVDA) Can't Shake Its China Problem",
-     "url": "https://finnhub.io/api/news?id=4dbe78bda26e92e01ea44e4a63110d32ac6801d7483488faf6436b3354bda222",
-     "source": "ChartMill",
-     "published": "2026-11-30T08:19+00:00",
+     "title": "How Record Backlog Will Impact Caterpillar Stock Investors",
+     "url": "https://finnhub.io/api/news?id=26ccac3f82aea897e0937f474da6c20802495002efa6f87cc46cb4924f2233f1",
+     "source": "Yahoo",
+     "published": "2026-11-27T17:11+00:00",
      "headlines": 1,
      "direction": "positive",
      "channel": "growth",
-     "points": 1.0,
-     "reaction": "pending",
-     "change": null
-    },
-    {
-     "kind": "report",
-     "title": "Meta Avoids EU Fine With Plan to Simplify User Complaint Process",
-     "url": "https://finnhub.io/api/news?id=ba60fb1b81062c1f5318732c5abc8e92fef2ed28d9dc068f7e5b89833a49ac10",
-     "source": "Yahoo",
-     "published": "2026-11-30T11:03+00:00",
-     "headlines": 1,
-     "direction": "positive",
-     "channel": "policy",
-     "points": 1.0,
+     "points": 0.79,
      "reaction": "pending",
      "change": null
     }
    ],
    "channels": {
-    "growth": 18.11,
-    "geopolitics": -11.56,
-    "earnings": 3.93,
-    "policy": -2.46,
-    "credit": -1.8,
-    "rates": -1.44,
-    "other": -1.24,
-    "inflation": -0.67
+    "growth": 15.39,
+    "geopolitics": -12.5,
+    "earnings": 5.24,
+    "policy": -2.71,
+    "credit": -1.48,
+    "rates": -1.38,
+    "inflation": -0.67,
+    "other": 0.26
    }
   },
   "lines": {
    "XLK": {
     "name": "Technology",
-    "score": -2.41,
-    "tone": "negative",
-    "stories": 130,
+    "score": -5.35,
+    "tone": "strongly negative",
+    "stories": 131,
     "reactions": {
      "confirmed": 56,
      "faded": 17,
-     "muted": 0,
-     "pending": 57
+     "muted": 21,
+     "pending": 37
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "Wall Street tech stocks suffer worst November in 18 years",
+      "url": "https://finnhub.io/api/news?id=6886d541850fae4f8b05ec7e2889fa94e888064396e7df3a089f403a90c9e9c3",
+      "source": "Yahoo",
+      "published": "2026-11-30T20:42+00:00",
+      "headlines": 1,
+      "direction": "negative",
+      "strength": 2,
+      "points": -2.0,
+      "reaction": "muted",
+      "change": 0.43
+     },
      {
       "kind": "report",
       "title": "Taiwan shares tumble 4.8% as AI chip stocks slump",
@@ -4716,34 +4723,21 @@
       "points": -1.26,
       "reaction": "pending",
       "change": null
-     },
-     {
-      "kind": "report",
-      "title": "S&P puts NVIDIA on CreditWatch over governance concerns",
-      "url": "https://finnhub.io/api/news?id=fedb1048ba81036332171ebeadd7997e0f975f25fa3865d9031463308bd55bff",
-      "source": "Yahoo",
-      "published": "2026-11-25T19:26+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -1.0,
-      "reaction": "confirmed",
-      "change": -0.54
      }
     ],
-    "excess_pct": -9.81,
+    "excess_pct": -6.82,
     "divergence": null
    },
    "XLF": {
     "name": "Financials",
-    "score": -0.78,
+    "score": -1.03,
     "tone": "mixed or quiet",
-    "stories": 25,
+    "stories": 24,
     "reactions": {
-     "confirmed": 5,
-     "faded": 7,
+     "confirmed": 6,
+     "faded": 8,
      "muted": 3,
-     "pending": 10
+     "pending": 7
     },
     "top": [
      {
@@ -4761,16 +4755,16 @@
      },
      {
       "kind": "report",
-      "title": "Brazil police arrest former Banco Master CEO, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGpuamo3SW5sUWdGT3lmMndWbDlaaDRTazVhbF9ZcGh3MUc4b0h2dnpqMWV3U0RySklGdkptQ25yRC1zcDhpT2V0UGxaQmU5SGd2SVc1T0FsWWZxUjZhNTZZMU04NXo5UVhLWi1YUkVkTTZIRUhya1VKcC1wOTJpb19RRlhPX3dfaXdySVJOdkt0aHlDcEhuWloxckZrLXdISDktVjN0WFZMamxNOGc?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-29T01:06+00:00",
+      "title": "JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement",
+      "url": "https://finnhub.io/api/news?id=acc8f1f0f71629dacd506a025c691901a724db3aaace1ae3912982dd38891ff0",
+      "source": "Yahoo",
+      "published": "2026-11-30T18:08+00:00",
       "headlines": 1,
       "direction": "negative",
       "strength": 1,
       "points": -0.75,
-      "reaction": "pending",
-      "change": null
+      "reaction": "confirmed",
+      "change": -1.14
      },
      {
       "kind": "report",
@@ -4786,21 +4780,34 @@
       "change": 1.0
      }
     ],
-    "excess_pct": 5.72,
+    "excess_pct": 3.65,
     "divergence": null
    },
    "XLE": {
     "name": "Energy",
-    "score": 10.77,
+    "score": 13.08,
     "tone": "strongly positive",
     "stories": 38,
     "reactions": {
      "confirmed": 11,
      "faded": 4,
-     "muted": 0,
-     "pending": 23
+     "muted": 6,
+     "pending": 17
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "Sector Update: Energy Stocks Rise Monday Afternoon",
+      "url": "https://finnhub.io/api/news?id=5a30db622acf3d8ebd6b11f635d1e76d08491cb84dc681b67d8bcf8b3758ff2b",
+      "source": "Yahoo",
+      "published": "2026-11-30T18:44+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 2.0,
+      "reaction": "muted",
+      "change": 0.26
+     },
      {
       "kind": "report",
       "title": "Sector Update: Energy Stocks Rise Friday Afternoon",
@@ -4826,34 +4833,21 @@
       "points": 1.26,
       "reaction": "pending",
       "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Iran's Revolutionary Guards say two oil tankers hit sea mines near Oman\u2019s Khasab - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHNnYmJXdWlaS3JfaTRfQUhza0lkR0lSNjhWNVJoY1Mxd3VSVVZyOHV0R0xZbHl2TS1FX2VROGg0bmg1dHFUbG9ZckxfT2lSaFotSmNFczlabFRHWjZZUEYycHA3S0tXN0p4cHFvbjUyam9IcDBwYkFBSTJfbFZwLTVickFLaFU0bTYxeHI3eHVGTmQyV3ozMTQzWm4tWGduQi00RHJoclptRnlsQjJqdTdMTU9yX2w0OXRmanYtUndOZmtaSy1JdmRuRzg?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-26T12:06+00:00",
-      "headlines": 2,
-      "direction": "positive",
-      "strength": 2,
-      "points": 0.94,
-      "reaction": "pending",
-      "change": null
      }
     ],
-    "excess_pct": -4.91,
+    "excess_pct": -8.12,
     "divergence": "good_news_lagging"
    },
    "XLV": {
     "name": "Health care",
-    "score": 3.39,
+    "score": 3.71,
     "tone": "positive",
-    "stories": 25,
+    "stories": 23,
     "reactions": {
      "confirmed": 7,
-     "faded": 4,
+     "faded": 5,
      "muted": 2,
-     "pending": 12
+     "pending": 9
     },
     "top": [
      {
@@ -4896,21 +4890,34 @@
       "change": 3.44
      }
     ],
-    "excess_pct": 5.42,
+    "excess_pct": 2.17,
     "divergence": null
    },
    "XLY": {
     "name": "Consumer discretionary",
-    "score": 7.44,
+    "score": 6.19,
     "tone": "strongly positive",
-    "stories": 30,
+    "stories": 32,
     "reactions": {
      "confirmed": 3,
      "faded": 3,
-     "muted": 9,
-     "pending": 15
+     "muted": 15,
+     "pending": 11
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "source": "CNBC",
+      "published": "2026-11-30T20:53+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 1.5,
+      "reaction": "muted",
+      "change": -0.36
+     },
      {
       "kind": "report",
       "title": "Amazon Stocks Climb 2.96% as Thanksgiving Online Spending Hits $7.1 Billion",
@@ -4936,36 +4943,36 @@
       "points": 1.19,
       "reaction": "pending",
       "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Stock Market Today: Bargain Hunters Hand Wall Street Its Best Week Since April 2025, but Nvidia (NVDA) Can't Shake Its China Problem",
-      "url": "https://finnhub.io/api/news?id=4dbe78bda26e92e01ea44e4a63110d32ac6801d7483488faf6436b3354bda222",
-      "source": "ChartMill",
-      "published": "2026-11-30T08:19+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 1.0,
-      "reaction": "pending",
-      "change": null
      }
     ],
-    "excess_pct": 8.58,
+    "excess_pct": 7.27,
     "divergence": null
    },
    "XLP": {
     "name": "Consumer staples",
-    "score": 2.61,
+    "score": 2.55,
     "tone": "positive",
     "stories": 14,
     "reactions": {
-     "confirmed": 5,
-     "faded": 1,
+     "confirmed": 6,
+     "faded": 3,
      "muted": 0,
-     "pending": 8
+     "pending": 5
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "source": "CNBC",
+      "published": "2026-11-30T20:53+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.75,
+      "reaction": "faded",
+      "change": -2.22
+     },
      {
       "kind": "report",
       "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
@@ -4991,34 +4998,21 @@
       "points": 0.47,
       "reaction": "pending",
       "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Dogness Showcases New AI-Powered Pet Products at CIPS 2026, Highlighting Global Market Expansion",
-      "url": "https://finnhub.io/api/news?id=308ce35db96eefcac95a9b923466f0dc1949599388a98cb4ccf469303cac5786",
-      "source": "Yahoo",
-      "published": "2026-11-27T13:30+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.4,
-      "reaction": "pending",
-      "change": null
      }
     ],
-    "excess_pct": 10.44,
+    "excess_pct": 5.02,
     "divergence": null
    },
    "XLI": {
     "name": "Industrials",
-    "score": 7.07,
+    "score": 7.0,
     "tone": "strongly positive",
-    "stories": 40,
+    "stories": 38,
     "reactions": {
      "confirmed": 8,
      "faded": 8,
-     "muted": 6,
-     "pending": 18
+     "muted": 8,
+     "pending": 14
     },
     "top": [
      {
@@ -5061,7 +5055,7 @@
       "change": null
      }
     ],
-    "excess_pct": 2.65,
+    "excess_pct": 2.75,
     "divergence": null
    },
    "XLB": {
@@ -5116,19 +5110,19 @@
       "change": 1.03
      }
     ],
-    "excess_pct": 4.61,
+    "excess_pct": 1.31,
     "divergence": null
    },
    "XLU": {
     "name": "Utilities",
-    "score": 0.12,
+    "score": 0.43,
     "tone": "mixed or quiet",
     "stories": 18,
     "reactions": {
      "confirmed": 8,
-     "faded": 8,
+     "faded": 9,
      "muted": 0,
-     "pending": 2
+     "pending": 1
     },
     "top": [
      {
@@ -5171,19 +5165,19 @@
       "change": -3.23
      }
     ],
-    "excess_pct": 6.7,
+    "excess_pct": 3.32,
     "divergence": null
    },
    "XLRE": {
     "name": "Real estate",
-    "score": 1.74,
+    "score": 1.93,
     "tone": "positive",
-    "stories": 11,
+    "stories": 10,
     "reactions": {
      "confirmed": 4,
-     "faded": 3,
+     "faded": 4,
      "muted": 0,
-     "pending": 4
+     "pending": 2
     },
     "top": [
      {
@@ -5196,8 +5190,8 @@
       "direction": "positive",
       "strength": 1,
       "points": 0.75,
-      "reaction": "pending",
-      "change": null
+      "reaction": "faded",
+      "change": -1.65
      },
      {
       "kind": "report",
@@ -5226,46 +5220,33 @@
       "change": 1.21
      }
     ],
-    "excess_pct": 7.84,
+    "excess_pct": 4.22,
     "divergence": null
    },
    "XLC": {
     "name": "Communication services",
-    "score": 1.94,
+    "score": 3.07,
     "tone": "positive",
-    "stories": 38,
+    "stories": 40,
     "reactions": {
-     "confirmed": 7,
-     "faded": 15,
+     "confirmed": 14,
+     "faded": 17,
      "muted": 0,
-     "pending": 16
+     "pending": 9
     },
     "top": [
      {
       "kind": "report",
-      "title": "Stock Market Today: Bargain Hunters Hand Wall Street Its Best Week Since April 2025, but Nvidia (NVDA) Can't Shake Its China Problem",
-      "url": "https://finnhub.io/api/news?id=4dbe78bda26e92e01ea44e4a63110d32ac6801d7483488faf6436b3354bda222",
-      "source": "ChartMill",
-      "published": "2026-11-30T08:19+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 1.0,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Meta Avoids EU Fine With Plan to Simplify User Complaint Process",
-      "url": "https://finnhub.io/api/news?id=ba60fb1b81062c1f5318732c5abc8e92fef2ed28d9dc068f7e5b89833a49ac10",
+      "title": "Alphabet (GOOGL) Says Recursive Self Improvement Is Shaping Its Newest AI Models",
+      "url": "https://finnhub.io/api/news?id=992a5a5af5f5299a4430ceb6544903d350464717ef8b655c93e502aabd3bf5cf",
       "source": "Yahoo",
-      "published": "2026-11-30T11:03+00:00",
+      "published": "2026-11-30T19:09+00:00",
       "headlines": 1,
       "direction": "positive",
-      "strength": 1,
+      "strength": 2,
       "points": 1.0,
-      "reaction": "pending",
-      "change": null
+      "reaction": "confirmed",
+      "change": 1.02
      },
      {
       "kind": "report",
@@ -5279,90 +5260,103 @@
       "points": 0.79,
       "reaction": "pending",
       "change": null
+     },
+     {
+      "kind": "report",
+      "title": "Netflix taps seasoned WBD execs for new film label",
+      "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "source": "CNBC",
+      "published": "2026-11-30T18:42+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.75,
+      "reaction": "confirmed",
+      "change": 1.02
      }
     ],
-    "excess_pct": 11.53,
+    "excess_pct": 12.39,
     "divergence": null
    },
    "SMH": {
     "name": "Semiconductors",
-    "score": 5.59,
-    "tone": "strongly positive",
-    "stories": 112,
+    "score": -2.35,
+    "tone": "negative",
+    "stories": 114,
     "reactions": {
-     "confirmed": 46,
-     "faded": 18,
+     "confirmed": 57,
+     "faded": 28,
      "muted": 0,
-     "pending": 48
+     "pending": 29
     },
     "top": [
      {
       "kind": "report",
-      "title": "Coherent Corp. (COHR) Pulls Off a Jaw-Dropping Comeback",
-      "url": "https://finnhub.io/api/news?id=707f218e1ae16edd54da546ba318fdc9eaaebd435fe7bedccb0489a90cb40fa7",
+      "title": "Wall Street tech stocks suffer worst November in 18 years",
+      "url": "https://finnhub.io/api/news?id=6886d541850fae4f8b05ec7e2889fa94e888064396e7df3a089f403a90c9e9c3",
       "source": "Yahoo",
-      "published": "2026-11-28T06:21+00:00",
+      "published": "2026-11-30T20:42+00:00",
       "headlines": 1,
-      "direction": "positive",
+      "direction": "negative",
       "strength": 2,
-      "points": 2.0,
+      "points": -2.0,
+      "reaction": "faded",
+      "change": 1.45
+     },
+     {
+      "kind": "report",
+      "title": "Taiwan shares tumble 4.8% as AI chip stocks slump",
+      "url": "https://finnhub.io/api/news?id=6fc72c3b2135b1c9429ae5a7cfa752f62b40b68c42fee8fd06f7af1fb9b2fda5",
+      "source": "Yahoo",
+      "published": "2026-11-26T03:51+00:00",
+      "headlines": 1,
+      "direction": "negative",
+      "strength": 3,
+      "points": -1.89,
       "reaction": "pending",
       "change": null
      },
      {
       "kind": "report",
-      "title": "Stock Market Today: Bargain Hunters Hand Wall Street Its Best Week Since April 2025, but Nvidia (NVDA) Can't Shake Its China Problem",
-      "url": "https://finnhub.io/api/news?id=4dbe78bda26e92e01ea44e4a63110d32ac6801d7483488faf6436b3354bda222",
-      "source": "ChartMill",
-      "published": "2026-11-30T08:19+00:00",
+      "title": "Why MKS (MKSI) Stock Is Down Today: Chip Stocks Slide on AI Selloff",
+      "url": "https://finnhub.io/api/news?id=0ca0ce0fb52a888ba69c012e7151d544d346cfe95b03650659b589eed71e543a",
+      "source": "Yahoo",
+      "published": "2026-11-24T21:01+00:00",
       "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 2.0,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "What Is Going on With Taiwan Semiconductor Stock on Friday?",
-      "url": "https://finnhub.io/api/news?id=8ca80a354288651f4f0c7607f2336ace40b3b1492568c462543cbf2a66372c58",
-      "source": "Benzinga",
-      "published": "2026-11-27T09:01+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 1.59,
-      "reaction": "pending",
-      "change": null
+      "direction": "negative",
+      "strength": 3,
+      "points": -1.5,
+      "reaction": "confirmed",
+      "change": -0.72
      }
     ],
-    "excess_pct": -16.32,
-    "divergence": "good_news_lagging"
+    "excess_pct": -11.01,
+    "divergence": null
    },
    "LAZR": {
     "name": "Photonics",
-    "score": 3.07,
+    "score": 1.94,
     "tone": "positive",
-    "stories": 18,
+    "stories": 16,
     "reactions": {
-     "confirmed": 9,
+     "confirmed": 10,
      "faded": 0,
      "muted": 0,
-     "pending": 9
+     "pending": 6
     },
     "top": [
      {
       "kind": "report",
-      "title": "Coherent Corp. (COHR) Pulls Off a Jaw-Dropping Comeback",
-      "url": "https://finnhub.io/api/news?id=707f218e1ae16edd54da546ba318fdc9eaaebd435fe7bedccb0489a90cb40fa7",
+      "title": "Lumentum Stocks Jump 5.40% as Optical Networking Joins AI Rebound",
+      "url": "https://finnhub.io/api/news?id=27773067cde18df0f9207aa230386b6194a540594a41d7d80e4673594b7b30aa",
       "source": "Yahoo",
-      "published": "2026-11-28T06:21+00:00",
+      "published": "2026-11-30T18:00+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 2.0,
-      "reaction": "pending",
-      "change": null
+      "points": 1.5,
+      "reaction": "confirmed",
+      "change": 7.27
      },
      {
       "kind": "report",
@@ -5379,19 +5373,19 @@
      },
      {
       "kind": "report",
-      "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia\u2019s Rebound",
-      "url": "https://finnhub.io/api/news?id=1e946c7ed56166156ab3ee7b1315baf919115c5ab1a1608025abfb50b0c5495c",
+      "title": "Applied Optoelectronics and Lumentum Soar 22% as Jensen Huang\u2019s Return to NVIDIA Sparks AI Optics Rebound; Coherent Jumps 19%",
+      "url": "https://finnhub.io/api/news?id=0fa3bc2818ca19361123e599e12707b33f511b8aab21e842630f3de16cb49cc4",
       "source": "Yahoo",
-      "published": "2026-11-28T17:29+00:00",
+      "published": "2026-11-23T15:57+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 1.0,
-      "reaction": "pending",
-      "change": null
+      "points": 0.63,
+      "reaction": "confirmed",
+      "change": 12.58
      }
     ],
-    "excess_pct": -24.72,
+    "excess_pct": -14.85,
     "divergence": "good_news_lagging"
    }
   }
