@@ -1,16 +1,16 @@
 {
  "as_of": "2026-12-01",
- "generated_at": "2026-12-01T13:51:58+00:00",
+ "generated_at": "2026-12-01T21:51:43+00:00",
  "verdict": "No panic, no bottom to call",
  "count": 2,
  "total": 5,
  "backtested": false,
  "drawdown": {
-  "pct": -5.9262,
+  "pct": -5.1393,
   "peak_date": "2026-10-06",
   "in_drawdown": false,
   "threshold_pct": -10.0,
-  "data_date": "2026-11-30"
+  "data_date": "2026-12-01"
  },
  "base_verdict": "No panic, no bottom to call",
  "catalyst": {
@@ -24,7 +24,7 @@
   "trading_days_since": 6,
   "window_trading_days": 30,
   "watch": {
-   "note": "Headlines report that Jensen Huang is back as Nvidia CEO after resigning and returning within 11 days, and that he is scheduled to face a closed-door House interview on December 1 and a public Senate Banking Committee hearing on December 3.",
+   "note": "Headlines report that Jensen Huang has returned as Nvidia CEO, with one saying he was reinstated and another saying his return \"stopped a market collapse,\" per President Trump.",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-01",
    "days_since_seen": 0
@@ -34,66 +34,66 @@
  "override": {
   "capped": false,
   "reasons": [],
-  "hy_level": 3.68,
-  "hy_change": 1.03,
-  "data_date": "2026-11-27"
+  "hy_level": 3.6,
+  "hy_change": 0.95,
+  "data_date": "2026-11-30"
  },
  "digest": {
-  "summary": "The headlines do not give a clear single cause for the stock market's move on December 1, 2026. Premarket reports describe US futures edging higher and a tech recovery, with traders again embracing tech issues after a weak November. Nvidia-related headlines dominate, centered on CEO Jensen Huang's closed-door congressional interview and a Senate hearing set for later in the week. Several headlines also note that the Dow, S&P 500 and Nasdaq posted negative returns in November.",
+  "summary": "US stocks were higher on Tuesday, with much of the attention on Nvidia as CEO Jensen Huang testified before Congress. Headlines describe Nvidia shares rebounding from recent lows near $150, and some reports say the stock rose several percent during the session. Market coverage also pointed to chip and energy names gaining and the Dow rising. Economic data was mixed to firm, with October job openings reaching their highest level since May 2024 and the November manufacturing PMI near a four-year high.",
   "fed_tone": "unclear",
-  "fed_note": "The Fed headlines are routine items (October FOMC minutes, discount rate minutes, and regulatory threshold announcements) and do not state a view on the policy path.",
-  "sector_note": "The headlines do not explain why the leading sector, communication services (XLC), is holding up.",
+  "fed_note": "The Fed headlines are routine items, including October FOMC minutes and rule changes for payments and lending, and none gives a clear signal on the direction of rate policy.",
+  "sector_note": "The headlines do not explain why the leading sector is holding up; they mainly tie gains to Nvidia and chip stocks rising during the session.",
   "systemic_flag": false,
   "systemic_event": "",
   "huang_return_reported": true,
-  "huang_note": "Headlines report that Jensen Huang is back as Nvidia CEO after resigning and returning within 11 days, and that he is scheduled to face a closed-door House interview on December 1 and a public Senate Banking Committee hearing on December 3.",
+  "huang_note": "Headlines report that Jensen Huang has returned as Nvidia CEO, with one saying he was reinstated and another saying his return \"stopped a market collapse,\" per President Trump.",
   "sources": [
    {
-    "title": "Nvidia's Huang to face Congress after spy scandal triggered leadership crisis - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
-    "source": "Reuters",
-    "date": "2026-12-01"
-   },
-   {
-    "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
-    "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+    "title": "Job openings rose in October to highest level in more than two years",
+    "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
     "source": "CNBC",
     "date": "2026-12-01"
    },
    {
-    "title": "Tech Recovery Extends on Wall Street Pre-Bell; Asia, Europe Up",
-    "url": "https://finnhub.io/api/news?id=79617923ae0fc47df97e7b13c831fc9e71ca53e6a91822f88fb55df4e622cac5",
+    "title": "Strong demand keeps US manufacturing PMI near four-year high in November - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0RhbFhMYTl1Y2l1RjdaeXFoZmNPX3dVb2NDS3gwRU5vbGIyNlcyYjJNVEJVcDEtbEYzNW9ZQ3F5WjhVeEtiQ2Z5UlpaemhqWTNVWktiaGowZVBHeDdvTGdDeFAwQjdiX2p5WXhSelZRVlpfdUZ4S2JJYVNjc3lVNUNCdl9TeFRCa1BuR1Z6M2xMREdtRmYzUkJjY0xRZzNJaWl6SUFCT013RkRGQ3UyTXNwcFM?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-01"
+   },
+   {
+    "title": "Update: Equities Rise Intraday as Markets Parse Nvidia CEO Huang's Remarks",
+    "url": "https://finnhub.io/api/news?id=41f890b790f5dbece6839a6a91e5a8833b202522efaba8d76ad5fa1f0c75b7d9",
     "source": "Yahoo",
     "date": "2026-12-01"
    },
    {
-    "title": "Rich In Nvidia? The Tax Is The Cheap Part",
-    "url": "https://finnhub.io/api/news?id=a8c1bb1c2b72f48c1273ad40d74b7ae1ba673b37b836ca8a2cc314c1306802e6",
+    "title": "Stock Market Today: Dow, Nasdaq Up As Jensen Huang Says This; Rubrik Plunges, Defends Key Level (Live Coverage)",
+    "url": "https://finnhub.io/api/news?id=34f5c26335bfdfefa535c81017f1b854ba4f4f52573124254d6c112cad725734",
     "source": "Yahoo",
     "date": "2026-12-01"
    },
    {
-    "title": "Nvidia Stock At $153: Can Congress Sink It?",
-    "url": "https://finnhub.io/api/news?id=e7374298323742a45c9a37c1d6da5b0000e2425e3eb67c703fbc0f6ad743b74d",
+    "title": "Trump Says Nvidia CEO's Return 'Stopped a Market Collapse'",
+    "url": "https://finnhub.io/api/news?id=c9fb79ad7c4cfca7ff91dc5addf30eb951aa575f10fa26fd565a346e97a28fdb",
     "source": "Yahoo",
     "date": "2026-12-01"
    },
    {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",
-    "url": "https://finnhub.io/api/news?id=afe3720c7e1c52c0c04ce66d9109ff238a65a977cc9391a4592fbd450f4e2692",
+    "title": "Nvidia\u2019s Stock Rose 31% After Jensen Huang Was Reinstated as CEO. Here\u2019s Why It\u2019s Still Undervalued.",
+    "url": "https://finnhub.io/api/news?id=2fd3fd0f568ee15b4affe80a6c721a5fe0e58b42ea0534cba27de46ffb308f55",
     "source": "Yahoo",
     "date": "2026-12-01"
    },
    {
-    "title": "Prediction: This Is Where Nvidia Stock Will Go From Here",
-    "url": "https://finnhub.io/api/news?id=910e96cf24c09f46ee86aaddc59093ba71ecf1a310ee49321f49cf773bf745d1",
+    "title": "NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?",
+    "url": "https://finnhub.io/api/news?id=f85679ad35898851e9575e31f1fac92d108d5304c4cfb67d3bfdece5075a4b8a",
     "source": "Yahoo",
     "date": "2026-12-01"
    },
    {
-    "title": "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
-    "url": "https://finnhub.io/api/news?id=095b6ecd4155ddce27b2a53c35334052d838e96da92055b9f3e1e26ee4e6686d",
-    "source": "Yahoo",
+    "title": "US job openings near 2-1/2-year high in October; layoffs drop further - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQnczQUh1ZUlJdkdkUXZjeEJBWEtzMFd6VGc2aDlCN3N3dHc1OVA3akoxNVNSOVVmVnNqMWFwZHJWaDg3MjRSejJxcXJQTGlMZEprb09vcWJlTERBVGxteUl1bFYwSi1PY1RqTF9RUUJwVEZZNG9IcWphV3ItMXluWThMZGJvNlhRSG03d1hSRlpoTDJwMmlOVnA4STRwRWo0V01j?oc=5",
+    "source": "Reuters",
     "date": "2026-12-01"
    }
   ]
@@ -103,7 +103,7 @@
    "key": "vix",
    "name": "VIX above 30",
    "met": true,
-   "value": "21.0",
+   "value": "19.3",
    "threshold": "closed above 30 in the last 10 trading days",
    "data_date": "2026-12-01",
    "detail": "10-day peak 35.9 on 2026-11-20",
@@ -613,7 +613,7 @@
      ],
      [
       "2026-12-01",
-      21.0
+      19.26
      ]
     ],
     "threshold": 30.0
@@ -623,18 +623,14 @@
    "key": "fed",
    "name": "Fed not signaling hikes",
    "met": false,
-   "value": "+0.69 pts",
+   "value": "+0.74 pts",
    "threshold": "2y yield minus Fed upper target <= +0.10 pts, no hike in 56 days",
-   "data_date": "2026-11-27",
-   "detail": "2y 4.69%, Fed upper target 4.00%",
+   "data_date": "2026-11-30",
+   "detail": "2y 4.74%, Fed upper target 4.00%",
    "stale": false,
    "spark": {
     "label": "2-year yield minus Fed target, pts",
     "points": [
-     [
-      "2026-05-28",
-      0.24
-     ],
      [
       "2026-05-29",
       0.23
@@ -1134,6 +1130,10 @@
      [
       "2026-11-27",
       0.69
+     ],
+     [
+      "2026-11-30",
+      0.74
      ]
     ],
     "threshold": 0.1
@@ -1471,18 +1471,14 @@
    "key": "sector",
    "name": "A clear leading sector",
    "met": false,
-   "value": "XLC +11.5 pts vs SPY",
+   "value": "XLC +11.3 pts vs SPY",
    "threshold": "top sector beats SPY by 5+ pts over 20 days, top on 10 of the last 15 days",
-   "data_date": "2026-11-30",
-   "detail": "XLC was the top sector on 2 of the last 15 trading days",
+   "data_date": "2026-12-01",
+   "detail": "XLC was the top sector on 3 of the last 15 trading days",
    "stale": false,
    "spark": {
     "label": "XLC return minus SPY over 20 days, pts",
     "points": [
-     [
-      "2026-05-29",
-      -5.8544
-     ],
      [
       "2026-06-01",
       -6.0668
@@ -1982,6 +1978,10 @@
      [
       "2026-11-30",
       11.5269
+     ],
+     [
+      "2026-12-01",
+      11.3441
      ]
     ],
     "threshold": 5.0
@@ -2009,11 +2009,6 @@
   }
  ],
  "market": [
-  [
-   "2024-11-01",
-   558.16,
-   0.0
-  ],
   [
    "2024-11-04",
    556.96,
@@ -2336,7 +2331,7 @@
   ],
   [
    "2025-02-07",
-   589.2,
+   589.19,
    -1.47
   ],
   [
@@ -2396,7 +2391,7 @@
   ],
   [
    "2025-02-26",
-   583.08,
+   583.09,
    -3.0
   ],
   [
@@ -2836,7 +2831,7 @@
   ],
   [
    "2025-07-03",
-   616.95,
+   616.96,
    0.0
   ],
   [
@@ -3311,7 +3306,7 @@
   ],
   [
    "2025-11-17",
-   658.57,
+   658.56,
    -3.16
   ],
   [
@@ -4608,114 +4603,106 @@
    "2026-11-30",
    732.92,
    -5.93
+  ],
+  [
+   "2026-12-01",
+   739.05,
+   -5.14
   ]
  ],
  "errors": {},
- "session": "before_open",
+ "session": "after_close",
  "news_scores": {
   "as_of": "2026-12-01",
   "window_days": 20,
   "macro": {
    "name": "Market overall",
-   "score": 5.67,
+   "score": 13.92,
    "tone": "strongly positive",
-   "stories": 232,
+   "stories": 235,
    "reactions": {
-    "confirmed": 54,
-    "faded": 21,
+    "confirmed": 78,
+    "faded": 33,
     "muted": 62,
-    "pending": 95
+    "pending": 62
    },
    "top": [
     {
      "kind": "report",
-     "title": "Summit Midstream Corporation Announces 250 MMcf/d of Incremental Firm Transportation Commitments on Double E Pipeline",
-     "url": "https://finnhub.io/api/news?id=c1acec5f70cdf836bc5da1074dc5c2baba92c553a08a8e8faa3173cbb94e19b1",
-     "source": "Yahoo",
-     "published": "2026-11-30T21:15+00:00",
-     "headlines": 1,
-     "direction": "positive",
-     "channel": "other",
-     "points": 1.0,
-     "reaction": "pending",
-     "change": null
-    },
-    {
-     "kind": "report",
-     "title": "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
-     "url": "https://finnhub.io/api/news?id=0e0796e1fc3983c4aec46943864280d1e322b58cc18c7e73ffc8ad9877c13e78",
-     "source": "ChartMill",
-     "published": "2026-12-01T08:35+00:00",
+     "title": "What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday?",
+     "url": "https://finnhub.io/api/news?id=8826faa7e320740bf97c0f2d5ab58f34626a9ff4cc14061468f4e08af83d566b",
+     "source": "Benzinga",
+     "published": "2026-12-01T09:13+00:00",
      "headlines": 1,
      "direction": "positive",
      "channel": "growth",
      "points": 1.0,
-     "reaction": "pending",
-     "change": null
+     "reaction": "confirmed",
+     "change": 0.84
     },
     {
      "kind": "report",
-     "title": "Sector Update: Energy Stocks Rise Monday Afternoon",
-     "url": "https://finnhub.io/api/news?id=5a30db622acf3d8ebd6b11f635d1e76d08491cb84dc681b67d8bcf8b3758ff2b",
-     "source": "Yahoo",
-     "published": "2026-11-30T18:44+00:00",
+     "title": "Strong demand keeps US manufacturing PMI near four-year high in November - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0RhbFhMYTl1Y2l1RjdaeXFoZmNPX3dVb2NDS3gwRU5vbGIyNlcyYjJNVEJVcDEtbEYzNW9ZQ3F5WjhVeEtiQ2Z5UlpaemhqWTNVWktiaGowZVBHeDdvTGdDeFAwQjdiX2p5WXhSelZRVlpfdUZ4S2JJYVNjc3lVNUNCdl9TeFRCa1BuR1Z6M2xMREdtRmYzUkJjY0xRZzNJaWl6SUFCT013RkRGQ3UyTXNwcFM?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-01T15:06+00:00",
      "headlines": 1,
      "direction": "positive",
-     "channel": "other",
-     "points": 0.79,
+     "channel": "growth",
+     "points": 1.0,
      "reaction": "confirmed",
-     "change": 0.63
+     "change": 0.84
+    },
+    {
+     "kind": "report",
+     "title": "Did Dividend Hike Just Shift ExxonMobil's (XOM) Investment Narrative?",
+     "url": "https://finnhub.io/api/news?id=2c33c6ea15f50e0ec92284643f8995eafa3f182bca1bcdcf7e8801c5538ff3c8",
+     "source": "Yahoo",
+     "published": "2026-12-01T15:11+00:00",
+     "headlines": 1,
+     "direction": "positive",
+     "channel": "earnings",
+     "points": 1.0,
+     "reaction": "confirmed",
+     "change": 0.84
     }
    ],
    "channels": {
-    "growth": 19.72,
-    "geopolitics": -11.11,
-    "policy": -5.15,
-    "earnings": 4.18,
-    "other": 2.45,
-    "rates": -1.97,
-    "credit": -1.93,
-    "inflation": -0.53
+    "growth": 23.75,
+    "geopolitics": -11.36,
+    "earnings": 6.28,
+    "policy": -1.87,
+    "credit": -1.27,
+    "rates": -1.09,
+    "inflation": -0.53,
+    "other": 0.01
    }
   },
   "lines": {
    "XLK": {
     "name": "Technology",
-    "score": 0.17,
-    "tone": "mixed or quiet",
-    "stories": 164,
+    "score": 4.23,
+    "tone": "strongly positive",
+    "stories": 158,
     "reactions": {
-     "confirmed": 56,
-     "faded": 17,
+     "confirmed": 77,
+     "faded": 24,
      "muted": 21,
-     "pending": 70
+     "pending": 36
     },
     "top": [
      {
       "kind": "report",
-      "title": "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
-      "url": "https://finnhub.io/api/news?id=0e0796e1fc3983c4aec46943864280d1e322b58cc18c7e73ffc8ad9877c13e78",
-      "source": "ChartMill",
-      "published": "2026-12-01T08:35+00:00",
+      "title": "What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday?",
+      "url": "https://finnhub.io/api/news?id=8826faa7e320740bf97c0f2d5ab58f34626a9ff4cc14061468f4e08af83d566b",
+      "source": "Benzinga",
+      "published": "2026-12-01T09:13+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
       "points": 2.0,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Tech Recovery Extends on Wall Street Pre-Bell; Asia, Europe Up",
-      "url": "https://finnhub.io/api/news?id=79617923ae0fc47df97e7b13c831fc9e71ca53e6a91822f88fb55df4e622cac5",
-      "source": "Yahoo",
-      "published": "2026-12-01T11:36+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 1.5,
-      "reaction": "pending",
-      "change": null
+      "reaction": "confirmed",
+      "change": 1.44
      },
      {
       "kind": "report",
@@ -4729,23 +4716,49 @@
       "points": 1.26,
       "reaction": "pending",
       "change": null
+     },
+     {
+      "kind": "report",
+      "title": "Sector Update: Tech Stocks Gain Late Afternoon",
+      "url": "https://finnhub.io/api/news?id=45f891361006d6e44489d9ca568c73fbfdccd2e01ea794838f91b8a6fe52db83",
+      "source": "Yahoo",
+      "published": "2026-11-30T20:54+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 1.19,
+      "reaction": "muted",
+      "change": 0.43
      }
     ],
-    "excess_pct": -6.82,
-    "divergence": null
+    "excess_pct": -3.25,
+    "divergence": "good_news_lagging"
    },
    "XLF": {
     "name": "Financials",
-    "score": -0.69,
+    "score": -1.22,
     "tone": "mixed or quiet",
-    "stories": 25,
+    "stories": 29,
     "reactions": {
-     "confirmed": 6,
+     "confirmed": 10,
      "faded": 8,
      "muted": 3,
      "pending": 8
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco",
+      "url": "https://finnhub.io/api/news?id=48bc8dc8a0c87143735a735eb15cebe5b2cebe6604b58679c4e971fb95532f30",
+      "source": "Yahoo",
+      "published": "2026-12-01T16:44+00:00",
+      "headlines": 2,
+      "direction": "negative",
+      "strength": 1,
+      "points": -0.75,
+      "reaction": "confirmed",
+      "change": -0.89
+     },
      {
       "kind": "report",
       "title": "Robinhood, JPMorgan, Other Financial Stocks Slump Amid Broad Market Rout",
@@ -4771,48 +4784,35 @@
       "points": -0.6,
       "reaction": "confirmed",
       "change": -1.14
-     },
-     {
-      "kind": "report",
-      "title": "Tech stock sell-off deepens as AI fears outweigh Huang\u2019s Nvidia return",
-      "url": "https://finnhub.io/api/news?id=a772eb6b2440e88fca1308c6fc43f25654c3fdb6629ea15711e15e9830202756",
-      "source": "Yahoo",
-      "published": "2026-11-25T19:06+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 1,
-      "points": -0.3,
-      "reaction": "faded",
-      "change": 1.0
      }
     ],
-    "excess_pct": 3.65,
+    "excess_pct": 0.48,
     "divergence": null
    },
    "XLE": {
     "name": "Energy",
-    "score": 14.63,
+    "score": 15.26,
     "tone": "strongly positive",
-    "stories": 47,
+    "stories": 46,
     "reactions": {
-     "confirmed": 11,
+     "confirmed": 19,
      "faded": 4,
      "muted": 6,
-     "pending": 26
+     "pending": 17
     },
     "top": [
      {
       "kind": "report",
-      "title": "Summit Midstream Corporation Announces 250 MMcf/d of Incremental Firm Transportation Commitments on Double E Pipeline",
-      "url": "https://finnhub.io/api/news?id=c1acec5f70cdf836bc5da1074dc5c2baba92c553a08a8e8faa3173cbb94e19b1",
+      "title": "Did Dividend Hike Just Shift ExxonMobil's (XOM) Investment Narrative?",
+      "url": "https://finnhub.io/api/news?id=2c33c6ea15f50e0ec92284643f8995eafa3f182bca1bcdcf7e8801c5538ff3c8",
       "source": "Yahoo",
-      "published": "2026-11-30T21:15+00:00",
+      "published": "2026-12-01T15:11+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
       "points": 2.0,
-      "reaction": "pending",
-      "change": null
+      "reaction": "confirmed",
+      "change": 0.56
      },
      {
       "kind": "report",
@@ -4841,19 +4841,19 @@
       "change": null
      }
     ],
-    "excess_pct": -8.12,
+    "excess_pct": -4.45,
     "divergence": "good_news_lagging"
    },
    "XLV": {
     "name": "Health care",
-    "score": 2.99,
-    "tone": "positive",
-    "stories": 26,
+    "score": 1.35,
+    "tone": "mixed or quiet",
+    "stories": 27,
     "reactions": {
-     "confirmed": 7,
+     "confirmed": 10,
      "faded": 6,
      "muted": 2,
-     "pending": 11
+     "pending": 9
     },
     "top": [
      {
@@ -4871,16 +4871,16 @@
      },
      {
       "kind": "report",
-      "title": "What Could UnitedHealth Group (UNH) Gain From Pharmacy Based Rural Care?",
-      "url": "https://finnhub.io/api/news?id=23eb0d054330e22be2024246d3efb1885421d029de73336f446a5512a9b423a0",
+      "title": "Eli Lilly Makes Bold $1 Billion AI Drug Bet With Key Biotech Partner",
+      "url": "https://finnhub.io/api/news?id=178ccdddfd79f9147f85a17fd9079b1af53ae56c949e9318f326d01b7c3c0d34",
       "source": "Yahoo",
-      "published": "2026-11-30T22:06+00:00",
+      "published": "2026-12-01T19:31+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
       "points": 0.75,
-      "reaction": "pending",
-      "change": null
+      "reaction": "faded",
+      "change": -2.21
      },
      {
       "kind": "report",
@@ -4896,21 +4896,34 @@
       "change": 3.44
      }
     ],
-    "excess_pct": 2.17,
+    "excess_pct": -0.33,
     "divergence": null
    },
    "XLY": {
     "name": "Consumer discretionary",
-    "score": 5.04,
+    "score": 9.1,
     "tone": "strongly positive",
-    "stories": 38,
+    "stories": 39,
     "reactions": {
      "confirmed": 3,
      "faded": 3,
-     "muted": 15,
-     "pending": 17
+     "muted": 22,
+     "pending": 11
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "source": "CNBC",
+      "published": "2026-12-01T16:04+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 2.0,
+      "reaction": "muted",
+      "change": 0.09
+     },
      {
       "kind": "report",
       "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
@@ -4936,34 +4949,21 @@
       "points": 0.94,
       "reaction": "pending",
       "change": null
-     },
-     {
-      "kind": "report",
-      "title": "TSLA Stock Clocks Best Week In 18 Months: Tesla Reportedly Eyes Buying German Toolmaker Amid Cybercab, Optimus Scaling Plans",
-      "url": "https://finnhub.io/api/news?id=ca84633dd52240b00db7b72a75d92570875cda4eec12ac7da9ffc80aa5298d64",
-      "source": "Yahoo",
-      "published": "2026-11-27T19:55+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 0.94,
-      "reaction": "pending",
-      "change": null
      }
     ],
-    "excess_pct": 7.27,
+    "excess_pct": 4.49,
     "divergence": null
    },
    "XLP": {
     "name": "Consumer staples",
-    "score": 2.17,
+    "score": 2.4,
     "tone": "positive",
-    "stories": 19,
+    "stories": 18,
     "reactions": {
-     "confirmed": 6,
-     "faded": 4,
+     "confirmed": 7,
+     "faded": 6,
      "muted": 0,
-     "pending": 9
+     "pending": 5
     },
     "top": [
      {
@@ -4994,33 +4994,46 @@
      },
      {
       "kind": "report",
-      "title": "Dietary Supplements Market to Reach $327.1 Billion by 2031, Growing at 8.7% CAGR: Wissen Research",
-      "url": "https://finnhub.io/api/news?id=e2a1343edc95e7957578cb57a7346518f64e2dc3e8254e98008d757de6a7ba60",
+      "title": "BJ\u2019s joins Costco, Sam\u2019s Club in Thanksgiving Day store closings",
+      "url": "https://finnhub.io/api/news?id=505ea5f9dbcb254a0611cf6299575e9854a1babb9a22bfddeffa1a733216414d",
       "source": "Yahoo",
-      "published": "2026-11-30T20:02+00:00",
+      "published": "2026-11-26T16:29+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
-      "points": 0.4,
-      "reaction": "faded",
-      "change": -2.22
+      "points": 0.38,
+      "reaction": "pending",
+      "change": null
      }
     ],
-    "excess_pct": 5.02,
+    "excess_pct": 1.39,
     "divergence": null
    },
    "XLI": {
     "name": "Industrials",
-    "score": 7.81,
+    "score": 8.31,
     "tone": "strongly positive",
-    "stories": 49,
+    "stories": 43,
     "reactions": {
-     "confirmed": 8,
-     "faded": 8,
+     "confirmed": 12,
+     "faded": 9,
      "muted": 8,
-     "pending": 25
+     "pending": 14
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "Strong demand keeps US manufacturing PMI near four-year high in November - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0RhbFhMYTl1Y2l1RjdaeXFoZmNPX3dVb2NDS3gwRU5vbGIyNlcyYjJNVEJVcDEtbEYzNW9ZQ3F5WjhVeEtiQ2Z5UlpaemhqWTNVWktiaGowZVBHeDdvTGdDeFAwQjdiX2p5WXhSelZRVlpfdUZ4S2JJYVNjc3lVNUNCdl9TeFRCa1BuR1Z6M2xMREdtRmYzUkJjY0xRZzNJaWl6SUFCT013RkRGQ3UyTXNwcFM?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-01T15:06+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 2.0,
+      "reaction": "confirmed",
+      "change": 1.0
+     },
      {
       "kind": "report",
       "title": "How Record Backlog Will Impact Caterpillar Stock Investors",
@@ -5046,61 +5059,48 @@
       "points": 1.26,
       "reaction": "pending",
       "change": null
-     },
-     {
-      "kind": "report",
-      "title": "GE Wins Deal From Malaysia Aviation Group to Supply GEnx Engines",
-      "url": "https://finnhub.io/api/news?id=c0128487277b39fd128f3f1f4d1701bac17dbaa6b8fe1bd9407922f942523bad",
-      "source": "Yahoo",
-      "published": "2026-11-26T13:11+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 1.0,
-      "reaction": "pending",
-      "change": null
      }
     ],
-    "excess_pct": 2.75,
+    "excess_pct": 1.92,
     "divergence": null
    },
    "XLB": {
     "name": "Materials",
-    "score": 2.08,
+    "score": 2.7,
     "tone": "positive",
-    "stories": 10,
+    "stories": 11,
     "reactions": {
      "confirmed": 4,
-     "faded": 2,
+     "faded": 5,
      "muted": 0,
-     "pending": 4
+     "pending": 2
     },
     "top": [
      {
       "kind": "report",
-      "title": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXpwNGhuSV9ZM3M0Y2piOWVQblA2enVjclVRall3dE5uLV9TbUV0SThZcW9Za3VSaHRBblJ5WXNqU3UxdUZNaVp2UDRyQWNYeGtZNjFnTWxKd2RwYjhTWE50NGp1N2ZhMjhMb0YzVjdHMVZXRmxTdzVYN29KNUZHb1RnTDIwMjRDUUxkeTFkZ2ZPcVh5Rmw4N0ZpZEZ6ZFpVb052NVYwTmdyRzlzcFpZMzUzejhCX3l5STN1ZE1nVjJ4RTg5?oc=5",
+      "title": "Strong demand keeps US manufacturing PMI near four-year high in November - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0RhbFhMYTl1Y2l1RjdaeXFoZmNPX3dVb2NDS3gwRU5vbGIyNlcyYjJNVEJVcDEtbEYzNW9ZQ3F5WjhVeEtiQ2Z5UlpaemhqWTNVWktiaGowZVBHeDdvTGdDeFAwQjdiX2p5WXhSelZRVlpfdUZ4S2JJYVNjc3lVNUNCdl9TeFRCa1BuR1Z6M2xMREdtRmYzUkJjY0xRZzNJaWl6SUFCT013RkRGQ3UyTXNwcFM?oc=5",
       "source": "Reuters",
-      "published": "2026-12-01T09:11+00:00",
+      "published": "2026-12-01T15:06+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 1.0,
+      "reaction": "faded",
+      "change": -1.11
+     },
+     {
+      "kind": "report",
+      "title": "Global Texture Paints Market Report 2026 Edition | Features Profiles of Sherwin-Williams, PPG Industries, AkzoNobel, Nippon Paint, Kansai Paint, Asian Paints, Jotun, and Berger Paints India",
+      "url": "https://finnhub.io/api/news?id=890151f73cc036697b8c7751cad34d4f4b24b6aa124257965c4133ba96c5dde8",
+      "source": "Yahoo",
+      "published": "2026-12-01T15:20+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
       "points": 0.75,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Gold recoups losses as dollar rally pauses ahead of US jobs data - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-01T04:51+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.5,
-      "reaction": "pending",
-      "change": null
+      "reaction": "faded",
+      "change": -1.11
      },
      {
       "kind": "report",
@@ -5116,74 +5116,74 @@
       "change": -1.48
      }
     ],
-    "excess_pct": 1.31,
-    "divergence": null
+    "excess_pct": -1.94,
+    "divergence": "good_news_lagging"
    },
    "XLU": {
     "name": "Utilities",
-    "score": 0.56,
-    "tone": "mixed or quiet",
-    "stories": 20,
+    "score": 2.62,
+    "tone": "positive",
+    "stories": 24,
     "reactions": {
      "confirmed": 8,
      "faded": 9,
-     "muted": 0,
-     "pending": 3
+     "muted": 6,
+     "pending": 1
     },
     "top": [
      {
       "kind": "report",
-      "title": "Defensives Lead Sectors In Wednesday Trading As Growth Trails",
-      "url": "https://finnhub.io/api/news?id=e9d5efeef41bb3058fe79cbc5266db9469ca3b5f6afcf5ff4a4a47749470e48c",
+      "title": "Barclays Maintains Equal-Weight on Southern, Raises Price Target to $93",
+      "url": "https://finnhub.io/api/news?id=f8b929dee86af1c2b0d9b521013b8ca677785de977e34f247a98f5143590966a",
       "source": "Benzinga",
-      "published": "2026-11-25T12:00+00:00",
+      "published": "2026-12-01T09:54+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
-      "points": 0.3,
-      "reaction": "confirmed",
-      "change": 0.77
+      "points": 0.75,
+      "reaction": "muted",
+      "change": -0.08
      },
      {
       "kind": "report",
-      "title": "DOJ closes NextEra-Dominion antitrust probe as state hearings continue",
-      "url": "https://finnhub.io/api/news?id=052ed519afa30764802dad8d0d1d4cc298202c36bc7c0893c0e590690cb7e580",
+      "title": "Can Ormat Technologies' Acquisition Strengthen Its Geothermal Growth?",
+      "url": "https://finnhub.io/api/news?id=88b055f3fe774292f888a4d3281816f05800ce81e7bef01f2859cf673bbb42e4",
       "source": "Yahoo",
-      "published": "2026-11-23T16:27+00:00",
+      "published": "2026-12-01T16:28+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
-      "points": 0.25,
-      "reaction": "faded",
-      "change": -3.23
+      "points": 0.75,
+      "reaction": "muted",
+      "change": -0.08
      },
      {
       "kind": "report",
-      "title": "FPL earns national recognition for reliability and customer value",
-      "url": "https://finnhub.io/api/news?id=8853df8ef083fa0448947e961324448293384a1d62a2eefe568bce76f14d3412",
+      "title": "Alabama Power rates fall in January as PSC extends freeze on other charges through 2028",
+      "url": "https://finnhub.io/api/news?id=3cebc0c4dcf644b9cd268e1149a0f91ad5d96a3c0e3cb948ef0ea625179cfcaa",
       "source": "Yahoo",
-      "published": "2026-11-23T17:14+00:00",
+      "published": "2026-12-01T19:43+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
-      "points": 0.19,
-      "reaction": "faded",
-      "change": -3.23
+      "points": 0.75,
+      "reaction": "muted",
+      "change": -0.08
      }
     ],
-    "excess_pct": 3.32,
+    "excess_pct": 2.24,
     "divergence": null
    },
    "XLRE": {
     "name": "Real estate",
-    "score": 0.16,
+    "score": 1.41,
     "tone": "mixed or quiet",
-    "stories": 12,
+    "stories": 11,
     "reactions": {
-     "confirmed": 4,
+     "confirmed": 5,
      "faded": 4,
      "muted": 0,
-     "pending": 4
+     "pending": 2
     },
     "top": [
      {
@@ -5226,34 +5226,21 @@
       "change": 1.21
      }
     ],
-    "excess_pct": 4.22,
+    "excess_pct": 1.55,
     "divergence": null
    },
    "XLC": {
     "name": "Communication services",
-    "score": 4.56,
-    "tone": "strongly positive",
+    "score": 3.34,
+    "tone": "positive",
     "stories": 44,
     "reactions": {
-     "confirmed": 14,
-     "faded": 17,
+     "confirmed": 17,
+     "faded": 18,
      "muted": 0,
-     "pending": 13
+     "pending": 9
     },
     "top": [
-     {
-      "kind": "report",
-      "title": "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
-      "url": "https://finnhub.io/api/news?id=0e0796e1fc3983c4aec46943864280d1e322b58cc18c7e73ffc8ad9877c13e78",
-      "source": "ChartMill",
-      "published": "2026-12-01T08:35+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 1.0,
-      "reaction": "pending",
-      "change": null
-     },
      {
       "kind": "report",
       "title": "Alphabet (GOOGL) Says Recursive Self Improvement Is Shaping Its Newest AI Models",
@@ -5273,84 +5260,110 @@
       "url": "https://finnhub.io/api/news?id=2f97e1d426f74bdc29e8f387ebc128d6703a78a757ed9f1303535bc74d1f5f79",
       "source": "Yahoo",
       "published": "2026-11-30T21:52+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "positive",
       "strength": 1,
       "points": 0.75,
+      "reaction": "confirmed",
+      "change": 0.66
+     },
+     {
+      "kind": "report",
+      "title": "Stock Market Today: Indexes Log Best Thanksgiving Week In 18 Years",
+      "url": "https://finnhub.io/api/news?id=126cc66e9d953c9bb16d9401242ac8190d5d0bd2982e39f54e833a14a4715a66",
+      "source": "Yahoo",
+      "published": "2026-11-27T19:19+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.63,
       "reaction": "pending",
       "change": null
      }
     ],
-    "excess_pct": 12.39,
+    "excess_pct": 12.34,
     "divergence": null
    },
    "SMH": {
     "name": "Semiconductors",
-    "score": 3.3,
-    "tone": "positive",
-    "stories": 138,
+    "score": 7.27,
+    "tone": "strongly positive",
+    "stories": 140,
     "reactions": {
-     "confirmed": 57,
-     "faded": 28,
+     "confirmed": 75,
+     "faded": 37,
      "muted": 0,
-     "pending": 53
+     "pending": 28
     },
     "top": [
      {
       "kind": "report",
-      "title": "Stock Market Today: Tech Rebound Rolls On and the Musk Merger Talk Heats Up, but November Still Ends in the Red",
-      "url": "https://finnhub.io/api/news?id=0e0796e1fc3983c4aec46943864280d1e322b58cc18c7e73ffc8ad9877c13e78",
-      "source": "ChartMill",
-      "published": "2026-12-01T08:35+00:00",
+      "title": "What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday?",
+      "url": "https://finnhub.io/api/news?id=8826faa7e320740bf97c0f2d5ab58f34626a9ff4cc14061468f4e08af83d566b",
+      "source": "Benzinga",
+      "published": "2026-12-01T09:13+00:00",
       "headlines": 1,
       "direction": "positive",
-      "strength": 2,
-      "points": 2.0,
-      "reaction": "pending",
-      "change": null
+      "strength": 3,
+      "points": 3.0,
+      "reaction": "confirmed",
+      "change": 3.15
      },
      {
       "kind": "report",
-      "title": "CrowdStrike Expands Nvidia Partnership To Bring High-Performance AI Inference To Falcon Guardian",
-      "url": "https://finnhub.io/api/news?id=6cfcc4b514801f161a4c98205831f3fb361933a1baf2f45c78aaa78460309c2e",
+      "title": "Trump Admin is Reportedly Considering Acquiring a Stake in Nvidia. Its Stock is Climbing.",
+      "url": "https://finnhub.io/api/news?id=1f59a78ce7b0bf169a19b572bf9f923e4dacb9ce753b8ecd1b3db211407be5c5",
       "source": "Yahoo",
-      "published": "2026-12-01T11:19+00:00",
+      "published": "2026-12-01T15:23+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
       "points": 1.5,
-      "reaction": "pending",
-      "change": null
+      "reaction": "confirmed",
+      "change": 3.15
      },
      {
       "kind": "report",
-      "title": "What Is Going on With Taiwan Semiconductor Stock on Friday?",
-      "url": "https://finnhub.io/api/news?id=8ca80a354288651f4f0c7607f2336ace40b3b1492568c462543cbf2a66372c58",
-      "source": "Benzinga",
-      "published": "2026-11-27T09:01+00:00",
+      "title": "Marvell Stocks Jump 5.26% Hours Before Q3 Results and Lumentum Update",
+      "url": "https://finnhub.io/api/news?id=0bf5d6c1abebb42eab97e3f60e4e743b788012f93d6f92c0baaf154837a36252",
+      "source": "Yahoo",
+      "published": "2026-12-01T18:55+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 1.26,
-      "reaction": "pending",
-      "change": null
+      "points": 1.5,
+      "reaction": "confirmed",
+      "change": 3.15
      }
     ],
-    "excess_pct": -11.01,
+    "excess_pct": -6.37,
     "divergence": "good_news_lagging"
    },
    "LAZR": {
     "name": "Photonics",
-    "score": 1.73,
+    "score": 3.04,
     "tone": "positive",
     "stories": 17,
     "reactions": {
-     "confirmed": 10,
+     "confirmed": 11,
      "faded": 0,
      "muted": 0,
-     "pending": 7
+     "pending": 6
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "What Could Lumentum Holdings (LITE) Shareholders Expect From The Acquisition Deal?",
+      "url": "https://finnhub.io/api/news?id=318f04596c3a552c94a726beaa3b5725a06d16553bf0f0a78022f04e2a9a63dc",
+      "source": "Yahoo",
+      "published": "2026-12-01T17:11+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 1.5,
+      "reaction": "confirmed",
+      "change": 5.41
+     },
      {
       "kind": "report",
       "title": "Lumentum Stocks Jump 5.40% as Optical Networking Joins AI Rebound",
@@ -5376,22 +5389,9 @@
       "points": 0.94,
       "reaction": "pending",
       "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Applied Optoelectronics and Lumentum Soar 22% as Jensen Huang\u2019s Return to NVIDIA Sparks AI Optics Rebound; Coherent Jumps 19%",
-      "url": "https://finnhub.io/api/news?id=0fa3bc2818ca19361123e599e12707b33f511b8aab21e842630f3de16cb49cc4",
-      "source": "Yahoo",
-      "published": "2026-11-23T15:57+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 0.5,
-      "reaction": "confirmed",
-      "change": 12.58
      }
     ],
-    "excess_pct": -14.85,
+    "excess_pct": -5.35,
     "divergence": "good_news_lagging"
    }
   }
