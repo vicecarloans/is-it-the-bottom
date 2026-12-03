@@ -1,16 +1,16 @@
 {
  "as_of": "2026-12-03",
- "generated_at": "2026-12-03T13:51:40+00:00",
+ "generated_at": "2026-12-03T21:51:57+00:00",
  "verdict": "No panic, no bottom to call",
  "count": 2,
  "total": 5,
  "backtested": false,
  "drawdown": {
-  "pct": -5.1637,
+  "pct": -5.1226,
   "peak_date": "2026-10-06",
   "in_drawdown": false,
   "threshold_pct": -10.0,
-  "data_date": "2026-12-02"
+  "data_date": "2026-12-03"
  },
  "base_verdict": "No panic, no bottom to call",
  "catalyst": {
@@ -34,53 +34,65 @@
  "override": {
   "capped": false,
   "reasons": [],
-  "hy_level": 3.51,
-  "hy_change": 0.86,
-  "data_date": "2026-12-01"
+  "hy_level": 3.48,
+  "hy_change": 0.83,
+  "data_date": "2026-12-02"
  },
  "digest": {
-  "summary": "The headlines give no clear single cause for US stock moves on December 3, 2026. The S&P 500 is 5.2% below its one-year high. Most of the market-related headlines focus on Nvidia CEO Jensen Huang's public Senate testimony about chip exports to China, which weighed on Nvidia shares (down 3% on Wednesday) and on futures ahead of the hearing. Other headlines cover a Salesforce slide, oil moving on supply and Gulf shipping attacks, and a pending US employment report later this week.",
+  "summary": "US stocks were under pressure on December 3, 2026, with the S&P 500 about 5.1% below its one-year high. Headlines point to cybersecurity worries tied to new AI fears, bitcoin weakness, and oil moving on Gulf shipping attacks and supply concerns. Nvidia shares were under pressure during CEO Jensen Huang's Senate Banking Committee testimony on chip smuggling to China. Industrials, the leading sector, are holding up, with GE Vernova rising after its CEO signaled strong orders.",
   "fed_tone": "unclear",
-  "fed_note": "The Fed headlines are routine items on payments rules, mortgage and lending thresholds, and minutes, and none address monetary policy direction.",
-  "sector_note": "The headlines do not say why the leading sector, communication services (XLC), is holding up.",
+  "fed_note": "The Fed headlines in this set cover payment rules, mortgage appraisal and lending thresholds, and an enforcement action, with nothing on rate policy.",
+  "sector_note": "GE Vernova shares climbed after its CEO signaled strong orders and eased concerns about SoftBank exposure.",
   "systemic_flag": false,
   "systemic_event": "",
-  "huang_return_reported": true,
-  "huang_note": "Headlines report that Jensen Huang has returned as Nvidia CEO and is testifying publicly before the Senate Banking Committee for the first time since returning.",
+  "huang_return_reported": false,
+  "huang_note": "",
   "sources": [
    {
-    "title": "Huang to make public testimony; Salesforce shares slide - what\u2019s moving markets",
-    "url": "https://finnhub.io/api/news?id=d2f0ed9fa8f4e7353d60ede6c4774699911f732fc6fb7fccb7b4342f5f4c98c8",
+    "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+    "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+    "source": "CNBC",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "Our top 10 things to watch in the stock market Thursday",
+    "url": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+    "source": "CNBC",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+    "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+    "source": "CNBC",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
+    "url": "https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html",
+    "source": "CNBC",
+    "date": "2026-12-03"
+   },
+   {
+    "title": "Nvidia CEO Huang Faced a Grilling Over His Affair With a Suspected Chinese Spy. The Stock Dropped.",
+    "url": "https://finnhub.io/api/news?id=42c91426eb06e0c9270df7325ca09ae325b7961be19a1c1554fb90a6808ee123",
     "source": "Yahoo",
     "date": "2026-12-03"
    },
    {
-    "title": "Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing",
-    "url": "https://finnhub.io/api/news?id=a3289213703413dcd912a55eb8cf0f43aed8632a2e79a4a2a65531d875a3b3c3",
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading",
+    "url": "https://finnhub.io/api/news?id=d01c76d76f5f86f047f547ececd395d712dcecc4abf8311dbbbb95b5d604b0c5",
     "source": "Yahoo",
     "date": "2026-12-03"
    },
    {
-    "title": "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
-    "url": "https://finnhub.io/api/news?id=fdd56d225d84c5f2167b4989140500377496ea1dbf269b1e721f1bcd9dcdb626",
-    "source": "Yahoo",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang\u2019s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention",
-    "url": "https://finnhub.io/api/news?id=2cfac719cc03adb6de5a4391bd7788386b37a320d1e33539d0f3186d5da56b84",
-    "source": "Yahoo",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up",
-    "url": "https://finnhub.io/api/news?id=1105b410d7a84f4c95e992a0c35d8e16b03900c8063f34231a5d8c2f2f202282",
-    "source": "Yahoo",
-    "date": "2026-12-03"
-   },
-   {
-    "title": "Top Nvidia lawyer \u2018absolutely contradicted\u2019 Huang on China claims",
-    "url": "https://finnhub.io/api/news?id=9dc40720e01ef3f9e5be7951eb31d322369d8960938a04827233e3ca571bd30c",
+    "title": "Nvidia Slips As CEO Jensen Huang Appears Before Senate Committee",
+    "url": "https://finnhub.io/api/news?id=cb776aed6cd0fb771dd8482ce30ff12d817f7d2d4002a3a73a9a1a1337733b5c",
     "source": "Yahoo",
     "date": "2026-12-03"
    }
@@ -91,7 +103,7 @@
    "key": "vix",
    "name": "VIX above 30",
    "met": true,
-   "value": "20.8",
+   "value": "18.5",
    "threshold": "closed above 30 in the last 10 trading days",
    "data_date": "2026-12-03",
    "detail": "10-day peak 35.9 on 2026-11-20",
@@ -601,7 +613,7 @@
      ],
      [
       "2026-12-03",
-      20.81
+      18.46
      ]
     ],
     "threshold": 30.0
@@ -611,18 +623,14 @@
    "key": "fed",
    "name": "Fed not signaling hikes",
    "met": false,
-   "value": "+0.84 pts",
+   "value": "+0.86 pts",
    "threshold": "2y yield minus Fed upper target <= +0.10 pts, no hike in 56 days",
-   "data_date": "2026-12-01",
-   "detail": "2y 4.84%, Fed upper target 4.00%",
+   "data_date": "2026-12-02",
+   "detail": "2y 4.86%, Fed upper target 4.00%",
    "stale": false,
    "spark": {
     "label": "2-year yield minus Fed target, pts",
     "points": [
-     [
-      "2026-06-01",
-      0.3
-     ],
      [
       "2026-06-02",
       0.3
@@ -1122,6 +1130,10 @@
      [
       "2026-12-01",
       0.84
+     ],
+     [
+      "2026-12-02",
+      0.86
      ]
     ],
     "threshold": 0.1
@@ -1459,517 +1471,517 @@
    "key": "sector",
    "name": "A clear leading sector",
    "met": false,
-   "value": "XLC +9.0 pts vs SPY",
+   "value": "XLI +5.2 pts vs SPY",
    "threshold": "top sector beats SPY by 5+ pts over 20 days, top on 10 of the last 15 days",
-   "data_date": "2026-12-02",
-   "detail": "XLC was the top sector on 4 of the last 15 trading days",
+   "data_date": "2026-12-03",
+   "detail": "XLI was the top sector on 1 of the last 15 trading days",
    "stale": false,
    "spark": {
-    "label": "XLC return minus SPY over 20 days, pts",
+    "label": "XLI return minus SPY over 20 days, pts",
     "points": [
      [
-      "2026-06-02",
-      -6.7279
-     ],
-     [
       "2026-06-03",
-      -7.2721
+      -4.3757
      ],
      [
       "2026-06-04",
-      -7.1247
+      -2.2456
      ],
      [
       "2026-06-05",
-      -4.4971
+      0.5753
      ],
      [
       "2026-06-08",
-      -3.8739
+      -0.7947
      ],
      [
       "2026-06-09",
-      -3.6273
+      0.87
      ],
      [
       "2026-06-10",
-      -2.6507
+      -0.0069
      ],
      [
       "2026-06-11",
-      -2.8696
+      1.7581
      ],
      [
       "2026-06-12",
-      -4.1654
+      2.4398
      ],
      [
       "2026-06-15",
-      -6.2852
+      2.4537
      ],
      [
       "2026-06-16",
-      -5.3095
+      4.3217
      ],
      [
       "2026-06-17",
-      -5.904
+      5.2345
      ],
      [
       "2026-06-18",
-      -6.5281
+      5.2866
      ],
      [
       "2026-06-22",
-      -7.2972
+      6.01
      ],
      [
       "2026-06-24",
-      -5.4978
+      5.7049
      ],
      [
       "2026-06-25",
-      -7.0488
+      7.7951
      ],
      [
       "2026-06-26",
-      -5.6094
+      7.6592
      ],
      [
       "2026-06-29",
-      -4.7142
+      7.616
      ],
      [
       "2026-06-30",
-      -5.7959
+      9.0044
      ],
      [
       "2026-07-01",
-      -1.5558
+      7.0885
      ],
      [
       "2026-07-02",
-      -0.9585
+      6.9249
      ],
      [
       "2026-07-06",
-      -1.7986
+      6.107
      ],
      [
       "2026-07-07",
-      -1.9621
+      3.3267
      ],
      [
       "2026-07-08",
-      -2.3067
+      3.0705
      ],
      [
       "2026-07-09",
-      -2.864
+      1.1398
      ],
      [
       "2026-07-10",
-      -3.5083
+      3.1526
      ],
      [
       "2026-07-13",
-      -2.022
+      1.4255
      ],
      [
       "2026-07-14",
-      -1.5395
+      1.0556
      ],
      [
       "2026-07-15",
-      1.0686
+      0.7653
      ],
      [
       "2026-07-16",
-      0.245
+      0.1035
      ],
      [
       "2026-07-17",
-      1.0186
+      -0.4329
      ],
      [
       "2026-07-20",
-      2.1195
+      -0.6773
      ],
      [
       "2026-07-21",
-      2.4439
+      -2.2497
      ],
      [
       "2026-07-22",
-      -0.0861
+      -1.4923
      ],
      [
       "2026-07-23",
-      -1.7625
-     ],
-     [
-      "2026-07-24",
-      0.0514
-     ],
-     [
-      "2026-07-27",
-      0.0084
-     ],
-     [
-      "2026-07-28",
-      1.6781
-     ],
-     [
-      "2026-07-29",
-      4.5396
-     ],
-     [
-      "2026-07-30",
-      -2.3338
-     ],
-     [
-      "2026-07-31",
-      -1.543
-     ],
-     [
-      "2026-08-03",
-      0.1748
-     ],
-     [
-      "2026-08-04",
-      -2.2402
-     ],
-     [
-      "2026-08-05",
-      -1.9839
-     ],
-     [
-      "2026-08-06",
-      -1.6353
-     ],
-     [
-      "2026-08-07",
-      -2.7747
-     ],
-     [
-      "2026-08-10",
-      -2.9698
-     ],
-     [
-      "2026-08-11",
-      -2.6528
-     ],
-     [
-      "2026-08-12",
-      -5.0853
-     ],
-     [
-      "2026-08-13",
-      -3.7066
-     ],
-     [
-      "2026-08-14",
-      -2.3678
-     ],
-     [
-      "2026-08-17",
-      -4.1027
-     ],
-     [
-      "2026-08-18",
-      -2.1529
-     ],
-     [
-      "2026-08-19",
-      -0.9553
-     ],
-     [
-      "2026-08-20",
-      1.7213
-     ],
-     [
-      "2026-08-21",
-      1.1722
-     ],
-     [
-      "2026-08-24",
-      1.0298
-     ],
-     [
-      "2026-08-25",
-      -0.1807
-     ],
-     [
-      "2026-08-26",
-      -2.1894
-     ],
-     [
-      "2026-08-27",
-      0.5665
-     ],
-     [
-      "2026-08-28",
-      1.4006
-     ],
-     [
-      "2026-08-31",
-      -1.1302
-     ],
-     [
-      "2026-09-01",
-      0.2028
-     ],
-     [
-      "2026-09-02",
-      1.9995
-     ],
-     [
-      "2026-09-03",
-      1.379
-     ],
-     [
-      "2026-09-04",
-      1.0981
-     ],
-     [
-      "2026-09-08",
-      0.8217
-     ],
-     [
-      "2026-09-09",
-      1.814
-     ],
-     [
-      "2026-09-10",
-      1.6446
-     ],
-     [
-      "2026-09-11",
-      1.2423
-     ],
-     [
-      "2026-09-14",
-      5.3609
-     ],
-     [
-      "2026-09-15",
-      4.5241
-     ],
-     [
-      "2026-09-16",
-      3.4609
-     ],
-     [
-      "2026-09-17",
-      1.5089
-     ],
-     [
-      "2026-09-18",
-      -0.2503
-     ],
-     [
-      "2026-09-21",
-      0.9348
-     ],
-     [
-      "2026-09-22",
-      -0.5862
-     ],
-     [
-      "2026-09-23",
-      -0.1897
-     ],
-     [
-      "2026-09-24",
-      2.9143
-     ],
-     [
-      "2026-09-25",
-      -0.206
-     ],
-     [
-      "2026-09-28",
-      0.0174
-     ],
-     [
-      "2026-09-29",
-      0.2967
-     ],
-     [
-      "2026-09-30",
-      -0.8813
-     ],
-     [
-      "2026-10-01",
-      -1.7725
-     ],
-     [
-      "2026-10-02",
-      -1.3786
-     ],
-     [
-      "2026-10-06",
-      -1.5202
-     ],
-     [
-      "2026-10-07",
-      -1.4782
-     ],
-     [
-      "2026-10-08",
-      -1.5356
-     ],
-     [
-      "2026-10-09",
-      -3.7699
-     ],
-     [
-      "2026-10-12",
-      -5.3438
-     ],
-     [
-      "2026-10-13",
-      -4.1878
-     ],
-     [
-      "2026-10-14",
-      -3.9216
-     ],
-     [
-      "2026-10-15",
-      -1.0464
-     ],
-     [
-      "2026-10-16",
-      -0.3189
-     ],
-     [
-      "2026-10-19",
-      -3.1534
-     ],
-     [
-      "2026-10-20",
-      -2.3821
-     ],
-     [
-      "2026-10-21",
-      -3.8771
-     ],
-     [
-      "2026-10-22",
-      -5.3439
-     ],
-     [
-      "2026-10-23",
-      -5.1199
-     ],
-     [
-      "2026-10-26",
-      -6.5616
-     ],
-     [
-      "2026-10-27",
-      -7.7926
-     ],
-     [
-      "2026-10-28",
-      -8.3253
-     ],
-     [
-      "2026-10-29",
-      -8.6436
-     ],
-     [
-      "2026-10-30",
-      -7.6366
-     ],
-     [
-      "2026-11-02",
-      -7.2358
-     ],
-     [
-      "2026-11-03",
-      -5.9691
-     ],
-     [
-      "2026-11-04",
-      -4.323
-     ],
-     [
-      "2026-11-05",
-      -1.6089
-     ],
-     [
-      "2026-11-06",
-      0.4946
-     ],
-     [
-      "2026-11-09",
-      -0.4042
-     ],
-     [
-      "2026-11-10",
-      -0.4152
-     ],
-     [
-      "2026-11-11",
-      -0.7312
-     ],
-     [
-      "2026-11-12",
-      -2.4393
-     ],
-     [
-      "2026-11-13",
-      -0.3141
-     ],
-     [
-      "2026-11-16",
-      0.491
-     ],
-     [
-      "2026-11-17",
       0.2863
      ],
      [
+      "2026-07-24",
+      -1.4235
+     ],
+     [
+      "2026-07-27",
+      -0.2817
+     ],
+     [
+      "2026-07-28",
+      -0.1288
+     ],
+     [
+      "2026-07-29",
+      -2.3087
+     ],
+     [
+      "2026-07-30",
+      -2.1648
+     ],
+     [
+      "2026-07-31",
+      -2.5151
+     ],
+     [
+      "2026-08-03",
+      -2.1439
+     ],
+     [
+      "2026-08-04",
+      -0.9548
+     ],
+     [
+      "2026-08-05",
+      0.0147
+     ],
+     [
+      "2026-08-06",
+      -0.2262
+     ],
+     [
+      "2026-08-07",
+      -0.6333
+     ],
+     [
+      "2026-08-10",
+      -0.8397
+     ],
+     [
+      "2026-08-11",
+      0.4181
+     ],
+     [
+      "2026-08-12",
+      0.89
+     ],
+     [
+      "2026-08-13",
+      -0.4871
+     ],
+     [
+      "2026-08-14",
+      -0.489
+     ],
+     [
+      "2026-08-17",
+      0.4829
+     ],
+     [
+      "2026-08-18",
+      0.1864
+     ],
+     [
+      "2026-08-19",
+      -1.1634
+     ],
+     [
+      "2026-08-20",
+      -4.5008
+     ],
+     [
+      "2026-08-21",
+      -4.9449
+     ],
+     [
+      "2026-08-24",
+      -5.5912
+     ],
+     [
+      "2026-08-25",
+      -5.6224
+     ],
+     [
+      "2026-08-26",
+      -2.937
+     ],
+     [
+      "2026-08-27",
+      -3.7354
+     ],
+     [
+      "2026-08-28",
+      -4.4892
+     ],
+     [
+      "2026-08-31",
+      -5.6221
+     ],
+     [
+      "2026-09-01",
+      -6.0956
+     ],
+     [
+      "2026-09-02",
+      -6.6805
+     ],
+     [
+      "2026-09-03",
+      -6.1205
+     ],
+     [
+      "2026-09-04",
+      -4.9545
+     ],
+     [
+      "2026-09-08",
+      -5.4773
+     ],
+     [
+      "2026-09-09",
+      -6.274
+     ],
+     [
+      "2026-09-10",
+      -5.6253
+     ],
+     [
+      "2026-09-11",
+      -6.0292
+     ],
+     [
+      "2026-09-14",
+      -7.2708
+     ],
+     [
+      "2026-09-15",
+      -6.7079
+     ],
+     [
+      "2026-09-16",
+      -5.325
+     ],
+     [
+      "2026-09-17",
+      -5.9854
+     ],
+     [
+      "2026-09-18",
+      -5.546
+     ],
+     [
+      "2026-09-21",
+      -6.3492
+     ],
+     [
+      "2026-09-22",
+      -5.5267
+     ],
+     [
+      "2026-09-23",
+      -5.8994
+     ],
+     [
+      "2026-09-24",
+      -5.061
+     ],
+     [
+      "2026-09-25",
+      -4.0383
+     ],
+     [
+      "2026-09-28",
+      -3.427
+     ],
+     [
+      "2026-09-29",
+      -2.3878
+     ],
+     [
+      "2026-09-30",
+      -3.014
+     ],
+     [
+      "2026-10-01",
+      -2.1898
+     ],
+     [
+      "2026-10-02",
+      -2.9514
+     ],
+     [
+      "2026-10-06",
+      -3.3306
+     ],
+     [
+      "2026-10-07",
+      -4.2337
+     ],
+     [
+      "2026-10-08",
+      -3.3733
+     ],
+     [
+      "2026-10-09",
+      -3.6675
+     ],
+     [
+      "2026-10-12",
+      -2.7086
+     ],
+     [
+      "2026-10-13",
+      -2.8157
+     ],
+     [
+      "2026-10-14",
+      -3.0394
+     ],
+     [
+      "2026-10-15",
+      -1.8521
+     ],
+     [
+      "2026-10-16",
+      -1.1115
+     ],
+     [
+      "2026-10-19",
+      -1.0338
+     ],
+     [
+      "2026-10-20",
+      -1.4781
+     ],
+     [
+      "2026-10-21",
+      -1.74
+     ],
+     [
+      "2026-10-22",
+      -0.8241
+     ],
+     [
+      "2026-10-23",
+      -1.9337
+     ],
+     [
+      "2026-10-26",
+      -1.047
+     ],
+     [
+      "2026-10-27",
+      -1.4299
+     ],
+     [
+      "2026-10-28",
+      -0.365
+     ],
+     [
+      "2026-10-29",
+      0.1807
+     ],
+     [
+      "2026-10-30",
+      0.3082
+     ],
+     [
+      "2026-11-02",
+      2.7043
+     ],
+     [
+      "2026-11-03",
+      3.024
+     ],
+     [
+      "2026-11-04",
+      2.3046
+     ],
+     [
+      "2026-11-05",
+      1.7672
+     ],
+     [
+      "2026-11-06",
+      1.6712
+     ],
+     [
+      "2026-11-09",
+      3.1119
+     ],
+     [
+      "2026-11-10",
+      3.6461
+     ],
+     [
+      "2026-11-11",
+      3.6248
+     ],
+     [
+      "2026-11-12",
+      2.824
+     ],
+     [
+      "2026-11-13",
+      1.7715
+     ],
+     [
+      "2026-11-16",
+      2.8493
+     ],
+     [
+      "2026-11-17",
+      3.5314
+     ],
+     [
       "2026-11-18",
-      2.4369
+      3.3793
      ],
      [
       "2026-11-19",
-      1.9567
+      3.0741
      ],
      [
       "2026-11-20",
-      4.0381
+      4.2204
      ],
      [
       "2026-11-23",
-      5.3879
+      2.9394
      ],
      [
       "2026-11-24",
-      7.4506
+      2.853
      ],
      [
       "2026-11-25",
-      9.3723
+      3.9124
      ],
      [
       "2026-11-27",
-      11.2133
+      2.5265
      ],
      [
       "2026-11-30",
-      11.5269
+      0.9239
      ],
      [
       "2026-12-01",
-      11.3441
+      1.2694
      ],
      [
       "2026-12-02",
-      8.9899
+      4.4829
+     ],
+     [
+      "2026-12-03",
+      5.2072
      ]
     ],
     "threshold": 5.0
@@ -1997,11 +2009,6 @@
   }
  ],
  "market": [
-  [
-   "2024-11-05",
-   563.69,
-   0.0
-  ],
   [
    "2024-11-06",
    577.71,
@@ -2814,7 +2821,7 @@
   ],
   [
    "2025-07-03",
-   616.96,
+   616.95,
    0.0
   ],
   [
@@ -4596,87 +4603,92 @@
    "2026-12-02",
    738.86,
    -5.16
+  ],
+  [
+   "2026-12-03",
+   739.18,
+   -5.12
   ]
  ],
  "errors": {},
- "session": "before_open",
+ "session": "after_close",
  "news_scores": {
   "as_of": "2026-12-03",
   "window_days": 20,
   "macro": {
    "name": "Market overall",
-   "score": 8.75,
+   "score": 7.03,
    "tone": "strongly positive",
-   "stories": 293,
+   "stories": 299,
    "reactions": {
     "confirmed": 79,
     "faded": 33,
-    "muted": 96,
-    "pending": 85
+    "muted": 126,
+    "pending": 61
    },
    "top": [
     {
      "kind": "report",
-     "title": "After Marvell\u2019s $80B Lumentum Bet, STMicroelectronics Snaps Up Photonics Startup: AAOI, COHR, LITE Gain Overnight",
-     "url": "https://finnhub.io/api/news?id=a33a29a2d37fcddb60156eb135edab666df3c2762102db87435c4f588a11803b",
+     "title": "Southern Power's Millers Branch Solar Facility, largest in Southern Company system, now operational in Texas",
+     "url": "https://finnhub.io/api/news?id=c227776a44e678f5dcaf4440c7275214e28ed0ce6f7b4aa24651ea2ab3c09d10",
      "source": "Yahoo",
-     "published": "2026-12-03T09:04+00:00",
+     "published": "2026-12-03T15:40+00:00",
      "headlines": 1,
      "direction": "positive",
-     "channel": "earnings",
+     "channel": "other",
      "points": 1.0,
-     "reaction": "pending",
-     "change": null
+     "reaction": "muted",
+     "change": 0.04
     },
     {
      "kind": "report",
-     "title": "Novo Nordisk Secures FDA Approval for Higher-Dose 25 mg Ozempic Tablet",
-     "url": "https://finnhub.io/api/news?id=6106599098ee466f58d9e89d5e22f0cf5256243a407e05b687c544f05c0de6d1",
+     "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
+     "url": "https://finnhub.io/api/news?id=e6a53642a47e2c60cf4f00681e04af1abd72c15a513993184df5338d9addb054",
      "source": "Yahoo",
-     "published": "2026-12-03T11:11+00:00",
+     "published": "2026-12-03T17:12+00:00",
      "headlines": 1,
      "direction": "positive",
      "channel": "earnings",
      "points": 1.0,
-     "reaction": "pending",
-     "change": null
+     "reaction": "muted",
+     "change": 0.04
     },
     {
      "kind": "report",
-     "title": "SK hynix Stocks Rise 2.46% as Korea's Chip Exports Hit Record $63 Billion",
-     "url": "https://finnhub.io/api/news?id=7ce3874814a30f83f970e1c2763857770e7eebde2d4a25d9f43b764c21c2fb51",
+     "title": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027",
+     "url": "https://finnhub.io/api/news?id=8435148c83eb96b721569ebeb0171da1780dbd2e1b1ac2dd21da728eddc42278",
      "source": "Yahoo",
-     "published": "2026-12-03T11:29+00:00",
+     "published": "2026-12-03T18:25+00:00",
      "headlines": 1,
      "direction": "positive",
      "channel": "earnings",
      "points": 1.0,
-     "reaction": "pending",
-     "change": null
+     "reaction": "muted",
+     "change": 0.04
     }
    ],
    "channels": {
-    "growth": 16.68,
-    "geopolitics": -13.94,
-    "earnings": 8.97,
-    "policy": -3.63,
-    "other": 2.62,
-    "credit": -0.8,
+    "growth": 16.87,
+    "geopolitics": -10.57,
+    "earnings": 9.03,
+    "policy": -5.1,
+    "credit": -1.55,
     "rates": -0.76,
+    "other": -0.51,
     "inflation": -0.38
    }
   },
   "lines": {
    "XLK": {
     "name": "Technology",
-    "score": -4.64,
+    "score": -6.58,
     "tone": "strongly negative",
-    "stories": 194,
+    "stories": 193,
     "reactions": {
-     "confirmed": 94,
-     "faded": 31,
+     "confirmed": 99,
+     "faded": 37,
      "muted": 21,
-     "pending": 48
+     "pending": 36
     },
     "top": [
      {
@@ -4719,101 +4731,88 @@
       "change": -0.86
      }
     ],
-    "excess_pct": -4.99,
+    "excess_pct": -1.73,
     "divergence": null
    },
    "XLF": {
     "name": "Financials",
-    "score": 1.88,
-    "tone": "positive",
-    "stories": 37,
+    "score": -3.12,
+    "tone": "negative",
+    "stories": 39,
     "reactions": {
-     "confirmed": 13,
-     "faded": 10,
+     "confirmed": 17,
+     "faded": 12,
      "muted": 3,
-     "pending": 11
+     "pending": 7
     },
     "top": [
      {
       "kind": "report",
-      "title": "U.S. Regulators Move to Ease Venture-Capital Investing for Banks",
-      "url": "https://finnhub.io/api/news?id=95f4f95fb12d9243c434787edc0f086888d9609ea3b5666ff9b13deda6a5ecf9",
+      "title": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking",
+      "url": "https://finnhub.io/api/news?id=39bcffae9064ada5292e6c2c471c06497cd15a47a69bf2f066c252f7ea704b4c",
       "source": "Yahoo",
-      "published": "2026-12-02T22:47+00:00",
+      "published": "2026-12-03T19:08+00:00",
       "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
+      "direction": "negative",
+      "strength": 2,
+      "points": -2.0,
+      "reaction": "confirmed",
+      "change": -1.11
      },
      {
       "kind": "report",
-      "title": "Bank of America raises key fees in 2027. How to avoid paying them",
-      "url": "https://finnhub.io/api/news?id=113bc0792f418e58c28941cfaed285e1375fdf36247f93cade6f90eef5be8fa8",
+      "title": "JPMorgan Signals Qualtrics Loan to Stay \u2018Hung\u2019 After Low Bids",
+      "url": "https://finnhub.io/api/news?id=ba500003b1bd1d801f39b2f1e16a02145a7020f5c59f530cbec317781263e2c8",
       "source": "Yahoo",
-      "published": "2026-12-03T11:04+00:00",
+      "published": "2026-12-03T16:41+00:00",
       "headlines": 1,
-      "direction": "positive",
+      "direction": "negative",
       "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
+      "points": -0.75,
+      "reaction": "confirmed",
+      "change": -1.11
      },
      {
       "kind": "report",
-      "title": "Bank of America adds account management features to CashPro",
-      "url": "https://finnhub.io/api/news?id=f5b5e30076e40be0a2727edade43997cc6e6c824f7d6af409f589d123d8745f0",
+      "title": "Quantum warning sends Bitcoin to $52K",
+      "url": "https://finnhub.io/api/news?id=f2cb7366a4c1dfce3f7efe3364b475a09baf4f1a24f9dd60b8e052a724febd24",
       "source": "Yahoo",
-      "published": "2026-12-03T11:38+00:00",
+      "published": "2026-12-03T18:34+00:00",
       "headlines": 1,
-      "direction": "positive",
+      "direction": "negative",
       "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
+      "points": -0.75,
+      "reaction": "confirmed",
+      "change": -1.11
      }
     ],
-    "excess_pct": 2.09,
+    "excess_pct": -0.79,
     "divergence": null
    },
    "XLE": {
     "name": "Energy",
-    "score": 19.17,
+    "score": 15.2,
     "tone": "strongly positive",
-    "stories": 63,
+    "stories": 62,
     "reactions": {
-     "confirmed": 27,
-     "faded": 5,
+     "confirmed": 29,
+     "faded": 10,
      "muted": 6,
-     "pending": 25
+     "pending": 17
     },
     "top": [
      {
       "kind": "report",
-      "title": "ExxonMobil Stocks Rise 1.56% on 2027 Target of 5 Million Barrels a Day",
-      "url": "https://finnhub.io/api/news?id=0e3d01b054dbe63048677464a993fb2a8b374af20bd3f5c6613e899ece16eecf",
-      "source": "Yahoo",
-      "published": "2026-12-03T11:37+00:00",
+      "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9KVUw3aTllT1dpMmo3N0V4bHZxdTN3S3lZREVKLWJlb2I3MjJQU1NWa1FBU3ZaWGhyYllkWTlsd2RfZGloQnozLURiOWtIZmkzTkRackZmeE5YdUVJQnRHeC1rQVZIVWtRQzU2LVdmbzJsVlYyNjI3NnZFa2ljVVFIWlpTdkNydUROakMtSUxyN2t1QU9LUmwtZGJsUTZxX0hpLVktdGRrdl9kUXFKNzRVX2ZobUJjSWc?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-03T11:18+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
       "points": 1.5,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Chevron Stocks Rise 1.9% as Hormuz Mine Strikes Keep Oil Near $95",
-      "url": "https://finnhub.io/api/news?id=a89bca55e1ade0ab175e2f40bf4b71d58b47dd00e129f356845eb4933a6259dc",
-      "source": "Yahoo",
-      "published": "2026-12-03T11:38+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 1.5,
-      "reaction": "pending",
-      "change": null
+      "reaction": "faded",
+      "change": -1.32
      },
      {
       "kind": "report",
@@ -4827,36 +4826,36 @@
       "points": 1.26,
       "reaction": "confirmed",
       "change": 0.56
+     },
+     {
+      "kind": "report",
+      "title": "LNG tanker hit by projectile in Strait of Hormuz, UKMTO says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcml4d0VfeVNNd2V2NXI0dGk4MlIxdG93YUJVWmdMaGNkanpsZVJ2bUhUWHZmM1JRWmpVQWdpM29GRmx5dWFsdi0xb256UWhOTmZvNEFsS20tbkI1dHFzcXdtaUtodE1McUhHRlhlU2JKSERUa3BEamo3Vktoa0k2RkpISmFMWXB4Vk5uS2hQM1dxWHlENzlwaVAtM01VTXNUS3dCMTdzR2hZdm8?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-02T13:33+00:00",
+      "headlines": 2,
+      "direction": "positive",
+      "strength": 2,
+      "points": 1.19,
+      "reaction": "confirmed",
+      "change": 0.9
      }
     ],
-    "excess_pct": -2.51,
-    "divergence": "good_news_lagging"
+    "excess_pct": 2.52,
+    "divergence": null
    },
    "XLV": {
     "name": "Health care",
-    "score": 7.76,
+    "score": 5.57,
     "tone": "strongly positive",
     "stories": 35,
     "reactions": {
      "confirmed": 13,
-     "faded": 7,
+     "faded": 11,
      "muted": 2,
-     "pending": 13
+     "pending": 9
     },
     "top": [
-     {
-      "kind": "report",
-      "title": "Novo Nordisk Secures FDA Approval for Higher-Dose 25 mg Ozempic Tablet",
-      "url": "https://finnhub.io/api/news?id=6106599098ee466f58d9e89d5e22f0cf5256243a407e05b687c544f05c0de6d1",
-      "source": "Yahoo",
-      "published": "2026-12-03T11:11+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 2.0,
-      "reaction": "pending",
-      "change": null
-     },
      {
       "kind": "report",
       "title": "Sector Update: Healthcare Stocks Gain Wednesday Afternoon",
@@ -4882,21 +4881,34 @@
       "points": 1.19,
       "reaction": "confirmed",
       "change": 1.71
+     },
+     {
+      "kind": "report",
+      "title": "UnitedHealthcare pledges fewer coverage changes, faster doctor payments in 2027",
+      "url": "https://finnhub.io/api/news?id=f5fe74a55ff45b33d2d208b8788672dbcff533d87069b0608a2e57fab22c516f",
+      "source": "Yahoo",
+      "published": "2026-12-03T15:37+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.75,
+      "reaction": "faded",
+      "change": -0.76
      }
     ],
-    "excess_pct": 1.96,
-    "divergence": null
+    "excess_pct": -0.16,
+    "divergence": "good_news_lagging"
    },
    "XLY": {
     "name": "Consumer discretionary",
-    "score": 5.1,
+    "score": 7.35,
     "tone": "strongly positive",
-    "stories": 47,
+    "stories": 48,
     "reactions": {
-     "confirmed": 3,
-     "faded": 3,
+     "confirmed": 5,
+     "faded": 5,
      "muted": 27,
-     "pending": 14
+     "pending": 11
     },
     "top": [
      {
@@ -4939,46 +4951,33 @@
       "change": -0.02
      }
     ],
-    "excess_pct": 5.49,
+    "excess_pct": 2.33,
     "divergence": null
    },
    "XLP": {
     "name": "Consumer staples",
-    "score": 2.59,
+    "score": 3.72,
     "tone": "positive",
-    "stories": 25,
+    "stories": 24,
     "reactions": {
      "confirmed": 9,
      "faded": 6,
-     "muted": 0,
-     "pending": 10
+     "muted": 4,
+     "pending": 5
     },
     "top": [
      {
       "kind": "report",
-      "title": "Costco Is Sending Shareholders $13.3 Billion on December 4, Using 62% of Its Cash Pile for a $30 Check. Here Is What 100 to 500 Shares Earn.",
-      "url": "https://finnhub.io/api/news?id=674eeeb6ddcf936856669f8e9807928be260344ffaf7d5b9e84c1bf0232b975d",
+      "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
+      "url": "https://finnhub.io/api/news?id=e6a53642a47e2c60cf4f00681e04af1abd72c15a513993184df5338d9addb054",
       "source": "Yahoo",
-      "published": "2026-12-02T21:06+00:00",
+      "published": "2026-12-03T17:12+00:00",
       "headlines": 1,
       "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Costco Wholesale Corporation Reports November Sales Results",
-      "url": "https://finnhub.io/api/news?id=eb9528259cf7769f8bd45707c36054068ac152f6795c55de89c68e98a7452851",
-      "source": "Yahoo",
-      "published": "2026-12-02T21:15+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
+      "strength": 2,
+      "points": 2.0,
+      "reaction": "muted",
+      "change": -0.01
      },
      {
       "kind": "report",
@@ -4992,23 +4991,62 @@
       "points": 0.6,
       "reaction": "confirmed",
       "change": 1.3
+     },
+     {
+      "kind": "report",
+      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "source": "CNBC",
+      "published": "2026-11-30T20:53+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.38,
+      "reaction": "faded",
+      "change": -2.22
      }
     ],
-    "excess_pct": 5.11,
+    "excess_pct": 3.34,
     "divergence": null
    },
    "XLI": {
     "name": "Industrials",
-    "score": 5.3,
+    "score": 10.42,
     "tone": "strongly positive",
-    "stories": 53,
+    "stories": 56,
     "reactions": {
-     "confirmed": 18,
+     "confirmed": 23,
      "faded": 11,
      "muted": 8,
-     "pending": 16
+     "pending": 14
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027",
+      "url": "https://finnhub.io/api/news?id=8435148c83eb96b721569ebeb0171da1780dbd2e1b1ac2dd21da728eddc42278",
+      "source": "Yahoo",
+      "published": "2026-12-03T18:25+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 2.0,
+      "reaction": "confirmed",
+      "change": 0.79
+     },
+     {
+      "kind": "report",
+      "title": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
+      "url": "https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html",
+      "source": "CNBC",
+      "published": "2026-12-03T19:44+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 1.5,
+      "reaction": "confirmed",
+      "change": 0.79
+     },
      {
       "kind": "report",
       "title": "Strong demand keeps US manufacturing PMI near four-year high in November - Reuters",
@@ -5021,47 +5059,21 @@
       "points": 1.26,
       "reaction": "confirmed",
       "change": 1.0
-     },
-     {
-      "kind": "report",
-      "title": "How Record Backlog Will Impact Caterpillar Stock Investors",
-      "url": "https://finnhub.io/api/news?id=26ccac3f82aea897e0937f474da6c20802495002efa6f87cc46cb4924f2233f1",
-      "source": "Yahoo",
-      "published": "2026-11-27T17:11+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 0.79,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "RTX Unit Pratt & Whitney Wins $2.5 Billion Navy Contract",
-      "url": "https://finnhub.io/api/news?id=104bab81f65ed881d267ac66227ad28bfce1b7eabc9ea0992a1aae01c13e327f",
-      "source": "Yahoo",
-      "published": "2026-11-27T19:21+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 0.79,
-      "reaction": "pending",
-      "change": null
      }
     ],
-    "excess_pct": 1.8,
+    "excess_pct": 5.28,
     "divergence": null
    },
    "XLB": {
     "name": "Materials",
-    "score": 1.75,
+    "score": 2.37,
     "tone": "positive",
-    "stories": 14,
+    "stories": 16,
     "reactions": {
-     "confirmed": 4,
-     "faded": 6,
+     "confirmed": 7,
+     "faded": 7,
      "muted": 0,
-     "pending": 4
+     "pending": 2
     },
     "top": [
      {
@@ -5079,6 +5091,19 @@
      },
      {
       "kind": "report",
+      "title": "Semiconductor Grade Dichlorosilane Market - Global Forecast 2026-2032: Growth from $297.17 Million (2026) to $545.80 Million by 2032, Profiling Air Liquide, Linde, Merck KGaA, Wacker & Other Key Players",
+      "url": "https://finnhub.io/api/news?id=4b930f3f45651392ac09f937111a16206461a1d5183deb78d43f829743c395c4",
+      "source": "Yahoo",
+      "published": "2026-12-03T14:12+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.5,
+      "reaction": "confirmed",
+      "change": 1.2
+     },
+     {
+      "kind": "report",
       "title": "Global Texture Paints Market Report 2026 Edition | Features Profiles of Sherwin-Williams, PPG Industries, AkzoNobel, Nippon Paint, Kansai Paint, Asian Paints, Jotun, and Berger Paints India",
       "url": "https://finnhub.io/api/news?id=890151f73cc036697b8c7751cad34d4f4b24b6aa124257965c4133ba96c5dde8",
       "source": "Yahoo",
@@ -5089,34 +5114,21 @@
       "points": 0.47,
       "reaction": "faded",
       "change": -1.11
-     },
-     {
-      "kind": "report",
-      "title": "Congo halts cobalt exports again to tackle oversupply, support prices, industry regulator says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWjhmU2RxdS1CQXQ5ZnZkQTZXczg4THYzbDNLRlJFWHZTQy1yblF2Z3ZNb0ZzdWtCVW1TeW1TMlVtVVdvNHVNeFpzSklBMXpjTDk5LWZGNE5pSlB0aHV0R2dvVGRKanJtSU5fNWxXeUNNRVV0bVdMc21ESmkxMGY5TzdscVpicGxGN3AyR0E1RlVhOE9jOGVVcFRnejBrT1JGb05GTUVjUGpQc0ZadDk5RTM0VzR1WTV4QlUxZmRqSjA?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-23T13:33+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 0.24,
-      "reaction": "faded",
-      "change": -1.48
      }
     ],
-    "excess_pct": 0.09,
+    "excess_pct": 0.45,
     "divergence": null
    },
    "XLU": {
     "name": "Utilities",
-    "score": 5.87,
+    "score": 6.25,
     "tone": "strongly positive",
-    "stories": 31,
+    "stories": 32,
     "reactions": {
      "confirmed": 12,
      "faded": 9,
-     "muted": 6,
-     "pending": 4
+     "muted": 10,
+     "pending": 1
     },
     "top": [
      {
@@ -5134,59 +5146,46 @@
      },
      {
       "kind": "report",
+      "title": "Southern Power's Millers Branch Solar Facility, largest in Southern Company system, now operational in Texas",
+      "url": "https://finnhub.io/api/news?id=c227776a44e678f5dcaf4440c7275214e28ed0ce6f7b4aa24651ea2ab3c09d10",
+      "source": "Yahoo",
+      "published": "2026-12-03T15:40+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 1.0,
+      "reaction": "muted",
+      "change": 0.29
+     },
+     {
+      "kind": "report",
       "title": "NextEra Energy (NEE) Rises As Market Takes a Dip: Key Facts",
       "url": "https://finnhub.io/api/news?id=96aa319fc947fa6f5e4c62a0a7848e63afc1847768665024fee9c7ce4f376960",
       "source": "Yahoo",
       "published": "2026-12-02T21:45+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "positive",
       "strength": 1,
       "points": 0.75,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Energy Transition Update - Noon Energy Unveils Breakthrough 100-Hour Storage System",
-      "url": "https://finnhub.io/api/news?id=63322749743daa7589629b6edbd157696884dd6b8654ee5dd44ae53469f4b045",
-      "source": "Yahoo",
-      "published": "2026-12-03T11:36+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
+      "reaction": "muted",
+      "change": 0.29
      }
     ],
-    "excess_pct": 4.54,
+    "excess_pct": 5.99,
     "divergence": null
    },
    "XLRE": {
     "name": "Real estate",
-    "score": 2.23,
-    "tone": "positive",
-    "stories": 13,
+    "score": 1.48,
+    "tone": "mixed or quiet",
+    "stories": 12,
     "reactions": {
      "confirmed": 6,
      "faded": 4,
      "muted": 0,
-     "pending": 3
+     "pending": 2
     },
     "top": [
-     {
-      "kind": "report",
-      "title": "Prologis Declares Quarterly Dividend",
-      "url": "https://finnhub.io/api/news?id=e6c33cdd2d558196d0ea0c371b145b358bcf4d857e6fb6323299c90771774c25",
-      "source": "Yahoo",
-      "published": "2026-12-02T22:43+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
-     },
      {
       "kind": "report",
       "title": "Here's why apartment rents heated up during the slowest month of the year",
@@ -5212,145 +5211,158 @@
       "points": 0.38,
       "reaction": "faded",
       "change": -1.65
+     },
+     {
+      "kind": "report",
+      "title": "Prologis Sells Lehigh Valley Warehouse to Fluidstack for $163M",
+      "url": "https://finnhub.io/api/news?id=fe1f471b3b1c61ef5c388f302c06a4c1f8bbd758ac0a414ef7ff193c35fe71d4",
+      "source": "Yahoo",
+      "published": "2026-11-27T18:34+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.3,
+      "reaction": "pending",
+      "change": null
      }
     ],
-    "excess_pct": 2.33,
+    "excess_pct": 0.88,
     "divergence": null
    },
    "XLC": {
     "name": "Communication services",
-    "score": -0.49,
-    "tone": "mixed or quiet",
-    "stories": 48,
+    "score": 3.45,
+    "tone": "positive",
+    "stories": 46,
     "reactions": {
      "confirmed": 17,
-     "faded": 18,
+     "faded": 19,
      "muted": 1,
-     "pending": 12
-    },
-    "top": [
-     {
-      "kind": "report",
-      "title": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
-      "url": "https://finnhub.io/api/news?id=3841d1bfd7465c8ad488ea1e93ad3c8f90e9661e4edc6c8fbcd8a441df2015e8",
-      "source": "Yahoo",
-      "published": "2026-12-03T11:17+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -2.0,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Meta Faces EU Scrutiny Over Failure to Address Scam Advertisements",
-      "url": "https://finnhub.io/api/news?id=8f3bb4135a341e1e1d83439569573aaaebb40f815d058e6a73efcf3d201989ae",
-      "source": "Yahoo",
-      "published": "2026-12-03T11:41+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 1,
-      "points": -1.0,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Alphabet Stocks Move Lower as Record Credit Spreads Shadow AI Spending",
-      "url": "https://finnhub.io/api/news?id=c4f248232a08a6eeada46dedfc8efb6cc06860300056a0f6da493d69ad558f9f",
-      "source": "Yahoo",
-      "published": "2026-11-27T19:18+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -0.6,
-      "reaction": "pending",
-      "change": null
-     }
-    ],
-    "excess_pct": 11.05,
-    "divergence": null
-   },
-   "SMH": {
-    "name": "Semiconductors",
-    "score": -2.18,
-    "tone": "negative",
-    "stories": 184,
-    "reactions": {
-     "confirmed": 85,
-     "faded": 46,
-     "muted": 0,
-     "pending": 53
-    },
-    "top": [
-     {
-      "kind": "report",
-      "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
-      "url": "https://finnhub.io/api/news?id=79dc9f9cd3bad135d16b0144fc871f32ecdde2163ad5427b47700a13bb93595b",
-      "source": "Yahoo",
-      "published": "2026-12-03T11:21+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -2.0,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Nvidia Lawyer Says Suspected Spy Alice Huang Asked Jensen Huang for Job During Trump\u2019s China Visit \u2014 \u2018I Find That Incredible,\u2019 Says Lawmaker",
-      "url": "https://finnhub.io/api/news?id=a40989fefa015e569578f8d41fdcf59c79b35a8c5c12faec38552fa8c4bfe7ae",
-      "source": "Yahoo",
-      "published": "2026-12-03T01:37+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -1.5,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home",
-      "url": "https://finnhub.io/api/news?id=98ab9d9517a9a813565d2931cebb5a6fc900320338e760de753ba9b7cbd4a5a1",
-      "source": "Yahoo",
-      "published": "2026-12-03T11:44+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -1.5,
-      "reaction": "pending",
-      "change": null
-     }
-    ],
-    "excess_pct": -10.12,
-    "divergence": null
-   },
-   "LAZR": {
-    "name": "Photonics",
-    "score": 5.64,
-    "tone": "strongly positive",
-    "stories": 25,
-    "reactions": {
-     "confirmed": 13,
-     "faded": 3,
-     "muted": 0,
      "pending": 9
     },
     "top": [
      {
       "kind": "report",
-      "title": "After Marvell\u2019s $80B Lumentum Bet, STMicroelectronics Snaps Up Photonics Startup: AAOI, COHR, LITE Gain Overnight",
-      "url": "https://finnhub.io/api/news?id=a33a29a2d37fcddb60156eb135edab666df3c2762102db87435c4f588a11803b",
+      "title": "Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals",
+      "url": "https://finnhub.io/api/news?id=e3976149cf11da6d18b7e8a572037cfb560eeb599cd845ceee43cd2250feee17",
       "source": "Yahoo",
-      "published": "2026-12-03T09:04+00:00",
+      "published": "2026-12-03T19:07+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.75,
+      "reaction": "faded",
+      "change": -1.8
+     },
+     {
+      "kind": "report",
+      "title": "Meta nears AI chip deals worth tens of billions with Crux AI, Google - report",
+      "url": "https://finnhub.io/api/news?id=8e3b2a687fefa04586eedc85e30059a5fc9073fbc0deb9f2c63fd03074ab6e67",
+      "source": "Yahoo",
+      "published": "2026-12-02T19:48+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.6,
+      "reaction": "muted",
+      "change": -0.26
+     },
+     {
+      "kind": "report",
+      "title": "Alphabet (GOOGL) Says Recursive Self Improvement Is Shaping Its Newest AI Models",
+      "url": "https://finnhub.io/api/news?id=992a5a5af5f5299a4430ceb6544903d350464717ef8b655c93e502aabd3bf5cf",
+      "source": "Yahoo",
+      "published": "2026-11-30T19:09+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 2.0,
-      "reaction": "pending",
-      "change": null
+      "points": 0.5,
+      "reaction": "confirmed",
+      "change": 1.02
+     }
+    ],
+    "excess_pct": 7.1,
+    "divergence": null
+   },
+   "SMH": {
+    "name": "Semiconductors",
+    "score": -1.71,
+    "tone": "negative",
+    "stories": 176,
+    "reactions": {
+     "confirmed": 92,
+     "faded": 56,
+     "muted": 0,
+     "pending": 28
+    },
+    "top": [
+     {
+      "kind": "report",
+      "title": "Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony",
+      "url": "https://finnhub.io/api/news?id=0614f3d32ea0fbf2708d399f9c1eb35fb74db41c8918c8be6a8c2450e806803f",
+      "source": "Yahoo",
+      "published": "2026-12-03T19:19+00:00",
+      "headlines": 6,
+      "direction": "negative",
+      "strength": 2,
+      "points": -2.0,
+      "reaction": "faded",
+      "change": 2.98
+     },
+     {
+      "kind": "report",
+      "title": "Nvidia Faces Potential China Chip Spending Pullback as Tencent, Alibaba and ByteDance Reconsider Billions in Orders: Report",
+      "url": "https://finnhub.io/api/news?id=ff8d9d7b63e3b3a4d8b7617b84e2a16236de2366ef5f92abc2bfa4564a61de7f",
+      "source": "Benzinga",
+      "published": "2026-12-02T07:31+00:00",
+      "headlines": 5,
+      "direction": "negative",
+      "strength": 2,
+      "points": -1.19,
+      "reaction": "confirmed",
+      "change": -2.48
+     },
+     {
+      "kind": "report",
+      "title": "Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96",
+      "url": "https://finnhub.io/api/news?id=cb36ca5e3952f70af57248710644c0c5f990e37ee1c797ac0430126ea58c2722",
+      "source": "Yahoo",
+      "published": "2026-12-02T17:19+00:00",
+      "headlines": 1,
+      "direction": "negative",
+      "strength": 2,
+      "points": -1.19,
+      "reaction": "confirmed",
+      "change": -2.48
+     }
+    ],
+    "excess_pct": -3.36,
+    "divergence": null
+   },
+   "LAZR": {
+    "name": "Photonics",
+    "score": 4.01,
+    "tone": "strongly positive",
+    "stories": 23,
+    "reactions": {
+     "confirmed": 14,
+     "faded": 3,
+     "muted": 0,
+     "pending": 6
+    },
+    "top": [
+     {
+      "kind": "report",
+      "title": "Coherent Soars 41% in a Week as AI Optics Rebound and a Director Buys More Than $50 Million of Stock",
+      "url": "https://finnhub.io/api/news?id=34348925f265e303f8b9dee3a61af674e28671b3755ad627925168fc473e22ee",
+      "source": "Yahoo",
+      "published": "2026-12-03T16:36+00:00",
+      "headlines": 3,
+      "direction": "positive",
+      "strength": 2,
+      "points": 1.5,
+      "reaction": "confirmed",
+      "change": 5.32
      },
      {
       "kind": "report",
@@ -5379,8 +5391,8 @@
       "change": 5.41
      }
     ],
-    "excess_pct": -6.05,
-    "divergence": "good_news_lagging"
+    "excess_pct": 5.61,
+    "divergence": null
    }
   }
  }
