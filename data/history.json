@@ -178,6 +178,24 @@
     "sector": false,
     "nvda": true
    }
+  },
+  {
+   "date": "2026-12-04",
+   "verdict": "No panic, no bottom to call",
+   "count": 1,
+   "catalyst": false,
+   "capped": false,
+   "archived": true,
+   "session": "before_open",
+   "in_drawdown": false,
+   "drawdown_pct": -5.1226,
+   "met": {
+    "vix": false,
+    "fed": false,
+    "margin": false,
+    "sector": false,
+    "nvda": true
+   }
   }
  ],
  "signals": []
