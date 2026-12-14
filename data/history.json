@@ -289,19 +289,19 @@
   },
   {
    "date": "2026-12-14",
-   "verdict": "No panic, no bottom to call",
-   "count": 1,
-   "catalyst": false,
+   "verdict": "Getting closer",
+   "count": 2,
+   "catalyst": true,
    "capped": false,
    "archived": true,
-   "session": "before_open",
-   "in_drawdown": false,
-   "drawdown_pct": -9.4726,
+   "session": "after_close",
+   "in_drawdown": true,
+   "drawdown_pct": -10.4815,
    "met": {
     "vix": false,
     "fed": false,
     "margin": false,
-    "sector": false,
+    "sector": true,
     "nvda": true
    }
   }
