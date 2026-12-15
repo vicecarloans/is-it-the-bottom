@@ -1,16 +1,16 @@
 {
  "as_of": "2026-12-15",
- "generated_at": "2026-12-15T13:51:46+00:00",
+ "generated_at": "2026-12-15T21:51:46+00:00",
  "verdict": "Getting closer",
  "count": 2,
  "total": 5,
  "backtested": false,
  "drawdown": {
-  "pct": -10.4815,
+  "pct": -11.6187,
   "peak_date": "2026-10-06",
   "in_drawdown": true,
   "threshold_pct": -10.0,
-  "data_date": "2026-12-14"
+  "data_date": "2026-12-15"
  },
  "base_verdict": "No",
  "catalyst": {
@@ -34,14 +34,14 @@
  "override": {
   "capped": false,
   "reasons": [],
-  "hy_level": 3.8,
-  "hy_change": 1.14,
-  "data_date": "2026-12-11"
+  "hy_level": 3.85,
+  "hy_change": 1.17,
+  "data_date": "2026-12-14"
  },
  "digest": {
-  "summary": "US stocks are described as having lost momentum into year-end, with the S&P 500 about 10.5% below its one-year high. CNBC's Santoli says the market has lost its usual year-end lift. Headlines on Dec. 15 include a Nvidia payment-terms extension for Amazon and Meta, Oracle's stronger-than-expected results supporting AI infrastructure demand, and futures rising ahead of inflation data, while Nvidia is reported to have suspended some China chip shipments amid scrutiny. Analyst year-end forecasts for the S&P 500 in 2027 range from 7,800 (Bank of America) to 9,000 (Deutsche Bank).",
-  "fed_tone": "unclear",
-  "fed_note": "Headlines show gold falling on hawkish Fed bets from higher energy prices, while gold rose on easing yields ahead of inflation data, so the Fed outlook is mixed and no clear policy signal is reported.",
+  "summary": "US stocks are described as weak, with the S&P 500 about 11.6% below its one-year high. Reuters reports that a hotter-than-expected core producer price reading and a drop in financial shares weighed on indexes, and the market is still reacting to Nvidia's slide after reports of halted China-compliant AI chip shipments. Falling oil prices, which hit a four-month low on demand worries, are cited as a possible relief for inflation pressure. Headlines describe the market as having lost momentum into year-end.",
+  "fed_tone": "hawkish",
+  "fed_note": "Reuters notes that inflation fears keep bets on a Fed rate hike alive, while the Fed's own December statement and projections are listed without details in the headlines.",
   "sector_note": "The headlines do not say why the communication services sector (XLC) is holding up.",
   "systemic_flag": false,
   "systemic_event": "",
@@ -49,51 +49,45 @@
   "huang_note": "",
   "sources": [
    {
+    "title": "US monthly producer prices ease; underlying trend firmer - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZDBXM09LSE5KNmtFLXVoOE55N08zcmFqRW1jVTh5eTl2bUZiZkFrZzZiVmJhdWNZRkp0NDVHWnJVdTdlMEhObVhXNFJXWlVMQkt6cTh5T0dqQUhqMEFQSDIxTElRX1N3bEZvSkdlUTZUbllfLWZoLXctYWozMFZKeTVjZ0NxVmdtY1EtbEF4YUV1QmVPdlpWTThpR3FsSkVwaHlINXBhUQ?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Update: US Equity Indexes Drop as Financials Hit Bear Market Amid Hotter Core Producer Prices, Nvidia Weighs",
+    "url": "https://finnhub.io/api/news?id=3e95c2b757b2c91d756134f208b31924f6ac2ba65958313c82c2f73a3dda6c3e",
+    "source": "Yahoo",
+    "date": "2026-12-15"
+   },
+   {
+    "title": "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments",
+    "url": "https://finnhub.io/api/news?id=e3d165cf7e05767d79493c2a62811c7c4143c917723e914ae31fcb1486d3d8dd",
+    "source": "Yahoo",
+    "date": "2026-12-15"
+   },
+   {
     "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
     "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
     "source": "CNBC",
     "date": "2026-12-15"
    },
    {
-    "title": "Stock Futures Rise Ahead Of PPI Data \u2014 NVDA, ORCL, AZN, ZEC In Focus",
-    "url": "https://finnhub.io/api/news?id=b4e77c5d5df7b7b4c83afc3868e28f9174932aff2f416e5cb961388100909169",
-    "source": "Yahoo",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
-    "url": "https://finnhub.io/api/news?id=0cb1f476a358ae50248ab72fc24aa48559a92f233ba773799b1867229122d602",
-    "source": "Yahoo",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "Nvidia Gives Amazon 364 Days to Pay for AI Chips in Stunning Deal",
-    "url": "https://finnhub.io/api/news?id=969568a4d5091bdb36975a30b1396f035ffa59d62918bd1c75922d070daa9e2b",
-    "source": "Yahoo",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "Nvidia Reportedly Suspends Shipments of US-Approved AI Chips to China Amid Regulatory Scrutiny",
-    "url": "https://finnhub.io/api/news?id=a8faaf559ee60d4b809d01db3e188c7bc54463f6732e7e76190a3bacb74dbb6e",
-    "source": "Yahoo",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "Goldman Sachs and Morgan Stanley Agree on 8,700 for the S&P 500 in 2027. BofA Disagrees",
-    "url": "https://finnhub.io/api/news?id=1abe84c6b1202ff9109bea438ed2ad714dd1fcbf310766f60293b97ae9e22357",
-    "source": "Yahoo",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-    "source": "Reuters",
-    "date": "2026-12-14"
-   },
-   {
-    "title": "Gold gains 1% as US yields ease ahead of inflation data - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-    "source": "Reuters",
+    "title": "How falling oil prices can take pressure off the Fed and help stocks",
+    "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+    "source": "CNBC",
     "date": "2026-12-15"
    }
   ]
@@ -103,7 +97,7 @@
    "key": "vix",
    "name": "VIX above 30",
    "met": false,
-   "value": "23.5",
+   "value": "25.4",
    "threshold": "closed above 30 in the last 10 trading days",
    "data_date": "2026-12-15",
    "detail": "10-day peak 26.2 on 2026-12-10",
@@ -613,7 +607,7 @@
      ],
      [
       "2026-12-15",
-      23.5
+      25.4
      ]
     ],
     "threshold": 30.0
@@ -623,18 +617,14 @@
    "key": "fed",
    "name": "Fed not signaling hikes",
    "met": false,
-   "value": "+0.49 pts",
+   "value": "+0.47 pts",
    "threshold": "2y yield minus Fed upper target <= +0.10 pts, no hike in 56 days",
-   "data_date": "2026-12-11",
-   "detail": "2y 4.74%, Fed upper target 4.25%, raised from 4.00% within 56 days",
+   "data_date": "2026-12-14",
+   "detail": "2y 4.72%, Fed upper target 4.25%, raised from 4.00% within 56 days",
    "stale": false,
    "spark": {
     "label": "2-year yield minus Fed target, pts",
     "points": [
-     [
-      "2026-06-11",
-      0.3
-     ],
      [
       "2026-06-12",
       0.34
@@ -1134,6 +1124,10 @@
      [
       "2026-12-11",
       0.49
+     ],
+     [
+      "2026-12-14",
+      0.47
      ]
     ],
     "threshold": 0.1
@@ -1471,18 +1465,14 @@
    "key": "sector",
    "name": "A clear leading sector",
    "met": true,
-   "value": "XLC +7.6 pts vs SPY",
+   "value": "XLC +8.6 pts vs SPY",
    "threshold": "top sector beats SPY by 5+ pts over 20 days, top on 10 of the last 15 days",
-   "data_date": "2026-12-14",
-   "detail": "XLC was the top sector on 10 of the last 15 trading days",
+   "data_date": "2026-12-15",
+   "detail": "XLC was the top sector on 11 of the last 15 trading days",
    "stale": false,
    "spark": {
     "label": "XLC return minus SPY over 20 days, pts",
     "points": [
-     [
-      "2026-06-12",
-      -4.1654
-     ],
      [
       "2026-06-15",
       -6.2852
@@ -1982,6 +1972,10 @@
      [
       "2026-12-14",
       7.6467
+     ],
+     [
+      "2026-12-15",
+      8.6021
      ]
     ],
     "threshold": 5.0
@@ -2009,11 +2003,6 @@
   }
  ],
  "market": [
-  [
-   "2024-11-15",
-   572.54,
-   0.0
-  ],
   [
    "2024-11-18",
    574.88,
@@ -2301,7 +2290,7 @@
   ],
   [
    "2025-02-12",
-   591.74,
+   591.73,
    -1.05
   ],
   [
@@ -4608,25 +4597,56 @@
    "2026-12-14",
    697.43,
    -10.48
+  ],
+  [
+   "2026-12-15",
+   688.57,
+   -11.62
   ]
  ],
  "errors": {},
- "session": "before_open",
+ "session": "after_close",
  "news_scores": {
   "as_of": "2026-12-15",
   "window_days": 20,
   "macro": {
    "name": "Market overall",
-   "score": -13.78,
+   "score": -15.16,
    "tone": "strongly negative",
-   "stories": 526,
+   "stories": 523,
    "reactions": {
-    "confirmed": 141,
-    "faded": 77,
+    "confirmed": 153,
+    "faded": 87,
     "muted": 222,
-    "pending": 86
+    "pending": 61
    },
    "top": [
+    {
+     "kind": "report",
+     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+     "url": "https://finnhub.io/api/news?id=35caf63a71f59965f05d098ddeb2ac7bab6521dec8b6b1d3b5be6478aefbf83d",
+     "source": "CNBC",
+     "published": "2026-12-14T23:29+00:00",
+     "headlines": 1,
+     "direction": "negative",
+     "channel": "other",
+     "points": -1.0,
+     "reaction": "confirmed",
+     "change": -1.27
+    },
+    {
+     "kind": "report",
+     "title": "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments",
+     "url": "https://finnhub.io/api/news?id=e3d165cf7e05767d79493c2a62811c7c4143c917723e914ae31fcb1486d3d8dd",
+     "source": "Yahoo",
+     "published": "2026-12-15T18:55+00:00",
+     "headlines": 4,
+     "direction": "negative",
+     "channel": "geopolitics",
+     "points": -1.0,
+     "reaction": "confirmed",
+     "change": -1.27
+    },
     {
      "kind": "report",
      "title": "BMO Capital Downgrades Sherwin-Williams to Market Perform, Raises Price Target to $375",
@@ -4639,58 +4659,45 @@
      "points": -0.79,
      "reaction": "confirmed",
      "change": -1.11
-    },
-    {
-     "kind": "report",
-     "title": "What Just Happened To Chevron Stock On Friday?",
-     "url": "https://finnhub.io/api/news?id=bcd75cbfd2e177f3d633ced2b383d90d495edf827a1a9c1824b433fcb1d2640d",
-     "source": "Yahoo",
-     "published": "2026-12-14T12:13+00:00",
-     "headlines": 1,
-     "direction": "negative",
-     "channel": "geopolitics",
-     "points": -0.79,
-     "reaction": "confirmed",
-     "change": -1.11
-    },
-    {
-     "kind": "report",
-     "title": "Nvidia faces custom chip competition as BofA cuts forecasts",
-     "url": "https://finnhub.io/api/news?id=a177ee08f80fde5531373d9a3908b181d866813280df322831b10f341b1b6a17",
-     "source": "Yahoo",
-     "published": "2026-12-14T17:31+00:00",
-     "headlines": 1,
-     "direction": "negative",
-     "channel": "earnings",
-     "points": -0.79,
-     "reaction": "confirmed",
-     "change": -1.11
     }
    ],
    "channels": {
-    "geopolitics": -7.44,
-    "earnings": 5.37,
+    "geopolitics": -8.13,
+    "policy": -4.29,
     "rates": -4.04,
-    "policy": -3.54,
+    "growth": 3.7,
+    "earnings": 3.3,
     "inflation": -2.3,
-    "other": -1.35,
-    "credit": -1.12,
-    "growth": 0.64
+    "other": -2.28,
+    "credit": -1.12
    }
   },
   "lines": {
    "XLK": {
     "name": "Technology",
-    "score": -15.78,
+    "score": -19.57,
     "tone": "strongly negative",
-    "stories": 333,
+    "stories": 321,
     "reactions": {
      "confirmed": 156,
-     "faded": 90,
-     "muted": 21,
-     "pending": 66
+     "faded": 89,
+     "muted": 40,
+     "pending": 36
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "url": "https://finnhub.io/api/news?id=35caf63a71f59965f05d098ddeb2ac7bab6521dec8b6b1d3b5be6478aefbf83d",
+      "source": "CNBC",
+      "published": "2026-12-14T23:29+00:00",
+      "headlines": 1,
+      "direction": "negative",
+      "strength": 2,
+      "points": -2.0,
+      "reaction": "muted",
+      "change": 0.49
+     },
      {
       "kind": "report",
       "title": "Sector Update: Tech Stocks Fall Monday Afternoon",
@@ -4706,99 +4713,86 @@
      },
      {
       "kind": "report",
-      "title": "Congress Is Racing to Restrict Foreign Chip Sales. What It Means for Nvidia.",
-      "url": "https://finnhub.io/api/news?id=3d69ec2fd0080a0f3687ae9f6b5e6f4b7bde429aa1dff410cde0a7a0f081dc95",
+      "title": "Applied Materials Stocks Fall 8.92% as Export-Control Risk Returns to Toolmakers",
+      "url": "https://finnhub.io/api/news?id=3a960f02f059eb891100be3734ace9354654368ff4371075a9d577b770631514",
       "source": "Yahoo",
-      "published": "2026-12-15T10:15+00:00",
+      "published": "2026-12-11T17:33+00:00",
       "headlines": 1,
       "direction": "negative",
       "strength": 2,
-      "points": -1.5,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Nvidia Reportedly Suspends Shipments of US-Approved AI Chips to China Amid Regulatory Scrutiny",
-      "url": "https://finnhub.io/api/news?id=a8faaf559ee60d4b809d01db3e188c7bc54463f6732e7e76190a3bacb74dbb6e",
-      "source": "Yahoo",
-      "published": "2026-12-15T11:15+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -1.5,
-      "reaction": "pending",
-      "change": null
+      "points": -1.26,
+      "reaction": "faded",
+      "change": 0.96
      }
     ],
-    "excess_pct": -2.49,
+    "excess_pct": -0.8,
     "divergence": null
    },
    "XLF": {
     "name": "Financials",
-    "score": -0.1,
-    "tone": "mixed or quiet",
-    "stories": 65,
+    "score": -2.54,
+    "tone": "negative",
+    "stories": 68,
     "reactions": {
      "confirmed": 24,
      "faded": 15,
-     "muted": 17,
-     "pending": 9
+     "muted": 22,
+     "pending": 7
     },
     "top": [
      {
       "kind": "report",
-      "title": "Dow Jones Decliners in Today's US Session: Boeing, Sherwin-Williams, Microsoft and JPMorgan Chase",
-      "url": "https://finnhub.io/api/news?id=f72aa57974edeb1d3b55537d653e74d318e68f99a49bc2d37c15827ba80545bf",
-      "source": "ChartMill",
-      "published": "2026-12-14T20:10+00:00",
+      "title": "Update: US Equity Indexes Drop as Financials Hit Bear Market Amid Hotter Core Producer Prices, Nvidia Weighs",
+      "url": "https://finnhub.io/api/news?id=3e95c2b757b2c91d756134f208b31924f6ac2ba65958313c82c2f73a3dda6c3e",
+      "source": "Yahoo",
+      "published": "2026-12-15T19:27+00:00",
+      "headlines": 1,
+      "direction": "negative",
+      "strength": 2,
+      "points": -1.5,
+      "reaction": "muted",
+      "change": -0.31
+     },
+     {
+      "kind": "report",
+      "title": "Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
+      "url": "https://finnhub.io/api/news?id=27e1ae8aa8b067e81e95a0ace852bec9d5372ded3fc1b910b10075e4fad679fc",
+      "source": "Yahoo",
+      "published": "2026-12-15T17:33+00:00",
+      "headlines": 2,
+      "direction": "negative",
+      "strength": 1,
+      "points": -0.75,
+      "reaction": "muted",
+      "change": -0.31
+     },
+     {
+      "kind": "report",
+      "title": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers\u2014here's what you can do",
+      "url": "https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html",
+      "source": "CNBC",
+      "published": "2026-12-15T19:10+00:00",
       "headlines": 1,
       "direction": "negative",
       "strength": 1,
-      "points": -0.6,
+      "points": -0.75,
       "reaction": "muted",
-      "change": -0.08
-     },
-     {
-      "kind": "report",
-      "title": "Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade",
-      "url": "https://finnhub.io/api/news?id=36dbed6b92d637421307f17a4deb6abd9f45475ca2983324438f8151218c465c",
-      "source": "Yahoo",
-      "published": "2026-12-04T17:45+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -0.4,
-      "reaction": "faded",
-      "change": 1.24
-     },
-     {
-      "kind": "report",
-      "title": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking",
-      "url": "https://finnhub.io/api/news?id=39bcffae9064ada5292e6c2c471c06497cd15a47a69bf2f066c252f7ea704b4c",
-      "source": "Yahoo",
-      "published": "2026-12-03T19:08+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -0.31,
-      "reaction": "confirmed",
-      "change": -1.11
+      "change": -0.31
      }
     ],
-    "excess_pct": -1.01,
+    "excess_pct": -2.29,
     "divergence": null
    },
    "XLE": {
     "name": "Energy",
-    "score": 6.11,
+    "score": 7.11,
     "tone": "strongly positive",
-    "stories": 116,
+    "stories": 112,
     "reactions": {
-     "confirmed": 44,
-     "faded": 16,
-     "muted": 33,
-     "pending": 23
+     "confirmed": 45,
+     "faded": 19,
+     "muted": 31,
+     "pending": 17
     },
     "top": [
      {
@@ -4841,88 +4835,101 @@
       "change": -5.06
      }
     ],
-    "excess_pct": -2.74,
+    "excess_pct": -3.62,
     "divergence": "good_news_lagging"
    },
    "XLV": {
     "name": "Health care",
-    "score": 4.93,
-    "tone": "strongly positive",
-    "stories": 71,
+    "score": 0.43,
+    "tone": "mixed or quiet",
+    "stories": 66,
     "reactions": {
      "confirmed": 28,
      "faded": 20,
-     "muted": 5,
-     "pending": 18
+     "muted": 9,
+     "pending": 9
     },
     "top": [
      {
       "kind": "report",
-      "title": "AZN, RYTM Stocks In Focus: AstraZeneca Strikes $10.1B Deal For Rare Obesity Drugmaker Rhythm Pharmaceuticals",
-      "url": "https://finnhub.io/api/news?id=8ba2be5093c828818115079fa4edb25d9252de4e153c87d3d746a72d8c610f4a",
+      "title": "UnitedHealth wins dismissal of DOJ Medicare fraud case",
+      "url": "https://finnhub.io/api/news?id=97e9512ea892cf44c7aac6ced72b64a32372ca0294f3a0ecaa30f982d9b91149",
       "source": "Yahoo",
-      "published": "2026-12-15T09:00+00:00",
-      "headlines": 1,
+      "published": "2026-12-15T13:53+00:00",
+      "headlines": 2,
       "direction": "positive",
       "strength": 2,
       "points": 2.0,
-      "reaction": "pending",
-      "change": null
+      "reaction": "muted",
+      "change": -0.14
      },
      {
       "kind": "report",
-      "title": "What Is Eli Lilly (LLY) Really Gaining From Its New Myelofibrosis Trial Data?",
-      "url": "https://finnhub.io/api/news?id=a06615cac737536e1d1526d1f72d66dba0d1ebff33fbfd24ac7a65f1b5dddd2a",
+      "title": "MBX Biosciences Soars 59% on Obesity Trial Results: CEO Says Data \u201cExceeded the Ambitious Target Profile\u201d",
+      "url": "https://finnhub.io/api/news?id=ad0f3f830c4fed4949169ce751fd17dcc3517c5e3647dceeed5d5220f6d67bcb",
       "source": "Yahoo",
-      "published": "2026-12-15T03:13+00:00",
+      "published": "2026-12-09T17:01+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 1.5,
-      "reaction": "pending",
-      "change": null
+      "points": 0.6,
+      "reaction": "faded",
+      "change": -0.75
      },
      {
       "kind": "report",
-      "title": "Glaukos Announces Participation in J.P. Morgan Healthcare Conference",
-      "url": "https://finnhub.io/api/news?id=c4c15c87c5ad01c90c45a1a221122a826896d08249b62e83b123eb25cc4819f0",
+      "title": "Why Shares in MBX Biosciences Surged More Than 60% on Weight-Loss Drug Trial Results",
+      "url": "https://finnhub.io/api/news?id=cd83a8b3f0b2240bc78d2bfef7baa619b0ee20251cc5bce624a10ab37de55776",
       "source": "Yahoo",
-      "published": "2026-12-15T12:00+00:00",
+      "published": "2026-12-09T19:40+00:00",
       "headlines": 1,
       "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
+      "strength": 2,
+      "points": 0.6,
+      "reaction": "faded",
+      "change": -0.75
      }
     ],
-    "excess_pct": 2.01,
+    "excess_pct": 0.56,
     "divergence": null
    },
    "XLY": {
     "name": "Consumer discretionary",
-    "score": 5.81,
-    "tone": "strongly positive",
-    "stories": 92,
+    "score": 3.02,
+    "tone": "positive",
+    "stories": 94,
     "reactions": {
      "confirmed": 22,
      "faded": 22,
-     "muted": 32,
-     "pending": 16
+     "muted": 39,
+     "pending": 11
     },
     "top": [
      {
       "kind": "report",
-      "title": "Tesla Says \u2018Software Is Ready To Go\u2019 After Securing Much-Awaited EU Backing For Assisted Driving Rollout",
-      "url": "https://finnhub.io/api/news?id=e4ef2d3af828d1386ace9cc4da78ea7783b2861a130b222a54e2ce475419474c",
+      "title": "Tesla Stocks Climb 3.51% After EU Member States Back Assisted Driving Bloc-Wide",
+      "url": "https://finnhub.io/api/news?id=bafcdfe5b792a3534cee4cb2820e1f9d0666dfec9cbfc8aeb434abd5b34f1a8d",
       "source": "Yahoo",
-      "published": "2026-12-15T12:30+00:00",
+      "published": "2026-12-15T18:24+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 2.0,
-      "reaction": "pending",
-      "change": null
+      "points": 1.5,
+      "reaction": "muted",
+      "change": -0.26
+     },
+     {
+      "kind": "report",
+      "title": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
+      "url": "https://finnhub.io/api/news?id=2e4354b64376e37e5abded9e4e311125cb58f2af347cdc1766b18c3afe4b77db",
+      "source": "Yahoo",
+      "published": "2026-12-15T19:39+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 1.5,
+      "reaction": "muted",
+      "change": -0.26
      },
      {
       "kind": "report",
@@ -4936,89 +4943,76 @@
       "points": 1.19,
       "reaction": "confirmed",
       "change": 1.25
-     },
-     {
-      "kind": "report",
-      "title": "Santander and Amazon launch instalment payments in Ireland",
-      "url": "https://finnhub.io/api/news?id=724ec165f8251059bf5487bd28d092ae6028bc75f1bfcc921034c4f2e62af328",
-      "source": "Yahoo",
-      "published": "2026-12-15T11:57+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
      }
     ],
-    "excess_pct": 3.76,
+    "excess_pct": 3.14,
     "divergence": null
    },
    "XLP": {
     "name": "Consumer staples",
-    "score": -0.41,
+    "score": 0.97,
     "tone": "mixed or quiet",
-    "stories": 50,
+    "stories": 45,
     "reactions": {
      "confirmed": 23,
      "faded": 13,
      "muted": 4,
-     "pending": 10
+     "pending": 5
     },
     "top": [
      {
       "kind": "report",
-      "title": "Costco\u2019s CFO just warned which big-ticket items are getting pricier",
-      "url": "https://finnhub.io/api/news?id=3d3dde5a36a005d1ea26b33ba74ecb010536dd31304942bcf8d44cd032f1af73",
+      "title": "What Is Costco (COST) Asking Of Its Wellness Push With This Online Launch?",
+      "url": "https://finnhub.io/api/news?id=33cb04c6b05dadf9ad6070ecf74f6dc018be04a0e05037da2b9ddf823561ed29",
       "source": "Yahoo",
-      "published": "2026-12-15T02:03+00:00",
+      "published": "2026-12-14T19:07+00:00",
       "headlines": 1,
-      "direction": "negative",
+      "direction": "positive",
       "strength": 1,
-      "points": -0.75,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "Costco Is Up 17% in a Year. Jefferies Says That\u2019s Enough",
-      "url": "https://finnhub.io/api/news?id=1413fce1b4ba45eb4465a6ec429fda663cb0aaee8c9ad3cd7505c83e402ea780",
-      "source": "Yahoo",
-      "published": "2026-12-15T06:41+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 1,
-      "points": -0.75,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-      "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-      "source": "CNBC",
-      "published": "2026-12-11T16:07+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 1,
-      "points": -0.47,
+      "points": 0.6,
       "reaction": "confirmed",
-      "change": -0.96
+      "change": 0.86
+     },
+     {
+      "kind": "report",
+      "title": "What Is Procter & Gamble (PG) Trying To Achieve With Brand OS?",
+      "url": "https://finnhub.io/api/news?id=b23b028e9398eb078ea59a6bba9b269ace89a6d2f62554675720271b6415fb2a",
+      "source": "Yahoo",
+      "published": "2026-12-14T17:09+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.4,
+      "reaction": "confirmed",
+      "change": 0.86
+     },
+     {
+      "kind": "report",
+      "title": "Costco's November Sales Surge as Its Value Strategy Pays Off",
+      "url": "https://finnhub.io/api/news?id=e6a53642a47e2c60cf4f00681e04af1abd72c15a513993184df5338d9addb054",
+      "source": "Yahoo",
+      "published": "2026-12-03T17:12+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 0.31,
+      "reaction": "muted",
+      "change": -0.01
      }
     ],
-    "excess_pct": 3.97,
+    "excess_pct": 1.87,
     "divergence": null
    },
    "XLI": {
     "name": "Industrials",
-    "score": -6.14,
+    "score": -4.93,
     "tone": "strongly negative",
-    "stories": 108,
+    "stories": 109,
     "reactions": {
-     "confirmed": 36,
-     "faded": 27,
-     "muted": 25,
-     "pending": 20
+     "confirmed": 38,
+     "faded": 33,
+     "muted": 24,
+     "pending": 14
     },
     "top": [
      {
@@ -5061,19 +5055,19 @@
       "change": 0.4
      }
     ],
-    "excess_pct": 3.62,
+    "excess_pct": 3.04,
     "divergence": "bad_news_leading"
    },
    "XLB": {
     "name": "Materials",
-    "score": -0.57,
+    "score": -1.23,
     "tone": "mixed or quiet",
-    "stories": 25,
+    "stories": 26,
     "reactions": {
-     "confirmed": 10,
-     "faded": 6,
-     "muted": 6,
-     "pending": 3
+     "confirmed": 11,
+     "faded": 8,
+     "muted": 5,
+     "pending": 2
     },
     "top": [
      {
@@ -5091,6 +5085,19 @@
      },
      {
       "kind": "report",
+      "title": "Iran gas shortage hits industrial users as winter home heating demand rises - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVhaYnZTOGl2SnlqNDJKdlNTVkZ4NUdOYzZhQ0VJOTRLZUEweFo4dVd3bGk4ZDBEeGk2QUVZVDA0N1Z4clZOM3llVW1OMFE2MGhnQWNSaHM2N0o2cHFxSTctaFR2ZFk5ZkFLOHU4S0hlWkRGMHhrMjJRMVlWQTh0bFprWFREVVdtUmd4b09hRExwZ3k0dThndk5ZRU9SZWlxSlNHQVdrb0hCdjlpX2lKWHc1UTlXZm5fVTJoMXJsQ05jZw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-15T17:12+00:00",
+      "headlines": 1,
+      "direction": "negative",
+      "strength": 1,
+      "points": -0.75,
+      "reaction": "confirmed",
+      "change": -0.97
+     },
+     {
+      "kind": "report",
       "title": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
       "source": "Reuters",
@@ -5101,36 +5108,36 @@
       "points": -0.38,
       "reaction": "confirmed",
       "change": -0.99
-     },
-     {
-      "kind": "report",
-      "title": "Top fertilizer makers face antitrust allegations from Missouri - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmdReEt0MjBfcy0zbk5xQ0lpLTZiR18wN2F3dzJTUkltZWMyS29uNGFKUEdjNkRwTVp4SmNVb01McVRacDhTTzJCZXd0WmZPLVQwZkpEcDBMaHVLcndiWk5TSVdlaGl4d19MeW9RajhwWFVmZEJzNXlybGtYY1YyakFwUlZvLUoxdkl6UXpZc0t0cVdQa0Fod0NPcDFoQjdiRXFrQ3ZzTFFOUXpZUnkw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-10T16:36+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 1,
-      "points": -0.38,
-      "reaction": "confirmed",
-      "change": -0.99
      }
     ],
-    "excess_pct": 1.56,
+    "excess_pct": 0.2,
     "divergence": null
    },
    "XLU": {
     "name": "Utilities",
-    "score": 1.41,
-    "tone": "mixed or quiet",
+    "score": 2.06,
+    "tone": "positive",
     "stories": 58,
     "reactions": {
-     "confirmed": 20,
+     "confirmed": 23,
      "faded": 12,
      "muted": 22,
-     "pending": 4
+     "pending": 1
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "Southern Power Donates $2 Million to Sun to Shell Fund for Desert Tortoise Conservation",
+      "url": "https://finnhub.io/api/news?id=ab75071fecd157d7da49aebd7720b2e72512a385605dd7a35ec232bd7e7b40ba",
+      "source": "Yahoo",
+      "published": "2026-12-15T17:50+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.75,
+      "reaction": "confirmed",
+      "change": 0.65
+     },
      {
       "kind": "report",
       "title": "Dominion Energy (D) Reaches Deal To End V.C. Summer Charge Early",
@@ -5156,22 +5163,9 @@
       "points": 0.3,
       "reaction": "muted",
       "change": -0.05
-     },
-     {
-      "kind": "report",
-      "title": "Trump, Dimon Tout Work to Protect Infrastructure at AI Meeting",
-      "url": "https://finnhub.io/api/news?id=57c9a3c3c4d72b5cd6d7787f35d4498c4342e1560abe22977a76d3272717509d",
-      "source": "Yahoo",
-      "published": "2026-12-09T22:27+00:00",
-      "headlines": 2,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.25,
-      "reaction": "confirmed",
-      "change": 1.01
      }
     ],
-    "excess_pct": 3.26,
+    "excess_pct": 1.89,
     "divergence": null
    },
    "XLRE": {
@@ -5180,10 +5174,10 @@
     "tone": "mixed or quiet",
     "stories": 34,
     "reactions": {
-     "confirmed": 12,
+     "confirmed": 14,
      "faded": 12,
      "muted": 6,
-     "pending": 4
+     "pending": 2
     },
     "top": [
      {
@@ -5192,12 +5186,12 @@
       "url": "https://finnhub.io/api/news?id=0625730eb8c21d3919cfbdfeb5a6bebbfc89848537647086d100997e03e8a142",
       "source": "Yahoo",
       "published": "2026-12-15T09:52+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "positive",
       "strength": 1,
       "points": 1.0,
-      "reaction": "pending",
-      "change": null
+      "reaction": "confirmed",
+      "change": 1.2
      },
      {
       "kind": "report",
@@ -5226,19 +5220,19 @@
       "change": 1.05
      }
     ],
-    "excess_pct": 5.68,
+    "excess_pct": 5.27,
     "divergence": null
    },
    "XLC": {
     "name": "Communication services",
-    "score": 3.51,
-    "tone": "positive",
-    "stories": 77,
+    "score": 4.01,
+    "tone": "strongly positive",
+    "stories": 74,
     "reactions": {
      "confirmed": 31,
      "faded": 29,
      "muted": 5,
-     "pending": 12
+     "pending": 9
     },
     "top": [
      {
@@ -5281,33 +5275,46 @@
       "change": -0.8
      }
     ],
-    "excess_pct": 7.7,
+    "excess_pct": 8.06,
     "divergence": null
    },
    "SMH": {
     "name": "Semiconductors",
-    "score": -14.61,
+    "score": -16.53,
     "tone": "strongly negative",
-    "stories": 315,
+    "stories": 310,
     "reactions": {
      "confirmed": 151,
-     "faded": 114,
-     "muted": 0,
-     "pending": 50
+     "faded": 115,
+     "muted": 16,
+     "pending": 28
     },
     "top": [
      {
       "kind": "report",
-      "title": "Nvidia Reportedly Suspends Shipments of US-Approved AI Chips to China Amid Regulatory Scrutiny",
-      "url": "https://finnhub.io/api/news?id=a8faaf559ee60d4b809d01db3e188c7bc54463f6732e7e76190a3bacb74dbb6e",
-      "source": "Yahoo",
-      "published": "2026-12-15T11:15+00:00",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "url": "https://finnhub.io/api/news?id=35caf63a71f59965f05d098ddeb2ac7bab6521dec8b6b1d3b5be6478aefbf83d",
+      "source": "CNBC",
+      "published": "2026-12-14T23:29+00:00",
       "headlines": 1,
       "direction": "negative",
-      "strength": 3,
-      "points": -2.25,
-      "reaction": "pending",
-      "change": null
+      "strength": 2,
+      "points": -2.0,
+      "reaction": "muted",
+      "change": -0.01
+     },
+     {
+      "kind": "report",
+      "title": "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments",
+      "url": "https://finnhub.io/api/news?id=e3d165cf7e05767d79493c2a62811c7c4143c917723e914ae31fcb1486d3d8dd",
+      "source": "Yahoo",
+      "published": "2026-12-15T18:55+00:00",
+      "headlines": 4,
+      "direction": "negative",
+      "strength": 2,
+      "points": -2.0,
+      "reaction": "muted",
+      "change": -0.01
      },
      {
       "kind": "report",
@@ -5321,77 +5328,64 @@
       "points": -1.89,
       "reaction": "faded",
       "change": 3.02
-     },
-     {
-      "kind": "report",
-      "title": "Nvidia faces custom chip competition as BofA cuts forecasts",
-      "url": "https://finnhub.io/api/news?id=a177ee08f80fde5531373d9a3908b181d866813280df322831b10f341b1b6a17",
-      "source": "Yahoo",
-      "published": "2026-12-14T17:31+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -1.59,
-      "reaction": "confirmed",
-      "change": -1.73
      }
     ],
-    "excess_pct": -7.22,
+    "excess_pct": -4.38,
     "divergence": null
    },
    "LAZR": {
     "name": "Photonics",
-    "score": -0.08,
-    "tone": "mixed or quiet",
-    "stories": 32,
+    "score": 3.42,
+    "tone": "positive",
+    "stories": 36,
     "reactions": {
-     "confirmed": 18,
-     "faded": 7,
+     "confirmed": 22,
+     "faded": 8,
      "muted": 0,
-     "pending": 7
+     "pending": 6
     },
     "top": [
      {
       "kind": "report",
-      "title": "Coherent Sinks 7%, Astera Labs Down 7% as OpenAI Revenue Shortfall Report Hits AI Optics",
-      "url": "https://finnhub.io/api/news?id=ab4d0a24f5b88f22e05b215fce7199afec3e539ab76e37a3c4162410ae562573",
+      "title": "Marvell Stock Climbs as BofA Reverses Its Lumentum Downgrade",
+      "url": "https://finnhub.io/api/news?id=3bb5886f8884dc68655a5fe146f6c1ce15727dc5585bb7f5706834a34b8ff4f1",
       "source": "Yahoo",
-      "published": "2026-12-04T16:38+00:00",
+      "published": "2026-12-15T16:57+00:00",
       "headlines": 1,
-      "direction": "negative",
+      "direction": "positive",
       "strength": 2,
-      "points": -0.4,
+      "points": 1.5,
       "reaction": "confirmed",
-      "change": -3.36
+      "change": 2.82
      },
      {
       "kind": "report",
-      "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today\u2019s Market",
-      "url": "https://finnhub.io/api/news?id=9999b1b3f4694f28b537ae6fd5dd2ded60b5b7edeb893b1789552e7b1515cde3",
+      "title": "Semtech Stocks Rise 4.33% After Piper Sandler Starts Coverage at Overweight",
+      "url": "https://finnhub.io/api/news?id=d1917431a4d446adcff242f501f59ce183849f8fe5e6dacfccaaef151f2a78be",
       "source": "Yahoo",
-      "published": "2026-12-04T16:46+00:00",
+      "published": "2026-12-15T18:47+00:00",
       "headlines": 1,
-      "direction": "negative",
-      "strength": 1,
-      "points": -0.2,
+      "direction": "positive",
+      "strength": 2,
+      "points": 1.5,
       "reaction": "confirmed",
-      "change": -3.36
+      "change": 2.82
      },
      {
-      "kind": "report",
-      "title": "Applied Optoelectronics Falls 6% as Marvell\u2019s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2%",
-      "url": "https://finnhub.io/api/news?id=89b97ee8b33627e03faced3a3ae0605ba3c0513af66457f4d15c2635a9e6a129",
+      "kind": "opinion",
+      "title": "Piper Sandler Names Coherent Its Top Optical Stock",
+      "url": "https://finnhub.io/api/news?id=a1d31dc826709de05d831d1386d1823d45149c3ff773146f24bd0b1ee0c3efab",
       "source": "Yahoo",
-      "published": "2026-12-02T15:53+00:00",
+      "published": "2026-12-15T16:58+00:00",
       "headlines": 1,
-      "direction": "negative",
+      "direction": "positive",
       "strength": 2,
-      "points": -0.19,
+      "points": 0.38,
       "reaction": "confirmed",
-      "change": -0.92
+      "change": 2.82
      }
     ],
-    "excess_pct": 2.66,
+    "excess_pct": 11.46,
     "divergence": null
    }
   }
