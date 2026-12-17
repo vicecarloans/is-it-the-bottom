@@ -340,6 +340,24 @@
     "sector": true,
     "nvda": true
    }
+  },
+  {
+   "date": "2026-12-17",
+   "verdict": "Getting closer",
+   "count": 2,
+   "catalyst": true,
+   "capped": false,
+   "archived": true,
+   "session": "before_open",
+   "in_drawdown": true,
+   "drawdown_pct": -10.6458,
+   "met": {
+    "vix": false,
+    "fed": false,
+    "margin": false,
+    "sector": true,
+    "nvda": true
+   }
   }
  ],
  "signals": []
