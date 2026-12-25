@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-25",
- "generated_at": "2026-12-25T13:51:36+00:00",
+ "generated_at": "2026-12-25T21:51:33+00:00",
  "verdict": "No panic, no bottom to call",
  "count": 2,
  "total": 5,
@@ -24,7 +24,7 @@
   "trading_days_since": 12,
   "window_trading_days": 30,
   "watch": {
-   "note": "Yahoo Finance headlines report that Nvidia CEO Jensen Huang has returned to the public eye, taking interviews and appearing on podcasts after a controversy.",
+   "note": "Yahoo headlines report that Jensen Huang has returned to the public eye after taking interviews and podcasts, following what they describe as a controversial return.",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-25",
    "days_since_seen": 0
@@ -39,26 +39,32 @@
   "data_date": "2026-12-23"
  },
  "digest": {
-  "summary": "Headlines give little direct explanation for the S&P 500's move. Several Christmas Eve items point to gains: one says stocks got a Christmas boost from a US-China trade truce with the dollar firm, and another credits a Christmas Eve rally, while the Dow was reported back above 50,000. Trade-truce and rally reports are the most relevant drivers mentioned. The index remains 4.7% below its one-year high, per the query context.",
-  "fed_tone": "unclear",
-  "fed_note": "The headlines contain no direct Fed rate signal; a Reuters item says the dollar is heading for its best year since 2022 on the Fed rate outlook, and Fed releases cover only bank capital and enforcement matters.",
-  "sector_note": "The headlines do not say why the leading communication services sector is holding up.",
+  "summary": "The headlines in this set are mostly unrelated to US stock trading, covering world news such as a Nigeria crowd crush, Ukraine truce news, and Middle East incidents. Market-relevant items include a Reuters report that the dollar is heading for its best year since 2022 on the Fed rate outlook, and Yahoo pieces noting the Dow back above 50K and Nvidia shares rallying about 15% in a week. One Yahoo piece says a strategist warns the S&P 500 could fall 15% back to its March lows after a seven-session rally, citing rising rates and a stalling economy. The S&P 500 is reported 4.7% below its one-year high, and XLC is up 8.2 points versus SPY.",
+  "fed_tone": "hawkish",
+  "fed_note": "A Reuters headline says the dollar is heading for its best year since 2022 on the Fed rate outlook, and a strategist cited by Yahoo points to rising rates as a risk.",
+  "sector_note": "The headlines do not explain why the leading sector, communication services (XLC), is holding up.",
   "systemic_flag": false,
   "systemic_event": "",
   "huang_return_reported": true,
-  "huang_note": "Yahoo Finance headlines report that Nvidia CEO Jensen Huang has returned to the public eye, taking interviews and appearing on podcasts after a controversy.",
+  "huang_note": "Yahoo headlines report that Jensen Huang has returned to the public eye after taking interviews and podcasts, following what they describe as a controversial return.",
   "sources": [
    {
-    "title": "Christmas Eve rally lifts our stocks \u2014 and why we\u2019re not sweating Meta\u2019s glasses setback",
-    "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-    "source": "CNBC",
+    "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+    "source": "Reuters",
     "date": "2026-12-24"
    },
    {
-    "title": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-    "source": "Reuters",
-    "date": "2026-12-24"
+    "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+    "url": "https://finnhub.io/api/news?id=68ed5181a28df64b8b99df85b156765639cdf591ab78dcb5a5379d88a3d42072",
+    "source": "Yahoo",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+    "url": "https://finnhub.io/api/news?id=8ddaf7424322b8d0dafd97a14a83d6ce39f3f4de58200b6b255de7ae48944ea1",
+    "source": "Yahoo",
+    "date": "2026-12-25"
    },
    {
     "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
@@ -67,16 +73,16 @@
     "date": "2026-12-24"
    },
    {
-    "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-    "source": "Reuters",
-    "date": "2026-12-24"
-   },
-   {
     "title": "Is Nvidia's Jensen Huang camera-ready after his controversial return?",
     "url": "https://finnhub.io/api/news?id=ce946580a4afb308a6e3f280755f8fb09f10ee0d7833e19fc586bcc41d867917",
     "source": "Yahoo",
     "date": "2026-12-24"
+   },
+   {
+    "title": "Elon Musk And Jeff Bezos Got $372 Billion Richer In 2026. That's About $727,000 Every Minute.",
+    "url": "https://finnhub.io/api/news?id=8510eb47c88bc136052ba3061e85cd44e90d5ecaca5504ce191d3a33e0cccd87",
+    "source": "Yahoo",
+    "date": "2026-12-25"
    }
   ]
  },
@@ -2951,7 +2957,7 @@
   ],
   [
    "2025-09-04",
-   638.34,
+   638.33,
    0.0
   ],
   [
@@ -3241,7 +3247,7 @@
   ],
   [
    "2025-11-25",
-   665.64,
+   665.65,
    -1.8
   ],
   [
@@ -4601,20 +4607,20 @@
   ]
  ],
  "errors": {},
- "session": "before_open",
+ "session": "after_close",
  "news_scores": {
   "as_of": "2026-12-25",
   "window_days": 20,
   "macro": {
    "name": "Market overall",
-   "score": -2.25,
+   "score": -2.91,
    "tone": "negative",
-   "stories": 484,
+   "stories": 482,
    "reactions": {
-    "confirmed": 209,
+    "confirmed": 210,
     "faded": 141,
     "muted": 121,
-    "pending": 13
+    "pending": 10
    },
    "top": [
     {
@@ -4658,12 +4664,12 @@
     }
    ],
    "channels": {
-    "growth": 9.98,
-    "geopolitics": -9.59,
+    "geopolitics": -11.34,
+    "growth": 10.36,
     "earnings": 4.57,
-    "credit": -3.77,
+    "credit": -3.55,
+    "other": 2.73,
     "policy": -2.29,
-    "other": 2.23,
     "rates": -1.98,
     "inflation": -1.41
    }
@@ -4671,14 +4677,14 @@
   "lines": {
    "XLK": {
     "name": "Technology",
-    "score": -4.85,
+    "score": -4.22,
     "tone": "strongly negative",
-    "stories": 301,
+    "stories": 291,
     "reactions": {
      "confirmed": 115,
      "faded": 78,
-     "muted": 91,
-     "pending": 17
+     "muted": 90,
+     "pending": 8
     },
     "top": [
      {
@@ -4687,7 +4693,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
       "source": "Reuters",
       "published": "2026-12-24T18:42+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "negative",
       "strength": 2,
       "points": -1.5,
@@ -4726,36 +4732,23 @@
    },
    "XLF": {
     "name": "Financials",
-    "score": 2.95,
+    "score": 2.2,
     "tone": "positive",
-    "stories": 69,
+    "stories": 68,
     "reactions": {
      "confirmed": 17,
      "faded": 8,
-     "muted": 41,
+     "muted": 40,
      "pending": 3
     },
     "top": [
-     {
-      "kind": "report",
-      "title": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-24T17:06+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "muted",
-      "change": 0.26
-     },
      {
       "kind": "report",
       "title": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
       "url": "https://finnhub.io/api/news?id=07b6f1c13fd66570e365fcb852682e19be5c38691682c7fe54e58bb9b9b9a96e",
       "source": "Yahoo",
       "published": "2026-12-25T11:06+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "positive",
       "strength": 1,
       "points": 0.75,
@@ -4774,6 +4767,19 @@
       "points": 0.6,
       "reaction": "muted",
       "change": -0.3
+     },
+     {
+      "kind": "report",
+      "title": "China's central bank vows to maintain financial market stability - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-25T11:06+00:00",
+      "headlines": 2,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.5,
+      "reaction": "pending",
+      "change": null
      }
     ],
     "excess_pct": -3.96,
@@ -4781,16 +4787,29 @@
    },
    "XLE": {
     "name": "Energy",
-    "score": 19.66,
+    "score": 22.91,
     "tone": "strongly positive",
-    "stories": 114,
+    "stories": 117,
     "reactions": {
      "confirmed": 45,
      "faded": 34,
-     "muted": 33,
-     "pending": 2
+     "muted": 34,
+     "pending": 4
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
+      "url": "https://finnhub.io/api/news?id=dd3c69e829c04f4fea9cca8f215a9a2031893fecfb20adf9e150e66cdc393133",
+      "source": "Benzinga",
+      "published": "2026-12-24T12:00+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 2.0,
+      "reaction": "muted",
+      "change": 0.09
+     },
      {
       "kind": "report",
       "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
@@ -4816,19 +4835,6 @@
       "points": 1.0,
       "reaction": "confirmed",
       "change": 0.94
-     },
-     {
-      "kind": "report",
-      "title": "UKMTO says tanker hit off Iraq on Monday, Iraq says oil tanker struck by projectile - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-22T09:14+00:00",
-      "headlines": 2,
-      "direction": "positive",
-      "strength": 2,
-      "points": 0.94,
-      "reaction": "confirmed",
-      "change": 1.87
      }
     ],
     "excess_pct": -1.0,
@@ -4836,14 +4842,14 @@
    },
    "XLV": {
     "name": "Health care",
-    "score": 2.06,
+    "score": 2.94,
     "tone": "positive",
-    "stories": 73,
+    "stories": 75,
     "reactions": {
      "confirmed": 25,
      "faded": 28,
-     "muted": 20,
-     "pending": 0
+     "muted": 21,
+     "pending": 1
     },
     "top": [
      {
@@ -4874,16 +4880,16 @@
      },
      {
       "kind": "report",
-      "title": "Lilly\u2019s Foundayo secures EC approval in weight management, T2D",
-      "url": "https://finnhub.io/api/news?id=636717f38722936a966025c7a54d661e1cf7b5506bb165c59aea8e6c47d95c54",
-      "source": "Yahoo",
-      "published": "2026-12-17T16:59+00:00",
+      "title": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
+      "url": "https://finnhub.io/api/news?id=dd3c69e829c04f4fea9cca8f215a9a2031893fecfb20adf9e150e66cdc393133",
+      "source": "Benzinga",
+      "published": "2026-12-24T12:00+00:00",
       "headlines": 1,
       "direction": "positive",
-      "strength": 2,
-      "points": 0.63,
-      "reaction": "faded",
-      "change": -2.47
+      "strength": 1,
+      "points": 1.0,
+      "reaction": "muted",
+      "change": 0.17
      }
     ],
     "excess_pct": -4.42,
@@ -4891,14 +4897,14 @@
    },
    "XLY": {
     "name": "Consumer discretionary",
-    "score": 3.33,
+    "score": 2.39,
     "tone": "positive",
-    "stories": 90,
+    "stories": 89,
     "reactions": {
      "confirmed": 25,
      "faded": 37,
      "muted": 25,
-     "pending": 3
+     "pending": 2
     },
     "top": [
      {
@@ -5003,12 +5009,12 @@
     "name": "Industrials",
     "score": 4.59,
     "tone": "strongly positive",
-    "stories": 102,
+    "stories": 104,
     "reactions": {
      "confirmed": 22,
      "faded": 37,
      "muted": 43,
-     "pending": 0
+     "pending": 2
     },
     "top": [
      {
@@ -5072,7 +5078,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
       "source": "Reuters",
       "published": "2026-12-24T18:56+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "negative",
       "strength": 1,
       "points": -0.75,
@@ -5111,13 +5117,13 @@
    },
    "XLU": {
     "name": "Utilities",
-    "score": 6.7,
+    "score": 6.57,
     "tone": "strongly positive",
-    "stories": 65,
+    "stories": 64,
     "reactions": {
      "confirmed": 16,
      "faded": 20,
-     "muted": 28,
+     "muted": 27,
      "pending": 1
     },
     "top": [
@@ -5166,14 +5172,14 @@
    },
    "XLRE": {
     "name": "Real estate",
-    "score": -2.22,
-    "tone": "negative",
-    "stories": 35,
+    "score": -1.1,
+    "tone": "mixed or quiet",
+    "stories": 37,
     "reactions": {
      "confirmed": 12,
      "faded": 11,
-     "muted": 12,
-     "pending": 0
+     "muted": 13,
+     "pending": 1
     },
     "top": [
      {
@@ -5217,20 +5223,33 @@
      }
     ],
     "excess_pct": 0.37,
-    "divergence": "bad_news_leading"
+    "divergence": null
    },
    "XLC": {
     "name": "Communication services",
-    "score": 1.32,
-    "tone": "mixed or quiet",
-    "stories": 74,
+    "score": 4.19,
+    "tone": "strongly positive",
+    "stories": 73,
     "reactions": {
      "confirmed": 26,
      "faded": 27,
      "muted": 20,
-     "pending": 1
+     "pending": 0
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
+      "url": "https://finnhub.io/api/news?id=dd3c69e829c04f4fea9cca8f215a9a2031893fecfb20adf9e150e66cdc393133",
+      "source": "Benzinga",
+      "published": "2026-12-24T12:00+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 2,
+      "points": 2.0,
+      "reaction": "muted",
+      "change": 0.42
+     },
      {
       "kind": "report",
       "title": "AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers",
@@ -5256,19 +5275,6 @@
       "points": 1.0,
       "reaction": "confirmed",
       "change": 0.85
-     },
-     {
-      "kind": "report",
-      "title": "Meta Stocks Rise 1.84% as Muse AI Agent Reaches India's 500 Million WhatsApp Users",
-      "url": "https://finnhub.io/api/news?id=0a23f8426fa42194eef0767478477882155754a12b766fd274951391a7e6393b",
-      "source": "Yahoo",
-      "published": "2026-12-16T18:40+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 0.38,
-      "reaction": "muted",
-      "change": -0.37
      }
     ],
     "excess_pct": 8.75,
@@ -5276,14 +5282,14 @@
    },
    "SMH": {
     "name": "Semiconductors",
-    "score": -8.78,
+    "score": -9.06,
     "tone": "strongly negative",
-    "stories": 305,
+    "stories": 294,
     "reactions": {
      "confirmed": 153,
      "faded": 120,
      "muted": 16,
-     "pending": 16
+     "pending": 5
     },
     "top": [
      {
