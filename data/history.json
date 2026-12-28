@@ -474,9 +474,9 @@
    "catalyst": false,
    "capped": false,
    "archived": true,
-   "session": "before_open",
+   "session": "after_close",
    "in_drawdown": false,
-   "drawdown_pct": -4.6781,
+   "drawdown_pct": -4.8906,
    "met": {
     "vix": false,
     "fed": false,
