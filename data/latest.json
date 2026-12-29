@@ -1,16 +1,16 @@
 {
  "as_of": "2026-12-29",
- "generated_at": "2026-12-29T13:51:39+00:00",
+ "generated_at": "2026-12-29T21:51:50+00:00",
  "verdict": "No panic, no bottom to call",
  "count": 2,
  "total": 5,
  "backtested": false,
  "drawdown": {
-  "pct": -4.8906,
+  "pct": -5.188,
   "peak_date": "2026-10-06",
   "in_drawdown": false,
   "threshold_pct": -10.0,
-  "data_date": "2026-12-28"
+  "data_date": "2026-12-29"
  },
  "base_verdict": "No panic, no bottom to call",
  "catalyst": {
@@ -34,42 +34,60 @@
  "override": {
   "capped": false,
   "reasons": [],
-  "hy_level": 3.53,
-  "hy_change": 0.5,
-  "data_date": "2026-12-24"
+  "hy_level": 3.52,
+  "hy_change": 0.49,
+  "data_date": "2026-12-28"
  },
  "digest": {
-  "summary": "The headlines are mostly about geopolitics: US strikes on Cuba, Hormuz tanker attacks, and questions from allies and lawmakers. Reuters reports the dollar paused after a rally and oil prices were steady, with investors taking the Cuba strike in stride. The headlines do not state a direct cause for the S&P 500 move, and none report a systemic financial event. Nvidia-related stories focus on Jensen Huang's share gifts, a chip smuggling probe, and analyst views, but they do not explain the broad market.",
+  "summary": "The headlines provided do not explain why US stocks moved on 2026-12-29. Most are geopolitical stories (US strikes on Cuba and reactions, Gulf tanker attacks, oil prices dipping), along with company and sector pieces on Nvidia, Broadcom and Amazon. The S&P 500 sits 5.2% below its one-year high, and the leading sector fund XLC is 5.7 points ahead of SPY, but no headline states the cause of that lead. No Federal Reserve headline addresses monetary policy directly.",
   "fed_tone": "unclear",
-  "fed_note": "The Federal Reserve headlines concern bank capital requirements and regulatory thresholds, and none address interest rate policy.",
-  "sector_note": "The headlines do not say why communication services is holding up.",
+  "fed_note": "The Fed headlines cover bank capital requirements, Community Reinvestment Act thresholds and enforcement actions, none of which speak to the policy outlook.",
+  "sector_note": "",
   "systemic_flag": false,
   "systemic_event": "",
   "huang_return_reported": false,
   "huang_note": "",
   "sources": [
    {
-    "title": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+    "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
     "source": "Reuters",
     "date": "2026-12-29"
    },
    {
-    "title": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
-    "source": "Reuters",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters",
+    "title": "Oil prices dip despite Gulf tanker attacks - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
     "source": "Reuters",
     "date": "2026-12-29"
    },
    {
-    "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps - Reuters",
+    "title": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
     "source": "Reuters",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "UN Security Council holds emergency meeting after US strikes on Cuba - as it happened - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEIxYi1RcjlWRUg0TWZ5QUVBZWtMOWZWa2dEZXZaTWx0YU9BejZhc0N1WlFNM00wbzdacGxXcG1qWjJadEZYZGxFSkhzQ1dYMFBiRjVTTnVRSzc1b2gya3MzZ3l5QXBTV2V5NldnQkt6UWxKUFIyVUFPdUpncHdMZmlkMHJ0NVBkaHhmN0R5VHc4OUltck1YUmpDS1RHb3laYlE0YU1sUGt0YlRsS1VWTQ?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Our top 10 things to watch in the stock market Tuesday",
+    "url": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+    "source": "CNBC",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+    "url": "https://finnhub.io/api/news?id=75b8add8e9bd4a6fa1334f529c68786a8eabd649d9db2f6c6efc36f3165f682a",
+    "source": "Yahoo",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Jensen Huang\u2019s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
+    "url": "https://finnhub.io/api/news?id=a61fda9f0bcb57f446c24554a8b1a1866b0871bc765d2846ca6f64adab4a44ce",
+    "source": "Yahoo",
     "date": "2026-12-29"
    },
    {
@@ -77,12 +95,6 @@
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
     "source": "Federal Reserve",
     "date": "2026-12-21"
-   },
-   {
-    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-    "source": "Federal Reserve",
-    "date": "2026-12-17"
    }
   ]
  },
@@ -91,7 +103,7 @@
    "key": "vix",
    "name": "VIX above 30",
    "met": false,
-   "value": "15.8",
+   "value": "15.6",
    "threshold": "closed above 30 in the last 10 trading days",
    "data_date": "2026-12-29",
    "detail": "10-day peak 25.4 on 2026-12-15",
@@ -601,7 +613,7 @@
      ],
      [
       "2026-12-29",
-      15.8
+      15.55
      ]
     ],
     "threshold": 30.0
@@ -613,16 +625,12 @@
    "met": false,
    "value": "+0.60 pts",
    "threshold": "2y yield minus Fed upper target <= +0.10 pts, no hike in 56 days",
-   "data_date": "2026-12-24",
+   "data_date": "2026-12-28",
    "detail": "2y 4.85%, Fed upper target 4.25%, raised from 4.00% within 56 days",
    "stale": false,
    "spark": {
     "label": "2-year yield minus Fed target, pts",
     "points": [
-     [
-      "2026-06-25",
-      0.34
-     ],
      [
       "2026-06-26",
       0.32
@@ -1122,6 +1130,10 @@
      [
       "2026-12-24",
       0.6
+     ],
+     [
+      "2026-12-28",
+      0.6
      ]
     ],
     "threshold": 0.1
@@ -1459,18 +1471,14 @@
    "key": "sector",
    "name": "A clear leading sector",
    "met": true,
-   "value": "XLC +7.5 pts vs SPY",
+   "value": "XLC +5.7 pts vs SPY",
    "threshold": "top sector beats SPY by 5+ pts over 20 days, top on 10 of the last 15 days",
-   "data_date": "2026-12-28",
-   "detail": "XLC was the top sector on 14 of the last 15 trading days",
+   "data_date": "2026-12-29",
+   "detail": "XLC was the top sector on 15 of the last 15 trading days",
    "stale": false,
    "spark": {
     "label": "XLC return minus SPY over 20 days, pts",
     "points": [
-     [
-      "2026-06-26",
-      -5.6094
-     ],
      [
       "2026-06-29",
       -4.7142
@@ -1697,7 +1705,7 @@
      ],
      [
       "2026-09-17",
-      1.5088
+      1.5089
      ],
      [
       "2026-09-18",
@@ -1970,6 +1978,10 @@
      [
       "2026-12-28",
       7.4716
+     ],
+     [
+      "2026-12-29",
+      5.7473
      ]
     ],
     "threshold": 5.0
@@ -2005,11 +2017,6 @@
   }
  ],
  "market": [
-  [
-   "2024-11-29",
-   587.04,
-   0.0
-  ],
   [
    "2024-12-02",
    588.1,
@@ -2952,7 +2959,7 @@
   ],
   [
    "2025-09-04",
-   638.33,
+   638.34,
    0.0
   ],
   [
@@ -4604,38 +4611,30 @@
    "2026-12-28",
    738.58,
    -4.89
+  ],
+  [
+   "2026-12-29",
+   736.27,
+   -5.19
   ]
  ],
  "errors": {},
- "session": "before_open",
+ "session": "after_close",
  "news_scores": {
   "as_of": "2026-12-29",
   "window_days": 20,
   "macro": {
    "name": "Market overall",
-   "score": -9.72,
+   "score": -14.32,
    "tone": "strongly negative",
-   "stories": 468,
+   "stories": 467,
    "reactions": {
     "confirmed": 159,
     "faded": 125,
-    "muted": 162,
-    "pending": 22
+    "muted": 183,
+    "pending": 0
    },
    "top": [
-    {
-     "kind": "report",
-     "title": "Oil Prices Rise Amid Cuba Attacks, Strategic Petroleum Reserves Hit Historic Lows, Energy Majors Head For Third Week Of Gains",
-     "url": "https://finnhub.io/api/news?id=1c1005032a844a9f29cf0e408082b517b3b01d4539719b120c08b2f685d99813",
-     "source": "Yahoo",
-     "published": "2026-12-29T05:29+00:00",
-     "headlines": 2,
-     "direction": "negative",
-     "channel": "geopolitics",
-     "points": -1.0,
-     "reaction": "pending",
-     "change": null
-    },
     {
      "kind": "report",
      "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
@@ -4661,30 +4660,43 @@
      "points": -0.79,
      "reaction": "muted",
      "change": -0.22
+    },
+    {
+     "kind": "report",
+     "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-29T07:03+00:00",
+     "headlines": 2,
+     "direction": "negative",
+     "channel": "other",
+     "points": -0.75,
+     "reaction": "muted",
+     "change": -0.31
     }
    ],
    "channels": {
-    "geopolitics": -18.8,
-    "growth": 6.95,
-    "earnings": 4.35,
-    "other": 4.19,
+    "geopolitics": -19.02,
+    "growth": 6.2,
+    "earnings": 3.73,
+    "policy": -2.27,
     "rates": -2.11,
+    "other": 1.85,
     "credit": -1.81,
-    "policy": -1.61,
     "inflation": -0.89
    }
   },
   "lines": {
    "XLK": {
     "name": "Technology",
-    "score": -4.24,
+    "score": -5.99,
     "tone": "strongly negative",
-    "stories": 291,
+    "stories": 287,
     "reactions": {
      "confirmed": 82,
      "faded": 71,
-     "muted": 118,
-     "pending": 20
+     "muted": 134,
+     "pending": 0
     },
     "top": [
      {
@@ -4727,19 +4739,19 @@
       "change": 0.09
      }
     ],
-    "excess_pct": 2.91,
+    "excess_pct": 2.12,
     "divergence": "bad_news_leading"
    },
    "XLF": {
     "name": "Financials",
-    "score": 1.55,
+    "score": 3.8,
     "tone": "positive",
     "stories": 65,
     "reactions": {
      "confirmed": 11,
      "faded": 4,
-     "muted": 48,
-     "pending": 2
+     "muted": 50,
+     "pending": 0
     },
     "top": [
      {
@@ -4757,6 +4769,19 @@
      },
      {
       "kind": "report",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "source": "Federal Reserve",
+      "published": "2026-12-29T19:00+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.75,
+      "reaction": "muted",
+      "change": 0.29
+     },
+     {
+      "kind": "report",
       "title": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
       "url": "https://finnhub.io/api/news?id=07b6f1c13fd66570e365fcb852682e19be5c38691682c7fe54e58bb9b9b9a96e",
       "source": "Yahoo",
@@ -4767,61 +4792,35 @@
       "points": 0.6,
       "reaction": "muted",
       "change": 0.01
-     },
-     {
-      "kind": "report",
-      "title": "Indian banks' bad loans at multi-decade low, lenders' sensitive sector exposure rises, RBI says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHc2dTAwZFVUREdvZFNmYVMxY0FILTFCcHZ1MmZza2cycUV6T3B3LWpsdGdQR3dyQ19yRFlrR0JySkhGaUtwUlZTaFVUWG1QWnVWRXpCUVRreU4zaVVFMlRQNU1WMG93dFhJczNCMkF1RXdrZDZTMjh4cERlNVlYeE5Kb055NnpHTDJmN0VHd2Fmbl9Ba004cC03WHA0NkZIZ1BVdFJpZmx5S1J5d2dXVncwOGNnaGZHTUVFZVkyWlJMRkJ3a3c?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-28T13:34+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.6,
-      "reaction": "muted",
-      "change": 0.01
      }
     ],
-    "excess_pct": -3.42,
+    "excess_pct": -1.98,
     "divergence": "good_news_lagging"
    },
    "XLE": {
     "name": "Energy",
-    "score": 22.71,
+    "score": 21.82,
     "tone": "strongly positive",
     "stories": 123,
     "reactions": {
-     "confirmed": 52,
-     "faded": 32,
+     "confirmed": 61,
+     "faded": 33,
      "muted": 29,
-     "pending": 10
+     "pending": 0
     },
     "top": [
-     {
-      "kind": "report",
-      "title": "Oil Prices Rise Amid Cuba Attacks, Strategic Petroleum Reserves Hit Historic Lows, Energy Majors Head For Third Week Of Gains",
-      "url": "https://finnhub.io/api/news?id=1c1005032a844a9f29cf0e408082b517b3b01d4539719b120c08b2f685d99813",
-      "source": "Yahoo",
-      "published": "2026-12-29T05:29+00:00",
-      "headlines": 2,
-      "direction": "positive",
-      "strength": 2,
-      "points": 2.0,
-      "reaction": "pending",
-      "change": null
-     },
      {
       "kind": "report",
       "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
       "source": "Reuters",
       "published": "2026-12-29T11:55+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "positive",
       "strength": 2,
       "points": 1.5,
-      "reaction": "pending",
-      "change": null
+      "reaction": "confirmed",
+      "change": 1.61
      },
      {
       "kind": "report",
@@ -4835,21 +4834,34 @@
       "points": 1.26,
       "reaction": "muted",
       "change": 0.09
+     },
+     {
+      "kind": "report",
+      "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-24T12:11+00:00",
+      "headlines": 2,
+      "direction": "positive",
+      "strength": 2,
+      "points": 0.94,
+      "reaction": "muted",
+      "change": 0.09
      }
     ],
-    "excess_pct": -0.04,
-    "divergence": "good_news_lagging"
+    "excess_pct": 1.32,
+    "divergence": null
    },
    "XLV": {
     "name": "Health care",
-    "score": 4.4,
-    "tone": "strongly positive",
-    "stories": 68,
+    "score": 3.1,
+    "tone": "positive",
+    "stories": 66,
     "reactions": {
      "confirmed": 16,
      "faded": 26,
-     "muted": 25,
-     "pending": 1
+     "muted": 24,
+     "pending": 0
     },
     "top": [
      {
@@ -4867,19 +4879,6 @@
      },
      {
       "kind": "report",
-      "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
-      "url": "https://finnhub.io/api/news?id=9eb065ad4b1eaaf517844075fedc8282a7e1a65b528b5651d22fad42172c007c",
-      "source": "Yahoo",
-      "published": "2026-12-28T21:00+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 1.0,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
       "title": "AbbVie licenses China\u2019s Raynovent obesity assets in $2.2bn deal",
       "url": "https://finnhub.io/api/news?id=4f396eef67224854e982ee5382ae8692e111747dcee7f0915cfafb3b9b330af3",
       "source": "Yahoo",
@@ -4890,49 +4889,36 @@
       "points": 0.63,
       "reaction": "muted",
       "change": -0.15
+     },
+     {
+      "kind": "report",
+      "title": "UnitedHealthcare and Jefferson Health renew relationship with multi-year agreement that expands access to care across Pennsylvania",
+      "url": "https://finnhub.io/api/news?id=308f4480f0b54ac14b5c88cd19b918497ec8c57f79ace5200023aa3312fd34a7",
+      "source": "Yahoo",
+      "published": "2026-12-24T17:28+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.63,
+      "reaction": "muted",
+      "change": 0.17
      }
     ],
-    "excess_pct": -2.89,
+    "excess_pct": -1.25,
     "divergence": "good_news_lagging"
    },
    "XLY": {
     "name": "Consumer discretionary",
-    "score": 1.3,
+    "score": 0.55,
     "tone": "mixed or quiet",
-    "stories": 88,
+    "stories": 85,
     "reactions": {
      "confirmed": 20,
      "faded": 32,
-     "muted": 31,
-     "pending": 5
+     "muted": 33,
+     "pending": 0
     },
     "top": [
-     {
-      "kind": "report",
-      "title": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
-      "url": "https://finnhub.io/api/news?id=e2fadce34c55cf1740afbd1d180c33ad5c65675e7543f7b25ef497fbf4e949f4",
-      "source": "Yahoo",
-      "published": "2026-12-29T05:08+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
-     },
-     {
-      "kind": "report",
-      "title": "South Korea plans income tax relief to address cost-of-living pressure - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDV3X1I1ejZLWm43dVI4RWl3NWxsR012cl9EdjlpbkJDeVdIX2d1dDZaODVtak0zd2RlSEpLS0M2d1cwT1Zpb1dCOE1HaDBrWThZVm9lZ1dfZXBPNDQ4VU85U0lkTWdMeUt5ODZIelpBZzF4dWNJRy10c0FadDcwMGM5LURxaWlOOWdBTHZwYWdLc1A4MWx0dmpsYjg4SE00MGxXLUdjbDJUT3NEYjF6dUc1MGNMTzJ1ckc2cjBOcw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-29T05:42+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
-     },
      {
       "kind": "report",
       "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
@@ -4945,36 +4931,49 @@
       "points": 0.6,
       "reaction": "confirmed",
       "change": 0.84
+     },
+     {
+      "kind": "report",
+      "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
+      "url": "https://finnhub.io/api/news?id=057ba0561328c85ec5903a6055fb7626c85800a0be8d6d707d0c4303332b27d5",
+      "source": "Yahoo",
+      "published": "2026-12-24T17:27+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.47,
+      "reaction": "muted",
+      "change": -0.26
+     },
+     {
+      "kind": "report",
+      "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
+      "url": "https://finnhub.io/api/news?id=411744629f11baf7ae9633741db5b59078994a8a9a8de41e81361aeb953b6f58",
+      "source": "Yahoo",
+      "published": "2026-12-24T17:38+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.47,
+      "reaction": "muted",
+      "change": -0.26
      }
     ],
-    "excess_pct": -2.73,
+    "excess_pct": -2.11,
     "divergence": null
    },
    "XLP": {
     "name": "Consumer staples",
-    "score": 3.92,
+    "score": 3.51,
     "tone": "positive",
-    "stories": 45,
+    "stories": 47,
     "reactions": {
-     "confirmed": 18,
+     "confirmed": 19,
      "faded": 18,
-     "muted": 8,
-     "pending": 1
+     "muted": 10,
+     "pending": 0
     },
     "top": [
-     {
-      "kind": "report",
-      "title": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-29T08:28+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
-     },
      {
       "kind": "report",
       "title": "Costco Cuts Prices After Receiving $305 Million in Tariff Refunds",
@@ -4990,30 +4989,43 @@
      },
      {
       "kind": "report",
-      "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-24T12:17+00:00",
+      "title": "Consumer Staples Advances Sectors In Monday Trading As Technology Declines",
+      "url": "https://finnhub.io/api/news?id=8885f376d5f5934cff96522a2a8e21153e629872bfe585a1434f0cef517d6fc7",
+      "source": "Benzinga",
+      "published": "2026-12-28T12:00+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
-      "points": 0.47,
+      "points": 0.6,
+      "reaction": "confirmed",
+      "change": 0.54
+     },
+     {
+      "kind": "report",
+      "title": "Valued at $800 Million, TRIP Enters 2027 with 396% U.S. Growth and a Kendall Jenner-fronted Campaign",
+      "url": "https://finnhub.io/api/news?id=df9a955a76eceb5e6cfe264a49acecd5db4d7f901920b4b444cc9407eff5bab5",
+      "source": "Yahoo",
+      "published": "2026-12-29T14:00+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.5,
       "reaction": "muted",
-      "change": -0.06
+      "change": 0.26
      }
     ],
-    "excess_pct": -4.42,
+    "excess_pct": -1.96,
     "divergence": "good_news_lagging"
    },
    "XLI": {
     "name": "Industrials",
-    "score": 3.18,
-    "tone": "positive",
-    "stories": 99,
+    "score": 0.93,
+    "tone": "mixed or quiet",
+    "stories": 101,
     "reactions": {
      "confirmed": 20,
      "faded": 30,
-     "muted": 49,
+     "muted": 51,
      "pending": 0
     },
     "top": [
@@ -5057,34 +5069,21 @@
       "change": -0.14
      }
     ],
-    "excess_pct": 1.07,
+    "excess_pct": 0.85,
     "divergence": null
    },
    "XLB": {
     "name": "Materials",
-    "score": -2.65,
-    "tone": "negative",
-    "stories": 23,
+    "score": -1.15,
+    "tone": "mixed or quiet",
+    "stories": 22,
     "reactions": {
      "confirmed": 6,
      "faded": 4,
      "muted": 12,
-     "pending": 1
+     "pending": 0
     },
     "top": [
-     {
-      "kind": "report",
-      "title": "Indonesian mining shares drop after new 60% government levy ruling - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-29T10:02+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -1.5,
-      "reaction": "pending",
-      "change": null
-     },
      {
       "kind": "report",
       "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
@@ -5110,9 +5109,22 @@
       "points": -0.38,
       "reaction": "muted",
       "change": 0.07
+     },
+     {
+      "kind": "report",
+      "title": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-23T12:21+00:00",
+      "headlines": 1,
+      "direction": "negative",
+      "strength": 1,
+      "points": -0.38,
+      "reaction": "muted",
+      "change": 0.07
      }
     ],
-    "excess_pct": -5.32,
+    "excess_pct": -3.58,
     "divergence": null
    },
    "XLU": {
@@ -5123,8 +5135,8 @@
     "reactions": {
      "confirmed": 15,
      "faded": 20,
-     "muted": 27,
-     "pending": 2
+     "muted": 29,
+     "pending": 0
     },
     "top": [
      {
@@ -5167,62 +5179,62 @@
       "change": 0.09
      }
     ],
-    "excess_pct": -1.15,
-    "divergence": "good_news_lagging"
+    "excess_pct": 0.11,
+    "divergence": null
    },
    "XLRE": {
     "name": "Real estate",
-    "score": 0.11,
+    "score": -0.64,
     "tone": "mixed or quiet",
-    "stories": 39,
+    "stories": 38,
     "reactions": {
      "confirmed": 10,
      "faded": 10,
      "muted": 18,
-     "pending": 1
+     "pending": 0
     },
     "top": [
      {
       "kind": "report",
-      "title": "A Rally Before The Ball Drops",
-      "url": "https://finnhub.io/api/news?id=2870d3f6cd7fd7b5195cbfd17c2b5a86c9cf2e19250781ea88aec9350c60cd9b",
-      "source": "SeekingAlpha",
-      "published": "2026-12-27T09:00+00:00",
-      "headlines": 2,
-      "direction": "positive",
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "source": "CNBC",
+      "published": "2026-12-28T18:35+00:00",
+      "headlines": 1,
+      "direction": "negative",
       "strength": 2,
-      "points": 1.19,
+      "points": -1.19,
       "reaction": "muted",
       "change": 0.25
      },
      {
       "kind": "report",
-      "title": "CubeSmart Just Hiked Its Dividend by Under 2%. If You Buy CUBE Stock, Prepare for a Slow Climb Higher.",
-      "url": "https://finnhub.io/api/news?id=df85d2aacf27bba623fb7657cab0798f47ffe14b916d09c3716bca5ed7d74c67",
+      "title": "The Industry Giants Caught In Crosshairs Of Loudoun's Data Center Pause",
+      "url": "https://finnhub.io/api/news?id=e4ad1543ce3d125d1a2350243f502107d6a0ca8d27ae4de2f4d42653123aa392",
       "source": "Yahoo",
-      "published": "2026-12-29T00:30+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.75,
-      "reaction": "pending",
-      "change": null
+      "published": "2026-12-23T20:25+00:00",
+      "headlines": 2,
+      "direction": "negative",
+      "strength": 2,
+      "points": -0.75,
+      "reaction": "muted",
+      "change": 0.12
      },
      {
       "kind": "report",
-      "title": "South Florida Industrial Sales: Top 10 Deals Reach $1.6B",
-      "url": "https://finnhub.io/api/news?id=d6c8d3beb5ad93e39604a66d3d933246f01939820eaafe0983df345a8755f425",
-      "source": "Yahoo",
-      "published": "2026-12-24T18:37+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 1,
-      "points": 0.47,
+      "title": "A Frosty Housing Market",
+      "url": "https://finnhub.io/api/news?id=fec962e5784f81fd0450b1d80a96a31c04e98e186e41149d37b313dc030fbcc4",
+      "source": "SeekingAlpha",
+      "published": "2026-12-20T12:50+00:00",
+      "headlines": 2,
+      "direction": "negative",
+      "strength": 2,
+      "points": -0.47,
       "reaction": "muted",
-      "change": 0.4
+      "change": -0.41
      }
     ],
-    "excess_pct": 1.61,
+    "excess_pct": 2.92,
     "divergence": null
    },
    "XLC": {
@@ -5231,10 +5243,10 @@
     "tone": "positive",
     "stories": 61,
     "reactions": {
-     "confirmed": 19,
+     "confirmed": 20,
      "faded": 21,
      "muted": 20,
-     "pending": 1
+     "pending": 0
     },
     "top": [
      {
@@ -5277,19 +5289,19 @@
       "change": 0.85
      }
     ],
-    "excess_pct": 7.47,
+    "excess_pct": 5.75,
     "divergence": null
    },
    "SMH": {
     "name": "Semiconductors",
-    "score": -12.09,
+    "score": -12.49,
     "tone": "strongly negative",
-    "stories": 282,
+    "stories": 284,
     "reactions": {
-     "confirmed": 126,
-     "faded": 127,
+     "confirmed": 131,
+     "faded": 137,
      "muted": 16,
-     "pending": 13
+     "pending": 0
     },
     "top": [
      {
@@ -5320,29 +5332,29 @@
      },
      {
       "kind": "report",
-      "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
-      "url": "https://finnhub.io/api/news?id=4a33dd76afdfcf30b3f123173b3cc32d46b9d0834dea6c26ead0f3657be6335b",
+      "title": "Forget Nvidia: Boeing Has More to Lose From China\u2019s Answer to the Chip Law",
+      "url": "https://finnhub.io/api/news?id=e298be09bbfff7e23c96d41b13de4330e441b960305c45e5a00ff5d8bc1d99da",
       "source": "Yahoo",
-      "published": "2026-12-27T22:15+00:00",
-      "headlines": 2,
+      "published": "2026-12-29T18:36+00:00",
+      "headlines": 1,
       "direction": "negative",
       "strength": 2,
-      "points": -1.19,
-      "reaction": "faded",
-      "change": 0.94
+      "points": -1.5,
+      "reaction": "confirmed",
+      "change": -1.42
      }
     ],
-    "excess_pct": 1.22,
-    "divergence": "bad_news_leading"
+    "excess_pct": -1.68,
+    "divergence": null
    },
    "LAZR": {
     "name": "Photonics",
-    "score": -2.6,
+    "score": -2.35,
     "tone": "negative",
-    "stories": 40,
+    "stories": 42,
     "reactions": {
      "confirmed": 23,
-     "faded": 17,
+     "faded": 19,
      "muted": 0,
      "pending": 0
     },
@@ -5387,7 +5399,7 @@
       "change": 3.37
      }
     ],
-    "excess_pct": 17.68,
+    "excess_pct": 8.54,
     "divergence": "bad_news_leading"
    }
   }
