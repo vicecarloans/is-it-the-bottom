@@ -506,18 +506,18 @@
   {
    "date": "2026-12-30",
    "verdict": "No panic, no bottom to call",
-   "count": 2,
+   "count": 1,
    "catalyst": false,
    "capped": false,
    "archived": true,
-   "session": "before_open",
+   "session": "after_close",
    "in_drawdown": false,
-   "drawdown_pct": -5.188,
+   "drawdown_pct": -6.0457,
    "met": {
     "vix": false,
     "fed": false,
     "margin": false,
-    "sector": true,
+    "sector": false,
     "nvda": true
    }
   }
