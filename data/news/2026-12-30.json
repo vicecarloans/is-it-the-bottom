@@ -1,0 +1,3144 @@
+{
+ "as_of": "2026-12-30",
+ "lines": {
+  "XLK": "Technology",
+  "XLF": "Financials",
+  "XLE": "Energy",
+  "XLV": "Health care",
+  "XLY": "Consumer discretionary",
+  "XLP": "Consumer staples",
+  "XLI": "Industrials",
+  "XLB": "Materials",
+  "XLU": "Utilities",
+  "XLRE": "Real estate",
+  "XLC": "Communication services",
+  "SMH": "Semiconductors",
+  "LAZR": "Photonics"
+ },
+ "headlines": [
+  {
+   "id": 1,
+   "story": "2026-12-17:42",
+   "feed": "fed",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "source": "Federal Reserve",
+   "published": "2026-12-17T16:00+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "policy",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "high",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 2,
+   "story": "2026-12-17:43",
+   "feed": "fed",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "source": "Federal Reserve",
+   "published": "2026-12-17T16:00+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "policy",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "high",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 3,
+   "story": "2026-12-17:129",
+   "feed": "fed",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "source": "Federal Reserve",
+   "published": "2026-12-17T20:30+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "policy",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 4,
+   "story": "2026-12-21:118",
+   "feed": "fed",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "source": "Federal Reserve",
+   "published": "2026-12-21T21:00+00:00",
+   "tags": {
+    "macro": "positive",
+    "channel": "policy",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 5,
+   "story": "2026-12-29:1",
+   "feed": "XLB",
+   "title": "Consumer Staples Advances Sectors In Monday Trading As Technology Declines",
+   "url": "https://finnhub.io/api/news?id=8885f376d5f5934cff96522a2a8e21153e629872bfe585a1434f0cef517d6fc7",
+   "source": "Benzinga",
+   "published": "2026-12-28T12:00+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "negative",
+      "strength": 1
+     },
+     {
+      "line": "XLP",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 6,
+   "story": "2026-12-28:6",
+   "feed": "XLRE",
+   "title": "Beat the Market the Zacks Way: LSCC, BR, ZIM in Focus",
+   "url": "https://finnhub.io/api/news?id=e16121d9aceac1ab76dd5e131c3e6252febfd263bca846a30c87c291a07579d9",
+   "source": "Yahoo",
+   "published": "2026-12-28T13:00+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 7,
+   "story": "2026-12-28:45",
+   "feed": "XLRE",
+   "title": "Is AT&T Stock Stronger Than It Looks?",
+   "url": "https://finnhub.io/api/news?id=f2acb34fd48243ce3422987e5638f4e8d8adec71ed0594626fff66abf0ed34b6",
+   "source": "Yahoo",
+   "published": "2026-12-28T16:25+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLC",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 8,
+   "story": "2026-12-29:2",
+   "feed": "nvda",
+   "title": "Nvidia Could Nearly Double Its Valuation Multiple if It Stops Selling Chips and Goes All-In on Jensen Huang\u2019s Next Bet, Says Deepwater\u2019s Doug Clinton",
+   "url": "https://finnhub.io/api/news?id=549fa2c082c5917bd25e71e053725c7c161a719ce16abcd941a7f39dcf5a06b3",
+   "source": "Benzinga",
+   "published": "2026-12-29T00:21+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 9,
+   "story": "2026-12-29:23",
+   "feed": "nvda",
+   "title": "Nvidia\u2019s Jensen Huang And Wife Give Away $132M In Shares For Charity",
+   "url": "https://finnhub.io/api/news?id=06d6e758f5397b7567d28a9064fe64ed6bfcddff575035e802896d443e8addb4",
+   "source": "Yahoo",
+   "published": "2026-12-29T05:16+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 10,
+   "story": "2026-12-29:3",
+   "feed": "nvda",
+   "title": "Nvidia Can Survive Jensen Huang Scandal, but Its Customers Google and Amazon Building Custom Chips Pose Bigger Threat, Says Dan Niles",
+   "url": "https://finnhub.io/api/news?id=ec02520114c3bb685a478969ea42534d507ee46ef42490b1e84d0f3bae4af713",
+   "source": "Benzinga",
+   "published": "2026-12-29T06:45+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 2
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 11,
+   "story": "2026-12-29:33",
+   "feed": "market",
+   "title": "Truck crash kills at least 41 in Nigeria - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHVlUWQyTTFUeWxHWWFHNG5odlMzTGhCejRvWm94ODRFM3cxMmNBLU9vYm9NWnlkTUp4WEMycmhacXRkdWxZZS15WFNOdmtnNUpMeU1LQVlsRkZEZEp3X1JHMHB6MXU2NWFXMXJ4OWhrZk1HeWxxZUlENUFMNmw5eUZMRVNROTM1dHow?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-29T07:25+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 12,
+   "story": "2026-12-29:4",
+   "feed": "XLF",
+   "title": "Where To Find Outperformance In 2027",
+   "url": "https://finnhub.io/api/news?id=0d6783985c7fb11017c97dba0c9c34cd9c03f18d6901b76234c1842c559c2c5c",
+   "source": "SeekingAlpha",
+   "published": "2026-12-29T08:52+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "growth",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 13,
+   "story": "2026-12-29:6",
+   "feed": "XLF",
+   "title": "Trump Calls the Fed Our \u201cMost Dangerous Enemy.\u201d Bank of America\u2019s CEO Says Spending Is Up 5%. Who\u2019s Right?",
+   "url": "https://finnhub.io/api/news?id=d1c0e521595f35705abff886b72c3ca08579fe571fc56cade6dc4903892238b4",
+   "source": "Yahoo",
+   "published": "2026-12-29T10:16+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "policy",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "follow_up",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 14,
+   "story": "2026-12-29:69",
+   "feed": "XLU",
+   "title": "GE Vernova Stock's High Cash Yield Depends On Orders",
+   "url": "https://finnhub.io/api/news?id=4fb4d61059d1ba552769126f39b8e7f03f46f060a7a98184f31955871a1109a4",
+   "source": "Yahoo",
+   "published": "2026-12-29T11:45+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 15,
+   "story": "2026-12-29:89",
+   "feed": "XLU",
+   "title": "Trump\u2019s Permitting Law Cuts Upstream Oil Producers\u2019 Value 7.1%, Economists Find. So Where Does That Leave Exxon?",
+   "url": "https://finnhub.io/api/news?id=23c086963ee3b6bd5648a2f678535c27732c45060f9c85c7607c6ca9bea969f3",
+   "source": "Yahoo",
+   "published": "2026-12-29T12:31+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "policy",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "negative",
+      "strength": 1
+     },
+     {
+      "line": "XLU",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 16,
+   "story": "2026-12-29:90",
+   "feed": "nvda",
+   "title": "Jensen Huang\u2019s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
+   "url": "https://finnhub.io/api/news?id=a61fda9f0bcb57f446c24554a8b1a1866b0871bc765d2846ca6f64adab4a44ce",
+   "source": "Yahoo",
+   "published": "2026-12-29T12:32+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 17,
+   "story": "2026-12-29:98",
+   "feed": "XLRE",
+   "title": "Form 8.3 Prologis, Inc",
+   "url": "https://finnhub.io/api/news?id=a84f7eed9b7dbf64f23d2d66fd830ffe7d347e933412589379fa12750caedbf7",
+   "source": "Yahoo",
+   "published": "2026-12-29T12:40+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 18,
+   "story": "2026-12-29:15",
+   "feed": "XLI",
+   "title": "Why Caterpillar Is More Than A Data-Center Power Stock",
+   "url": "https://finnhub.io/api/news?id=b6cb448954979fbf6e47caae07e829e55e20ee531bb4fe79c27b5b326cfd6433",
+   "source": "Yahoo",
+   "published": "2026-12-29T13:10+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 19,
+   "story": "2026-12-29:104",
+   "feed": "XLB",
+   "title": "Lowe's Is Growing Around Its Do-It-Yourself Slowdown",
+   "url": "https://finnhub.io/api/news?id=6ee921fd863eb0b97e30b00da2c61fc02176af5c84a43d641114942071ac321b",
+   "source": "Yahoo",
+   "published": "2026-12-29T13:10+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 20,
+   "story": "2026-12-29:21",
+   "feed": "LAZR",
+   "title": "Why Coherent's $960 Million Profit Brought In No Cash",
+   "url": "https://finnhub.io/api/news?id=b8359aaf4ab475c08879738c0bf11fd6ed8121e9cbc39b3d8411415434270d73",
+   "source": "Yahoo",
+   "published": "2026-12-29T13:30+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "LAZR",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 21,
+   "story": "2026-12-29:22",
+   "feed": "LAZR",
+   "title": "Marvell Was One of 2026\u2019s Biggest Winners. Our Bull Case Puts It at $340+",
+   "url": "https://finnhub.io/api/news?id=42f38ac8ceea0b343ea626693f7e09846f77255fa1ecb44329f66e94d9be51b2",
+   "source": "Yahoo",
+   "published": "2026-12-29T13:33+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "LAZR",
+      "direction": "positive",
+      "strength": 1
+     },
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 22,
+   "story": "2026-12-29:105",
+   "feed": "XLU",
+   "title": "Solar Stocks\u2019 Selective Rebound Shifts Leadership to Grid Equipment, Power Generation and Infrastructure Financing",
+   "url": "https://finnhub.io/api/news?id=bd8ffc1f9559ed2c79fdb1aa82dcee16c66ae5d0ee4083d0a328196d385ec1f9",
+   "source": "ChartMill",
+   "published": "2026-12-29T13:36+00:00",
+   "tags": {
+    "macro": "positive",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLU",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 23,
+   "story": "2026-12-29:28",
+   "feed": "XLP",
+   "title": "SCHD And CGDV: My Two-ETF Plan For 2027",
+   "url": "https://finnhub.io/api/news?id=1dd674f991d8531fb101c94b733b1b389c4f4af64b29592642f551ca0d2bab5f",
+   "source": "SeekingAlpha",
+   "published": "2026-12-29T13:57+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 24,
+   "story": "2026-12-29:27",
+   "feed": "LAZR",
+   "title": "Can FN Sustain Its Growth Amid AI-Driven Demand for Advanced Optics?",
+   "url": "https://finnhub.io/api/news?id=d7f67e7b0edc0b3cba120aeab33d488f82fb3bb9ddfcd5e69f0bfb767d8395fd",
+   "source": "Yahoo",
+   "published": "2026-12-29T13:57+00:00",
+   "tags": {
+    "macro": "positive",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "LAZR",
+      "direction": "positive",
+      "strength": 2
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 25,
+   "story": "2026-12-29:34",
+   "feed": "LAZR",
+   "title": "LITE Rides on Strong AI-Led Optical Demand: Can It Beat AAOI and FN?",
+   "url": "https://finnhub.io/api/news?id=f35ad393ae3ca3d16bbf8391e395520a4ade733f5d1518883fa67c2bc8fc4eef",
+   "source": "Yahoo",
+   "published": "2026-12-29T14:18+00:00",
+   "tags": {
+    "macro": "positive",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "LAZR",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 26,
+   "story": "2026-12-29:35",
+   "feed": "XLI",
+   "title": "The stock market's geopolitical blind spot may cost it a year-end rally",
+   "url": "https://finnhub.io/api/news?id=1253f1368b861306f21c33d918b4f3c5e4a6732a8833cc55be1485bd3106c1b1",
+   "source": "Yahoo",
+   "published": "2026-12-29T14:45+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 27,
+   "story": "2026-12-29:37",
+   "feed": "XLF",
+   "title": "3 Top Warren Buffett Stocks to Buy and Hold for the Long Haul",
+   "url": "https://finnhub.io/api/news?id=9102741c509d04689a67b1a004253a3dac860e7de84ce5f4e76b706bfec35af6",
+   "source": "Yahoo",
+   "published": "2026-12-29T14:50+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 28,
+   "story": "2026-12-29:38",
+   "feed": "nvda",
+   "title": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
+   "url": "https://finnhub.io/api/news?id=c4717c2a8a414566f6b8d3d7ec9d0839b981340f0f7acfc47e3f26643cf2a714",
+   "source": "Yahoo",
+   "published": "2026-12-29T14:51+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 29,
+   "story": "2026-12-29:45",
+   "feed": "XLRE",
+   "title": "How a Roth IRA Could Save Retirees Nearly $3,000 a Year in Taxes on These 2 Cell Tower Dividend Stocks",
+   "url": "https://finnhub.io/api/news?id=3bffe41bd4a6dfbe951d390e13c3625957eebdc399afaedaa0af7fda77303ce5",
+   "source": "Yahoo",
+   "published": "2026-12-29T15:17+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "rehash",
+    "confidence": "high",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 30,
+   "story": "2026-12-29:41",
+   "feed": "market",
+   "title": "FAA extends Cuba airspace ban for US airlines after military strikes - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-29T15:21+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "negative",
+      "strength": 2
+     }
+    ],
+    "novelty": "follow_up",
+    "confidence": "high",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 31,
+   "story": "2026-12-29:49",
+   "feed": "XLU",
+   "title": "Dominion Energy Stock Is Now A Growth Bet",
+   "url": "https://finnhub.io/api/news?id=50f3ddaf0a337a7cad7d0a63082721f28d0bac0c29044dd397b279e621554fa5",
+   "source": "Yahoo",
+   "published": "2026-12-29T15:49+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 32,
+   "story": "2026-12-29:52",
+   "feed": "XLI",
+   "title": "Caterpillar Is Down 45% From Its June High. What Will It Take to Get Back to $1,050?",
+   "url": "https://finnhub.io/api/news?id=e6876d2201f1da4d4df1db45479375c1743da874d4c7e5660a9abd6521c229d7",
+   "source": "Yahoo",
+   "published": "2026-12-29T16:36+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "growth",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "negative",
+      "strength": 2
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 33,
+   "story": "2026-12-29:53",
+   "feed": "XLF",
+   "title": "Why BofA Is Still Cautious on Nike (NKE)",
+   "url": "https://finnhub.io/api/news?id=9a134b34b2d53ad56d6d73d19c34b181b26a3d4337e4d7ca769d7738d5adde96",
+   "source": "Yahoo",
+   "published": "2026-12-29T16:42+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "rehash",
+    "confidence": "high",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 34,
+   "story": "2026-12-30:1",
+   "feed": "XLB",
+   "title": "Stanley Druckenmiller, George Soros and 10 Other Big Funds Sold Linde Last Quarter, While 13 Bought. Who\u2019s Right?",
+   "url": "https://finnhub.io/api/news?id=bc80b46154baced6fc8d1ed1eeebbfb9b0133779b6748e1ca0cc4113f6295b04",
+   "source": "Yahoo",
+   "published": "2026-12-29T18:06+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLB",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "high",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 35,
+   "story": "2026-12-29:79",
+   "feed": "XLE",
+   "title": "FuelCell Energy Is Down 26% in a Month After an Earnings Miss and an ExxonMobil Patent Fight. What Will It Take to Get FCEL Stock Back to $7.50?",
+   "url": "https://finnhub.io/api/news?id=49652ed55ec8186ffbe2921430eafc2001c14de823763734d45a35f3904f9f14",
+   "source": "Yahoo",
+   "published": "2026-12-29T18:51+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 36,
+   "story": "2026-12-29:84",
+   "feed": "fed",
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "source": "Federal Reserve",
+   "published": "2026-12-29T19:00+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "policy",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 37,
+   "story": "2026-12-29:94",
+   "feed": "nvda",
+   "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+   "url": "https://finnhub.io/api/news?id=75b8add8e9bd4a6fa1334f529c68786a8eabd649d9db2f6c6efc36f3165f682a",
+   "source": "Yahoo",
+   "published": "2026-12-29T19:38+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 2
+     },
+     {
+      "line": "XLK",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 38,
+   "story": "2026-12-30:2",
+   "feed": "XLP",
+   "title": "These 3 Dividend Kings Have Given Investors a Raise Every Year for More Than Half a Century",
+   "url": "https://finnhub.io/api/news?id=78cff6884d4a2b7fc5ebd83caed83bf1cdd28885e98aed756c03e02b4ef46e7f",
+   "source": "Yahoo",
+   "published": "2026-12-29T19:47+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLP",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 39,
+   "story": "2026-12-30:3",
+   "feed": "XLV",
+   "title": "UnitedHealth Bids $28 For Surgery Partners. The Stock Is Already $27.53. Too Late To Buy?",
+   "url": "https://finnhub.io/api/news?id=50f287a885cf319b0aa056c0e539ec270e08deba9fad0c6182461b30f21546df",
+   "source": "Yahoo",
+   "published": "2026-12-29T20:05+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLV",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 40,
+   "story": "2026-12-30:4",
+   "feed": "XLV",
+   "title": "What Are Eli Lilly Stock Holders Overlooking?",
+   "url": "https://finnhub.io/api/news?id=e1472b7f3487970a62d4ee96588a9936a1a47e0ccec5a1ec291bd5f22efb5016",
+   "source": "Yahoo",
+   "published": "2026-12-29T20:27+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLV",
+      "direction": "negative",
+      "strength": 2
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 41,
+   "story": "2026-12-30:5",
+   "feed": "nvda",
+   "title": "Jensen Huang Leaving Is \u201con the Table\u201d Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
+   "url": "https://finnhub.io/api/news?id=d1e3c8bbe9107da28164eb8db938c7a4bcab98795fba7ef2548be6d8d285c2bb",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:07+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 42,
+   "story": "2026-12-30:6",
+   "feed": "XLV",
+   "title": "Cuba And China: 3 Stocks That May Win",
+   "url": "https://finnhub.io/api/news?id=515abb11b3c8569587355da2600cb04cf1ce2d084e8ffeb63420a0626bf4973b",
+   "source": "SeekingAlpha",
+   "published": "2026-12-29T21:18+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLV",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 43,
+   "story": "2026-12-30:3",
+   "feed": "XLV",
+   "title": "Mark Cuban: \u201cWhere You at, FTC?\u201d as He Criticizes UnitedHealth Surgery Partners Bid",
+   "url": "https://finnhub.io/api/news?id=e75a9b1a854c1eb8fd189a8c4ccb485d1341d4e04060b9f0ce3ffd88bf6bd762",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:30+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "policy",
+    "sectors": [
+     {
+      "line": "XLV",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "follow_up",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 44,
+   "story": "2026-12-30:8",
+   "feed": "XLV",
+   "title": "Pharma\u2019s \u201cMajor Patent Cliff\u201d Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping",
+   "url": "https://finnhub.io/api/news?id=c9d0d03326cd808b210eb42f94a66d28a13a8d06fa90d911b83985a1868a0572",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:32+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLV",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 45,
+   "story": "2026-12-30:9",
+   "feed": "LAZR",
+   "title": "BofA Sees 27% Upside for Nvidia Despite $100 Target Cut",
+   "url": "https://finnhub.io/api/news?id=5337333da6f96ccfbc5f46112f425211a18a87a5937fe6e0728a19e0b3193f0c",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:36+00:00",
+   "tags": {
+    "macro": "positive",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 46,
+   "story": "2026-12-30:10",
+   "feed": "SMH",
+   "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+   "url": "https://finnhub.io/api/news?id=81bb52b393b75e55adec6964c8b3d1cb5fdaf186f52cf83ac2697b9c8b1cf703",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:39+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "positive",
+      "strength": 1
+     },
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 47,
+   "story": "2026-12-30:11",
+   "feed": "SMH",
+   "title": "Here's Why TSMC (TSM) Fell More Than Broader Market",
+   "url": "https://finnhub.io/api/news?id=837d50bf526d8641e5ea4a0b84647263105b7785ea30e792ba8cbcdcb7c1772d",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:45+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 48,
+   "story": "2026-12-30:12",
+   "feed": "SMH",
+   "title": "Trump: \u201cAlmost All Chips Are Made in China (Taiwan!).\u201d Here\u2019s the Downside Scenario for TSMC and Nvidia",
+   "url": "https://finnhub.io/api/news?id=defa140093ed58ff9caa9b78b2e5dcc44c82160548d366961d7c77c4e1c856f2",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:48+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 2
+     },
+     {
+      "line": "XLK",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 49,
+   "story": "2026-12-30:13",
+   "feed": "XLP",
+   "title": "Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company",
+   "url": "https://finnhub.io/api/news?id=4dbdf07e446f1144089aa3da83880233410b1feb070002eb29437636fffae124",
+   "source": "Yahoo",
+   "published": "2026-12-29T21:50+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLP",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 50,
+   "story": "2026-12-30:14",
+   "feed": "XLRE",
+   "title": "Prologis (PLD) Stock Looks Reasonably Priced On Future Cash Flow",
+   "url": "https://finnhub.io/api/news?id=7bac8b7a34f925334ed0ab7f50e8cf89ff32bdd3d80b0dae39a6dbeb532a4dc6",
+   "source": "Yahoo",
+   "published": "2026-12-29T22:06+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "rates",
+    "sectors": [
+     {
+      "line": "XLRE",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 51,
+   "story": "2026-12-30:15",
+   "feed": "XLE",
+   "title": "Why India Just Joined Trump\u2019s Secretive 100-Year Venezuela Oil Power Play",
+   "url": "https://finnhub.io/api/news?id=73d6e20332e1f90778e2a09c3dc68758dc86aa1ef95e9e6b14417c0a28b67fca",
+   "source": "Yahoo",
+   "published": "2026-12-29T23:00+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 52,
+   "story": "2026-12-30:16",
+   "feed": "XLI",
+   "title": "GE Vernova\u2019s 3 Businesses, Ranked By What Each Means to the Company.",
+   "url": "https://finnhub.io/api/news?id=ed2df4d069c964e548ab6e5c7e1f6e6022c1105f6b3e5eea7872df5d33fa8fdd",
+   "source": "Yahoo",
+   "published": "2026-12-29T23:07+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 53,
+   "story": "2026-12-30:17",
+   "feed": "LAZR",
+   "title": "Is Coherent (COHR) Trading At A Premium After AI Demand Swings?",
+   "url": "https://finnhub.io/api/news?id=d71b89cf1b394e22cbb7ff35181c5146c1d8d3a7d1cbe44ed306434c7ee8fc1e",
+   "source": "Yahoo",
+   "published": "2026-12-30T00:12+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "LAZR",
+      "direction": "negative",
+      "strength": 1
+     },
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 54,
+   "story": "2026-12-30:18",
+   "feed": "XLP",
+   "title": "Costco's best perk is costing some members money",
+   "url": "https://finnhub.io/api/news?id=149b47f4d4d18f62fa0367dde0ebf82367189f4161a1d050d83fc99280e697b6",
+   "source": "Yahoo",
+   "published": "2026-12-30T00:17+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLP",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 55,
+   "story": "2026-12-30:19",
+   "feed": "market",
+   "title": "Hyundai, Kia reach $80 million multistate settlement over engine fires - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdjZxVjIwTTZVaUJIOFJabEtGTzNlV19LR2t4WEFKbjN0VjBkLW9fVzA3S0E4N0xESXo4eEpiaTlXcm1kR1lFdlJXckxRNHdMREZRVVBobVItSzljUzQyYW8yOWZPX0c5MlNqM2JiaWxBUGg2WEN3SFpvbUNrWmJFX3Z4SkJBV1I4ME8xYmNhb09tcm5lVV9CSUl5UDZvVGF4VUZ1dkNLUkllUzZoMFFVekNnSzYtRVJtSnc0X2pB?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T00:23+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "policy",
+    "sectors": [
+     {
+      "line": "XLY",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 56,
+   "story": "2026-12-30:20",
+   "feed": "XLP",
+   "title": "Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: \u2018Big Corporations Are Scamming You\u2019",
+   "url": "https://finnhub.io/api/news?id=aab7879c28f62afded73f7264bf7aa6d05d70a2f99611a1db9cbb6867324151b",
+   "source": "Yahoo",
+   "published": "2026-12-30T00:30+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "policy",
+    "sectors": [
+     {
+      "line": "XLP",
+      "direction": "negative",
+      "strength": 1
+     },
+     {
+      "line": "XLY",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 57,
+   "story": "2026-12-30:21",
+   "feed": "XLV",
+   "title": "Invesco Health Care Fund Q3 2026 Portfolio Update",
+   "url": "https://finnhub.io/api/news?id=d31f81329b8c4e9d87774dee25c8b8d2bc2e9254a013945370d22daa4e62c9f7",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T00:50+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLV",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 58,
+   "story": "2026-12-30:22",
+   "feed": "market",
+   "title": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXczcnVJN3B5cjZwa1ZxaXlubUQya25tcFB2cmplV1RIRjFzUUt4ZXZBUXhGVXJpZDdHc0haT2wyQTNYT1Z2Z1Bqc24xZjAxV0kxTkJydXRka04xNC12dUVadmZDYk1acWlyMlptNzBOR1BoRVROUG9zd1hPQmJfaFJvSlFLLURESERaNGduT0huWDRSRnMzeWEtNTBxNVNsVHR5N1Zwdm5ucmIydjZFczZZWlVBT2c3cHRSbkhkeVI?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T01:07+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 59,
+   "story": "2026-12-30:23",
+   "feed": "market",
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T01:41+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 60,
+   "story": "2026-12-30:24",
+   "feed": "market",
+   "title": "China holds naval, air patrols around disputed Scarborough Shoal - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVULXVob2RxczYwV25XLXJfQVFOek1QLWU1b3YxenJ0MENJbV9IeDRlVnMxQmx6MWNMNFNiSlVVQU5UY2Q0RXdqZmR0LXJXYjd2SW5zNmgwenRyd0NUVnB1SmFxajBpWXpkSTBYN1BuY00wVWlQSlFJWExPYmlXZ2FnaTFKdDdIUTJYMXFvZkRCcWwxbG9lcTRaRmthTVhHRXVnUThEdDVITjR1SUFTUg?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T02:23+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 61,
+   "story": "2026-12-30:25",
+   "feed": "XLY",
+   "title": "Amazon Ousts Tesla As Tom Lee\u2019s Top Mag 7 Bet Ahead Of 2027 \u2014 Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+   "url": "https://finnhub.io/api/news?id=ba9b1698b3b66c4c48b3ccec8439dab073bc3bfb9b05d943168fe6c6298d153a",
+   "source": "Yahoo",
+   "published": "2026-12-30T02:26+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLY",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 62,
+   "story": "2026-12-30:26",
+   "feed": "XLE",
+   "title": "John D. Rockefeller Told a Priest to \u2018Buy Standard Oil\u2019 When the Supreme Court Broke Up His Company. A Quarter of Exxon Mobil\u2019s Dividend Is Now More Than $4 Billion a Year. Here\u2019s What 1,000 Shares Pay a 70-Year-Old",
+   "url": "https://finnhub.io/api/news?id=4cb3794840bc71ad316d477eaa7112c2b6f27777440e5211d149de2c4f7783ed",
+   "source": "Yahoo",
+   "published": "2026-12-30T02:47+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 63,
+   "story": "2026-12-30:27",
+   "feed": "market",
+   "title": "Santos goalkeeper Diogenes missing after speedboat accident - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1ZqS3BHSHNtTy1LSFVZVVllTVRwdV9Mbm5oQ0VPOVF2QmhyZTB5SVpzbHlOOWlfTS1VdXVFeWpQMXdITXU0aExDOVVKYlR6eVp5dTNzdG5qSVNwZHV1Ykl3eS1IdjFvT1hWdzN5cXI3eVFjc3FVTnZ5VlpFU255U2IyLTNNbHhjVDhYdGEtYVpIR2M5SE5NcEs0UWd1ZXlNMldpUDZIYkpwZllMUUE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T02:59+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "high",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 64,
+   "story": "2026-12-30:28",
+   "feed": "XLV",
+   "title": "Jim Cramer makes striking call on beaten-down health stock down 44%",
+   "url": "https://finnhub.io/api/news?id=aeb15c03ca02e7ab4b87be490bc00f474c5d061bc8120c495d4dfd97de237512",
+   "source": "Yahoo",
+   "published": "2026-12-30T03:03+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLV",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 65,
+   "story": "2026-12-30:29",
+   "feed": "XLK",
+   "title": "Microsoft: Still A Quality Growth Stock",
+   "url": "https://finnhub.io/api/news?id=631e2e488d283f5aa2845433c2c30223bc9a0808bc481edf09e45af4b15fc678",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T03:10+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 66,
+   "story": "2026-12-30:30",
+   "feed": "market",
+   "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T03:17+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 67,
+   "story": "2026-12-30:31",
+   "feed": "XLC",
+   "title": "How Cleaning Up Cheese Created Apple Jacks",
+   "url": "https://finnhub.io/api/news?id=4b5c3738872f651cf739cf74b1478f55803703d21b3a5df8f02e1391c3db25c5",
+   "source": "Yahoo",
+   "published": "2026-12-30T03:34+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "rehash",
+    "confidence": "high",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 68,
+   "story": "2026-12-30:32",
+   "feed": "market",
+   "title": "Democratic lawmakers say Israel should release Palestinian US citizen Hatem Mohtaseb - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTG5UUDdXQ2hLUUowSzF3WjA4bXgwMEZqcVVZR21FSFYzS25kZ2pFYlhtV1ljYjVLYVJCN3JlSDRGS3JSM0pnYVNvY3R5ZENVZzdpQkVockE0dHVzVzRVSW1tancycjd5bV9fN0NQY0Rqd0xNUHM4cW5xVjFoWlNOV2lPM2dFWUlfay1WTTktSVBrUmJRVTdudnprM3JEcTE5eE9kOEw3aUVQNHBSTVk5RE5aRWdvcUdaX0tBOA?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T03:41+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "high",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 69,
+   "story": "2026-12-30:33",
+   "feed": "XLE",
+   "title": "Chevron (CVX) Stock May Be A Bargain As Iraq Oilfield Deals Loom",
+   "url": "https://finnhub.io/api/news?id=d9b781e92e7d2a960493b23b09749bce1859fc0240620a9203e17bc4f774a393",
+   "source": "Yahoo",
+   "published": "2026-12-30T04:20+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 70,
+   "story": "2026-12-30:34",
+   "feed": "nvda",
+   "title": "Dan Ives Flags \u2018Black Cloud\u2019 Over NVDA Stock Ahead Of CES 2027 \u2014 Sees More Probes Into Blackwell\u2019s Path To China",
+   "url": "https://finnhub.io/api/news?id=5f8866a70cfb8d1ded4cd664f8cc7a85943b27c57b2a3ce3a4e870a86770827e",
+   "source": "Yahoo",
+   "published": "2026-12-30T04:22+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "policy",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 2
+     },
+     {
+      "line": "XLK",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 71,
+   "story": "2026-12-30:35",
+   "feed": "XLK",
+   "title": "Microsoft's Own Leaders Are Worried About AI. Should Stock Investors Be?",
+   "url": "https://finnhub.io/api/news?id=cfd542808c2fb3d91e3f95c1130d299c91d7cf76b43a56fe2e8ccbe30484161f",
+   "source": "Yahoo",
+   "published": "2026-12-30T04:28+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 72,
+   "story": "2026-12-30:36",
+   "feed": "XLF",
+   "title": "Goldman and JPMorgan Got China Stocks Wrong. Can 2027 Prove Them Right?",
+   "url": "https://finnhub.io/api/news?id=a97148ea03833aeab8960bd451aac5764aef83d4ef35cdd1f41e53b3128e3f05",
+   "source": "Yahoo",
+   "published": "2026-12-30T05:27+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 73,
+   "story": "2026-12-30:37",
+   "feed": "XLY",
+   "title": "\u201cBYD and Geely Caught Up\u201d After Tesla Sold in China. Nvidia\u2019s China Push Risks the Same Ending",
+   "url": "https://finnhub.io/api/news?id=9b91325c55086d99573f9f709f10d9b51865df620cba18702268b5cd65d09a7b",
+   "source": "Yahoo",
+   "published": "2026-12-30T05:36+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLY",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 74,
+   "story": "2026-12-30:38",
+   "feed": "XLK",
+   "title": "When The 'Smart Money' Can't Get Out",
+   "url": "https://finnhub.io/api/news?id=edfde4923dee9b6084c50d18dfb8d3150e71b021e44b3c352e8ea7e47d40f82b",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T06:25+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 75,
+   "story": "2026-12-30:39",
+   "feed": "XLC",
+   "title": "Market Outlook 2027: How The Warsh Stole Q1",
+   "url": "https://finnhub.io/api/news?id=e76df5dbec2b659fb8fc628efd6026770244e23417173ee31165eff2ff914b1b",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T07:07+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "rates",
+    "sectors": [
+     {
+      "line": "XLC",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 76,
+   "story": "2026-12-30:40",
+   "feed": "XLC",
+   "title": "Meta AI chief apologizes for using a slur to describe humans, says comments \u2018taken out of context\u2019",
+   "url": "https://finnhub.io/api/news?id=e4c7cdbcf2da5ee759e8de69ef2d1168a26c7999c052a4825f9594c783c54031",
+   "source": "Yahoo",
+   "published": "2026-12-30T07:15+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLC",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 77,
+   "story": "2026-12-30:41",
+   "feed": "SMH",
+   "title": "TSMC: Beware The Cracks In Taiwan's Silicon Shield",
+   "url": "https://finnhub.io/api/news?id=bee3510d46a7037b3b8c837605ead221ed55235af89c7bae9b215896c865523f",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T07:17+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 78,
+   "story": "2026-12-30:42",
+   "feed": "market",
+   "title": "SpaceX seeks US approval for Lunarlink satellite network around moon - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T07:18+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLC",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 79,
+   "story": "2026-12-30:43",
+   "feed": "market",
+   "title": "German police suspect blast that killed eight was deliberate - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T07:34+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "geopolitics",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 80,
+   "story": "2026-12-30:44",
+   "feed": "market",
+   "title": "India's Jio Financial Services reports cyber incident at payments bank unit - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3JXdkJHcmhXTlRzM0RBMGxtNzlEYU00czA5SkhQa3Q4bmZHRzFfTVlCaGl6WjMzbmNXSWtnUnFrLXp0TWhxR3owQl9lTDh3YnQ0cm9jR1M2TnB1MGFudE81VkNtQmwxbTc1MlE2Nk5aa2JGSFl1S2NkY2UwM0VaLXFMTDdQYjZxYmtIWWtvZ1Q3Q1ZORXJDeVRmUEVrMzlvWXNuTmJ6eG5BQmJEaThfeUJVQ2V0QVFod3lKQkh5azVnQQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T07:39+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 81,
+   "story": "2026-12-30:45",
+   "feed": "XLE",
+   "title": "SPMO: Tech Lost Its Momentum, That's What Makes This ETF A Buy",
+   "url": "https://finnhub.io/api/news?id=03cfaa5db51df241b82fa75b83a7166cc7b59b4be9f68b22a00e0c1896854cb2",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T07:45+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "negative",
+      "strength": 1
+     },
+     {
+      "line": "XLV",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 82,
+   "story": "2026-12-30:46",
+   "feed": "XLF",
+   "title": "Wells Fargo: The Turnaround Is Over, The Growth Story Is Just Beginning (Upgrade)",
+   "url": "https://finnhub.io/api/news?id=d3a144f947b19d578e5d8719f35ba32c68b9b517d3f8b78cde58cece4ad4ffd7",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T08:00+00:00",
+   "tags": {
+    "macro": "positive",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 83,
+   "story": "2026-12-30:44",
+   "feed": "market",
+   "title": "Singapore banks pledge compensation for losses from cyberattacks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYklwaWxHUVphY3k2MWZqMFRQekRVQ2dUSmlKUG40Z3UzT0xERGc5bW44R1hJZ05LQ0dIdEdqSUNUNnBlYkFpaEx6aGhHNDlPVl9ZNW1FZmNCOHF5THM4bnFpcTQ3ejJHejNlTWdRMXhNbWNqUkY5c2lNZ25IczQyX2hXMzRTejRNSExEWEU0bzRSN0NyNzNmbUNPRG41aUp2U1ZWU3dpdXpTNU5XdU5HWQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T08:17+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 84,
+   "story": "2026-12-30:48",
+   "feed": "XLY",
+   "title": "Lyft Is Most Exposed To The Coming AV Rideshare Wave (Downgrade)",
+   "url": "https://finnhub.io/api/news?id=19e47a24717fc46e5fffafc246fb9d1d07c7984429a67499db7316fb9ea4d32d",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T08:20+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "growth",
+    "sectors": [
+     {
+      "line": "XLY",
+      "direction": "negative",
+      "strength": 2
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 85,
+   "story": "2026-12-30:49",
+   "feed": "XLK",
+   "title": "DIVB: Its Dividend Growth Is Just Getting Started",
+   "url": "https://finnhub.io/api/news?id=f59dcbf47d4f1077d1f9c58e2eee5b12498cfa6e2eb0917cdb1718d87fdc8c75",
+   "source": "SeekingAlpha",
+   "published": "2026-12-30T08:29+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "growth",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 86,
+   "story": "2026-12-30:50",
+   "feed": "market",
+   "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlppOGdCTFpuRGRIY19MYS1DY0Y5eVRkVWlqYm1RZGlkU1hhbkp6Z3k1WUVLMTQ3WjVMVFA5TGJvdHB0MnRVUnZPT2xpakpJLWdKTm5jbjkydUsxNm9raDdNWFQtRldyN1VOV09wMGhFRU1IbGl4d1JuQlJuU2loTTREWjVuMExrN2VoRkgteVNnZUxVekRzY2JtOUNPWkxhN1FrY2M1UW1jdw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T09:04+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 87,
+   "story": "2026-12-30:51",
+   "feed": "XLI",
+   "title": "What Bears Saw Before ProPetro (PUMP) Slid",
+   "url": "https://finnhub.io/api/news?id=a4384623ced7814cd5e6a9f43260a53f31b1dc725cec3cb9ffaada60fe5e65d6",
+   "source": "Yahoo",
+   "published": "2026-12-30T09:07+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 88,
+   "story": "2026-12-30:52",
+   "feed": "LAZR",
+   "title": "Coherent Is Down 13% in Five Trading Sessions. What Will It Take to Get COHR Stock Back to $280?",
+   "url": "https://finnhub.io/api/news?id=5146e54ac9012b0148b4886e05ab21ad0890512ecdb3d14055f5fb01750d3de4",
+   "source": "Yahoo",
+   "published": "2026-12-30T09:09+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "LAZR",
+      "direction": "negative",
+      "strength": 2
+     }
+    ],
+    "novelty": "follow_up",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 89,
+   "story": "2026-12-30:53",
+   "feed": "nvda",
+   "title": "Should You Buy Nvidia Stock Before Jan. 5?",
+   "url": "https://finnhub.io/api/news?id=9668e18798fddbf6105ead70508ab8abc648a2f3ef44d6d01280b424cdd0d11a",
+   "source": "Yahoo",
+   "published": "2026-12-30T09:22+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 90,
+   "story": "2026-12-30:54",
+   "feed": "XLK",
+   "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
+   "url": "https://finnhub.io/api/news?id=56af8abb7e141007f25626278fa7595389abff7336e8083b1aca91e3de6dcc8e",
+   "source": "Yahoo",
+   "published": "2026-12-30T09:24+00:00",
+   "tags": {
+    "macro": "positive",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "positive",
+      "strength": 2
+     },
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 2
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 91,
+   "story": "2026-12-30:55",
+   "feed": "XLE",
+   "title": "The Best Reason Not to Sell Dad\u2019s Old Chevron Stock Disappears the Day You Inherit It",
+   "url": "https://finnhub.io/api/news?id=b46cc105145dd865c0a5fbdc347266c46265723adefb12bccaf97ad6728d0fcf",
+   "source": "Yahoo",
+   "published": "2026-12-30T09:27+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 92,
+   "story": "2026-12-30:56",
+   "feed": "XLV",
+   "title": "Hims & Hers Is Down 16% in a Month. What Will It Take to Get HIMS Stock Back to $15?",
+   "url": "https://finnhub.io/api/news?id=026757783ff1105ce251348460538fb9ceb4bf32e3fa9586745258c2376852db",
+   "source": "Yahoo",
+   "published": "2026-12-30T09:30+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLV",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "follow_up",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 93,
+   "story": "2026-12-30:57",
+   "feed": "XLRE",
+   "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
+   "url": "https://finnhub.io/api/news?id=f88f355658e0f5573d46573ee3ae2e9c95616de1e984a435bbca7350fdbade95",
+   "source": "Yahoo",
+   "published": "2026-12-30T09:33+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 94,
+   "story": "2026-12-30:50",
+   "feed": "market",
+   "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T09:45+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 95,
+   "story": "2026-12-30:59",
+   "feed": "nvda",
+   "title": "If You'd Invested $5,000 in VGT 10 Years Ago, Here's What It Would Be Worth Today",
+   "url": "https://finnhub.io/api/news?id=b95f0c1d5f136d136027d71d63560d6e6bc0d6f32299e521e2a056d47511e10f",
+   "source": "Yahoo",
+   "published": "2026-12-30T09:50+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 96,
+   "story": "2026-12-30:60",
+   "feed": "nvda",
+   "title": "Space Capital CEO: 10 predictions for the space economy in 2027",
+   "url": "https://finnhub.io/api/news?id=c1feda1bd45789bde27eb5dab33ce8ae7f5dc29e55d89034f2e79fb8a38f0960",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:00+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 97,
+   "story": "2026-12-30:61",
+   "feed": "market",
+   "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T10:04+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "geopolitics",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 98,
+   "story": "2026-12-30:62",
+   "feed": "market",
+   "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T10:07+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLY",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 99,
+   "story": "2026-12-30:63",
+   "feed": "XLK",
+   "title": "George Soros, Ken Fisher and 17 Other Big Funds Bought Nokia Last Quarter, While 6 Sold. Who\u2019s Right?",
+   "url": "https://finnhub.io/api/news?id=fd2c2f6a16581297b3b990c89c02297502ba614845bae8410c835b38fbbc15b2",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:11+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 100,
+   "story": "2026-12-30:64",
+   "feed": "XLI",
+   "title": "George Soros, Ken Fisher and 8 Other Big Funds Bought Howmet Aerospace Last Quarter, While 6 Sold. Who\u2019s Right?",
+   "url": "https://finnhub.io/api/news?id=c6708bea9b4fe3ad6b0322a9d79cc32ba5e0f3c99699d5ee057196814146572e",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:12+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 101,
+   "story": "2026-12-30:65",
+   "feed": "market",
+   "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T10:13+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 102,
+   "story": "2026-12-30:44",
+   "feed": "market",
+   "title": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T10:20+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "follow_up",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 103,
+   "story": "2026-12-30:67",
+   "feed": "market",
+   "title": "Iraq says progress made at prime minister's crisis talks with Iran-backed militia - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T10:23+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 104,
+   "story": "2026-12-30:72",
+   "feed": "market",
+   "title": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T10:26+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "rates",
+    "sectors": [
+     {
+      "line": "XLB",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 105,
+   "story": "2026-12-30:68",
+   "feed": "nvda",
+   "title": "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years",
+   "url": "https://finnhub.io/api/news?id=43c3efcd711d49c4c45a7c77207b106efab4e543151fb6e64355cab743bd0fa2",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:26+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 106,
+   "story": "2026-12-30:69",
+   "feed": "nvda",
+   "title": "The Best Artificial Intelligence (AI) Chip Stocks to Buy With $1,000 Right Now",
+   "url": "https://finnhub.io/api/news?id=22cb8ac9e0c604deecd2432bc6c449576677904e83ae3af2c3075de1501f5262",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:26+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 107,
+   "story": "2026-12-30:70",
+   "feed": "nvda",
+   "title": "Berkshire Hathaway Is Sending a Clear Warning As 2027 Approaches: 3 Things Investors Should Do",
+   "url": "https://finnhub.io/api/news?id=49c4e945aa4241a97adb1253e790fdac3a03e8156a779bf518b74abc4a3ae0a8",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:26+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 108,
+   "story": "2026-12-30:71",
+   "feed": "nvda",
+   "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
+   "url": "https://finnhub.io/api/news?id=09a75bbe099c39d181794b93637d82e1f59ac376a286ff520893d038072f9ffb",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:26+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 109,
+   "story": "2026-12-30:73",
+   "feed": "XLP",
+   "title": "Nike vs. Procter & Gamble: Should Investors Bet on a Turnaround or Play It Safe in 2027?",
+   "url": "https://finnhub.io/api/news?id=03502925ba6ac7aec2f8289681fa3f7b03fc55bcd87f855faa8f50d3da06f0b6",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:27+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLP",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 110,
+   "story": "2026-12-30:74",
+   "feed": "market",
+   "title": "World stocks, dollar steady ahead of Fed minutes - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T10:28+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 111,
+   "story": "2026-12-30:75",
+   "feed": "nvda",
+   "title": "Nvidia, Anthropic Face New Threats In 2027, Says Jeff Park \u2014 But Crypto Is Set For A \u2018Great Comeback\u2019",
+   "url": "https://finnhub.io/api/news?id=87a74e1c5a8b789c33f44ab04424a54ab120a8cf5205f1c016946935a4802990",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:30+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 112,
+   "story": "2026-12-30:76",
+   "feed": "market",
+   "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T10:32+00:00",
+   "tags": {
+    "macro": "positive",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 2
+     },
+     {
+      "line": "XLK",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 113,
+   "story": "2026-12-30:77",
+   "feed": "market",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalape\u00f1o chips, the Information reports - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T10:34+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "credit",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 114,
+   "story": "2026-12-30:78",
+   "feed": "XLK",
+   "title": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income",
+   "url": "https://finnhub.io/api/news?id=b7cfc9d3a827a0c9de85efa8ebcf968443ec670619b12bea6a8c5c17243a121f",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:42+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 115,
+   "story": "2026-12-30:79",
+   "feed": "market",
+   "title": "German prosecutors intensify probe into suspected Russia-led arson plot - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHdOMTJnQ204bEt5WTc0XzRGUXRoaV93NjBOckMtMGlwcFcxOTFJWmw1c3lpSjRkejRCamloa3FiRkZ1MzhJbDdwUkZRZWNGZEdTOUZjcldFNkY2WGNWX1dDblYxQTZORE9WVkJJRDFvTDBHSEpZSzJwSW5oRXgtWm9VVlRwblVFSVNFOEM0X2VQZF85cVpDWE5qWFcwaE1KQml1ZjUyYVJ5ejZsckxERGIyaXFEQmxyY05fMlNVSi1DLWxzZVo2WnU4MHBaOW8?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T10:52+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "geopolitics",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 116,
+   "story": "2026-12-30:80",
+   "feed": "nvda",
+   "title": "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
+   "url": "https://finnhub.io/api/news?id=137b794b5498ae9d03f45dc452f2bb44c8fa280913db1cb9fdc1b10256b64bee",
+   "source": "ChartMill",
+   "published": "2026-12-30T10:52+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "negative",
+      "strength": 1
+     },
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 1
+     },
+     {
+      "line": "XLV",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 117,
+   "story": "2026-12-30:81",
+   "feed": "XLI",
+   "title": "Prediction: GE Vernova Will Be Worth More Than GE Aerospace by 2030",
+   "url": "https://finnhub.io/api/news?id=4dd5763ee61922f7ab7ea400fa824378a31639047e959560aa13579933b2e598",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:55+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 118,
+   "story": "2026-12-30:82",
+   "feed": "SMH",
+   "title": "Oracle secures $16bn Broadcom loan for OpenAI chips",
+   "url": "https://finnhub.io/api/news?id=4fe305d95c2903058cd0e1cc8fe96c0a074a6e7002f25d6ab4bb07950b397920",
+   "source": "Yahoo",
+   "published": "2026-12-30T10:58+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "credit",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 2
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 119,
+   "story": "2026-12-30:83",
+   "feed": "nvda",
+   "title": "Power shift on Capitol Hill next year provides insulation around Fed independence",
+   "url": "https://finnhub.io/api/news?id=c24896ea8ee2c19cab528fcb17cf52f9e060fac1d2f3a65f82e630b91f0839e6",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:00+00:00",
+   "tags": {
+    "macro": "positive",
+    "channel": "policy",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 120,
+   "story": "2026-12-30:84",
+   "feed": "XLC",
+   "title": "The Q-day threat became real this year. It might get even more real in 2027.",
+   "url": "https://finnhub.io/api/news?id=388dd0a6530a3557ab48ef6ac0db914a746e12e71f8df726e6c0fc6ca936dd41",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:00+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 121,
+   "story": "2026-12-30:86",
+   "feed": "XLY",
+   "title": "Tesla\u2019s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird \u2013 Flags Two Potential Catalysts For 2027",
+   "url": "https://finnhub.io/api/news?id=fdc9f2a847b38e4f050b13762977da548bab650d3fb172ae110e13be3c5d26f5",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:06+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLY",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 122,
+   "story": "2026-12-30:87",
+   "feed": "XLI",
+   "title": "A $50 Billion Hedge Fund Has 30% of Its Stock Portfolio in GE Aerospace. It\u2019s Climbed 14% Since Sept. 30",
+   "url": "https://finnhub.io/api/news?id=74739782a63a31c78dda08b344f0043903e1384f3c2e33615ae8934f7889ccf0",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:06+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 123,
+   "story": "2026-12-30:85",
+   "feed": "XLC",
+   "title": "The Trade Desk Is Down 63% From Its January High. What Will It Take to Get Back to $40?",
+   "url": "https://finnhub.io/api/news?id=057bfe7758538d6260de3f9efde134e29d667d015f255d3e853d2f260ab531c9",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:06+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLC",
+      "direction": "negative",
+      "strength": 2
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "high",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 124,
+   "story": "2026-12-30:82",
+   "feed": "SMH",
+   "title": "Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout",
+   "url": "https://finnhub.io/api/news?id=5a0500045457557ca938d5aaab1240b149802070b5a9e7e95a263e2d0be1c940",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:09+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "credit",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 2
+     }
+    ],
+    "novelty": "follow_up",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 125,
+   "story": "2026-12-30:89",
+   "feed": "XLY",
+   "title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
+   "url": "https://finnhub.io/api/news?id=faf86395932bd487ef2babba4cb7f122841af37d50c03152aa4624ad160b8c61",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:17+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLY",
+      "direction": "positive",
+      "strength": 1
+     },
+     {
+      "line": "XLC",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 126,
+   "story": "2026-12-30:90",
+   "feed": "market",
+   "title": "Turkey says its Russian S-400 defence systems have left the country - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T11:19+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "XLI",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 127,
+   "story": "2026-12-30:91",
+   "feed": "market",
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T11:23+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLK",
+      "direction": "negative",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 128,
+   "story": "2026-12-30:92",
+   "feed": "nvda",
+   "title": "Prediction: Sandisk Stock Has Bottomed Out, and Now Is the Time to Buy",
+   "url": "https://finnhub.io/api/news?id=5905655eb0b26cf65605327eca2f1ba9d646607fb8eb68143c91f3bd0340984b",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:24+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 129,
+   "story": "2026-12-30:93",
+   "feed": "nvda",
+   "title": "3 Unstoppable Consumer Stocks to Hold Through 2030",
+   "url": "https://finnhub.io/api/news?id=68e54beb190e001a45d6a03ed484ec309d3a64a2ba5864bc84cafeda5505b620",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:24+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLP",
+      "direction": "positive",
+      "strength": 1
+     },
+     {
+      "line": "XLY",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 130,
+   "story": "2026-12-30:94",
+   "feed": "nvda",
+   "title": "If You Have $100 a Month to Invest, Here's the No. 1 ETF I'd Start With",
+   "url": "https://finnhub.io/api/news?id=a1014d34ab28060b79f18f0ddf91a87857a09ac939c338b73c8beddb9889da80",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:24+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 131,
+   "story": "2026-12-30:95",
+   "feed": "nvda",
+   "title": "4 Financial Stocks to Buy That Haven't Had a Losing Year Since 2022",
+   "url": "https://finnhub.io/api/news?id=c31c69ad91be009551012999096cea433ec9cb3b254df86ec2bcbf56d5025021",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:24+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 132,
+   "story": "2026-12-30:89",
+   "feed": "XLY",
+   "title": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
+   "url": "https://finnhub.io/api/news?id=330a20ded867e97feeb2cc1c4fdce3e8a33a36754adaf05d04635335ffeb3449",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:28+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "XLY",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 133,
+   "story": "2026-12-30:97",
+   "feed": "market",
+   "title": "Gold steadies as firm dollar limits upside - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T11:29+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLB",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 134,
+   "story": "2026-12-30:98",
+   "feed": "nvda",
+   "title": "This Week In AI Chips - Sangrix Invests Millions to Enhance AI Infrastructure Strategy",
+   "url": "https://finnhub.io/api/news?id=6f852c47473d0157b8ee38949612b82d2c0726e0d1d8b4261e7b8fcfd625de21",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:37+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "credit",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 135,
+   "story": "2026-12-30:99",
+   "feed": "XLF",
+   "title": "Bank Stocks\u2019 Selloff Is the Best Buying Opportunity Since 2023, per Baird. Time to Buy JPMorgan?",
+   "url": "https://finnhub.io/api/news?id=7085c87256147de6ddf2ba3bd4ef75cecfd592921232128fb31928da45203b53",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:37+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "rates",
+    "sectors": [
+     {
+      "line": "XLF",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "rehash",
+    "confidence": "medium",
+    "kind": "opinion"
+   }
+  },
+  {
+   "id": 136,
+   "story": "2026-12-30:100",
+   "feed": "SMH",
+   "title": "What Next For Astera Labs Stock After The Drop?",
+   "url": "https://finnhub.io/api/news?id=58278d3ff049ea2cf7a7053ddc1cc0fba43a17625f1072193fc7fae6771c472b",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:50+00:00",
+   "tags": {
+    "macro": "negative",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "negative",
+      "strength": 2
+     }
+    ],
+    "novelty": "new",
+    "confidence": "high",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 137,
+   "story": "2026-12-30:101",
+   "feed": "XLRE",
+   "title": "Form 8.3",
+   "url": "https://finnhub.io/api/news?id=e2ee331258204f4d77a068fe26da28ef610f1b65409b24603ad6d08b475393e0",
+   "source": "Yahoo",
+   "published": "2026-12-30T11:54+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 138,
+   "story": "2026-12-30:104",
+   "feed": "market",
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "source": "CNBC",
+   "published": "2026-12-30T12:00+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 139,
+   "story": "2026-12-30:102",
+   "feed": "XLF",
+   "title": "Pulse Biosciences to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://finnhub.io/api/news?id=cac3db8f7dbc0388a0eee030e38d36a54cc48c86333f476aebce567ffd691d71",
+   "source": "Yahoo",
+   "published": "2026-12-30T12:00+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [
+     {
+      "line": "XLV",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "medium",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 140,
+   "story": "2026-12-30:103",
+   "feed": "XLY",
+   "title": "Anonymous proof claims part of math's grand unified theory",
+   "url": "https://finnhub.io/api/news?id=c92410f5d65a0628de8a271fd749f16d00f965e5108e0e11b44cec1a8aaabb2f",
+   "source": "Yahoo",
+   "published": "2026-12-30T12:00+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "other",
+    "sectors": [],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 141,
+   "story": "2026-12-30:105",
+   "feed": "market",
+   "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T12:30+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "geopolitics",
+    "sectors": [
+     {
+      "line": "XLE",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "report"
+   }
+  },
+  {
+   "id": 142,
+   "story": "2026-12-30:106",
+   "feed": "XLY",
+   "title": "AI Earnings Put the Trade's Split Leadership to the Test",
+   "url": "https://finnhub.io/api/news?id=b9265ca8db6153e02a938184d0618c9eb43d88b8150709fbedfc05e627e6aff6",
+   "source": "ChartMill",
+   "published": "2026-12-30T13:05+00:00",
+   "tags": {
+    "macro": "neutral",
+    "channel": "earnings",
+    "sectors": [
+     {
+      "line": "SMH",
+      "direction": "positive",
+      "strength": 1
+     }
+    ],
+    "novelty": "new",
+    "confidence": "low",
+    "kind": "opinion"
+   }
+  }
+ ]
+}

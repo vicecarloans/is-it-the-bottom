@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-29",
- "generated_at": "2026-12-29T21:51:50+00:00",
+ "as_of": "2026-12-30",
+ "generated_at": "2026-12-30T13:52:08+00:00",
  "verdict": "No panic, no bottom to call",
  "count": 2,
  "total": 5,
@@ -21,13 +21,13 @@
    "quote": "After Mr. Huang\u2019s reinstatement as the Company\u2019s President and Chief Executive Officer, the Committee determined, and Mr. Huang agreed, to reduce his annual base salary to $1 (after deductions for amounts necessary to cover employee benefit contributions), and that he will not participate in any cash incentive plan, through the end of the Company\u2019s fiscal year 2028, or Fiscal 2028, nor receive any new equity awards during the Fiscal 2028 annual executive compensation process expected in March 2027.",
    "accession": "0001045810-26-000100"
   },
-  "trading_days_since": 14,
+  "trading_days_since": 15,
   "window_trading_days": 30,
   "watch": {
    "note": "Headline 46 says \"Jensen Huang Is Back,\" and headline 52 reports President Trump defending backing Huang's return as Nvidia's CEO, so these reports say he has returned or may return as CEO.",
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-28",
-   "days_since_seen": 1
+   "days_since_seen": 2
   },
   "lifted_verdict": false
  },
@@ -39,62 +39,32 @@
   "data_date": "2026-12-28"
  },
  "digest": {
-  "summary": "The headlines provided do not explain why US stocks moved on 2026-12-29. Most are geopolitical stories (US strikes on Cuba and reactions, Gulf tanker attacks, oil prices dipping), along with company and sector pieces on Nvidia, Broadcom and Amazon. The S&P 500 sits 5.2% below its one-year high, and the leading sector fund XLC is 5.7 points ahead of SPY, but no headline states the cause of that lead. No Federal Reserve headline addresses monetary policy directly.",
+  "summary": "US stocks were lower on December 29, with the S&P 500 about 5.2% below its one-year high. ChartMill reports Alphabet disclosed a hack of its Gemini code, Micron fell for a seventh session, and a weak Treasury auction pushed yields up. Cybersecurity and Moderna shares moved the other way. Headlines on the dollar near a 22-month high and Fed minutes ahead also framed the day's cautious tone.",
   "fed_tone": "unclear",
-  "fed_note": "The Fed headlines cover bank capital requirements, Community Reinvestment Act thresholds and enforcement actions, none of which speak to the policy outlook.",
-  "sector_note": "",
+  "fed_note": "Headlines say markets were waiting on Fed minutes and a firm dollar, but they do not state a clear direction for Fed policy.",
+  "sector_note": "The headlines do not say why XLC is holding up.",
   "systemic_flag": false,
   "systemic_event": "",
   "huang_return_reported": false,
   "huang_note": "",
   "sources": [
    {
-    "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
+    "title": "World stocks, dollar steady ahead of Fed minutes - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
     "source": "Reuters",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    {
-    "title": "Oil prices dip despite Gulf tanker attacks - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+    "title": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
     "source": "Reuters",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
    },
    {
-    "title": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
-    "source": "Reuters",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "UN Security Council holds emergency meeting after US strikes on Cuba - as it happened - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEIxYi1RcjlWRUg0TWZ5QUVBZWtMOWZWa2dEZXZaTWx0YU9BejZhc0N1WlFNM00wbzdacGxXcG1qWjJadEZYZGxFSkhzQ1dYMFBiRjVTTnVRSzc1b2gya3MzZ3l5QXBTV2V5NldnQkt6UWxKUFIyVUFPdUpncHdMZmlkMHJ0NVBkaHhmN0R5VHc4OUltck1YUmpDS1RHb3laYlE0YU1sUGt0YlRsS1VWTQ?oc=5",
-    "source": "Reuters",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Our top 10 things to watch in the stock market Tuesday",
-    "url": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-    "source": "CNBC",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-    "url": "https://finnhub.io/api/news?id=75b8add8e9bd4a6fa1334f529c68786a8eabd649d9db2f6c6efc36f3165f682a",
-    "source": "Yahoo",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Jensen Huang\u2019s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
-    "url": "https://finnhub.io/api/news?id=a61fda9f0bcb57f446c24554a8b1a1866b0871bc765d2846ca6f64adab4a44ce",
-    "source": "Yahoo",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-    "source": "Federal Reserve",
-    "date": "2026-12-21"
+    "title": "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
+    "url": "https://finnhub.io/api/news?id=137b794b5498ae9d03f45dc452f2bb44c8fa280913db1cb9fdc1b10256b64bee",
+    "source": "ChartMill",
+    "date": "2026-12-30"
    }
   ]
  },
@@ -105,16 +75,12 @@
    "met": false,
    "value": "15.6",
    "threshold": "closed above 30 in the last 10 trading days",
-   "data_date": "2026-12-29",
-   "detail": "10-day peak 25.4 on 2026-12-15",
+   "data_date": "2026-12-30",
+   "detail": "10-day peak 23.8 on 2026-12-16",
    "stale": false,
    "spark": {
     "label": "VIX close",
     "points": [
-     [
-      "2026-07-06",
-      15.57
-     ],
      [
       "2026-07-07",
       16.13
@@ -614,6 +580,10 @@
      [
       "2026-12-29",
       15.55
+     ],
+     [
+      "2026-12-30",
+      15.59
      ]
     ],
     "threshold": 30.0
@@ -1505,7 +1475,7 @@
      ],
      [
       "2026-07-08",
-      -2.3067
+      -2.3068
      ],
      [
       "2026-07-09",
@@ -1705,7 +1675,7 @@
      ],
      [
       "2026-09-17",
-      1.5089
+      1.5088
      ],
      [
       "2026-09-18",
@@ -2959,7 +2929,7 @@
   ],
   [
    "2025-09-04",
-   638.34,
+   638.33,
    0.0
   ],
   [
@@ -3249,7 +3219,7 @@
   ],
   [
    "2025-11-25",
-   665.64,
+   665.65,
    -1.8
   ],
   [
@@ -4619,84 +4589,84 @@
   ]
  ],
  "errors": {},
- "session": "after_close",
+ "session": "before_open",
  "news_scores": {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "window_days": 20,
   "macro": {
    "name": "Market overall",
-   "score": -14.32,
+   "score": -16.82,
    "tone": "strongly negative",
-   "stories": 467,
+   "stories": 447,
    "reactions": {
-    "confirmed": 159,
-    "faded": 125,
-    "muted": 183,
-    "pending": 0
+    "confirmed": 156,
+    "faded": 124,
+    "muted": 151,
+    "pending": 16
    },
    "top": [
     {
      "kind": "report",
-     "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-     "url": "https://finnhub.io/api/news?id=ed0247875ed8911f869046049a3e24ef5c9f889d14651e3acf40af14cabdcbdc",
+     "title": "What Next For Astera Labs Stock After The Drop?",
+     "url": "https://finnhub.io/api/news?id=58278d3ff049ea2cf7a7053ddc1cc0fba43a17625f1072193fc7fae6771c472b",
      "source": "Yahoo",
-     "published": "2026-12-28T18:15+00:00",
+     "published": "2026-12-30T11:50+00:00",
      "headlines": 1,
      "direction": "negative",
-     "channel": "geopolitics",
-     "points": -0.79,
-     "reaction": "muted",
-     "change": -0.22
+     "channel": "earnings",
+     "points": -1.0,
+     "reaction": "pending",
+     "change": null
     },
     {
      "kind": "report",
-     "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia \u2018Counted Every One\u2019 of Its GPUs",
-     "url": "https://finnhub.io/api/news?id=c40c4f2e1a3ff54ec55a1f348ab68798dcc019e41671d0a2ee3d6c7651c913f1",
+     "title": "Trump: \u201cAlmost All Chips Are Made in China (Taiwan!).\u201d Here\u2019s the Downside Scenario for TSMC and Nvidia",
+     "url": "https://finnhub.io/api/news?id=defa140093ed58ff9caa9b78b2e5dcc44c82160548d366961d7c77c4e1c856f2",
      "source": "Yahoo",
-     "published": "2026-12-28T19:00+00:00",
+     "published": "2026-12-29T21:48+00:00",
      "headlines": 1,
      "direction": "negative",
      "channel": "geopolitics",
-     "points": -0.79,
-     "reaction": "muted",
-     "change": -0.22
-    },
-    {
-     "kind": "report",
-     "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-29T07:03+00:00",
-     "headlines": 2,
-     "direction": "negative",
-     "channel": "other",
      "points": -0.75,
-     "reaction": "muted",
-     "change": -0.31
+     "reaction": "pending",
+     "change": null
+    },
+    {
+     "kind": "report",
+     "title": "German police suspect blast that killed eight was deliberate - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-30T07:34+00:00",
+     "headlines": 1,
+     "direction": "negative",
+     "channel": "geopolitics",
+     "points": -0.75,
+     "reaction": "pending",
+     "change": null
     }
    ],
    "channels": {
-    "geopolitics": -19.02,
-    "growth": 6.2,
-    "earnings": 3.73,
-    "policy": -2.27,
-    "rates": -2.11,
-    "other": 1.85,
-    "credit": -1.81,
-    "inflation": -0.89
+    "geopolitics": -18.72,
+    "growth": 4.89,
+    "earnings": 3.62,
+    "rates": -2.54,
+    "policy": -1.8,
+    "credit": -1.44,
+    "inflation": -0.7,
+    "other": -0.12
    }
   },
   "lines": {
    "XLK": {
     "name": "Technology",
-    "score": -5.99,
+    "score": -4.46,
     "tone": "strongly negative",
-    "stories": 287,
+    "stories": 277,
     "reactions": {
-     "confirmed": 82,
-     "faded": 71,
+     "confirmed": 75,
+     "faded": 58,
      "muted": 134,
-     "pending": 0
+     "pending": 10
     },
     "top": [
      {
@@ -4708,7 +4678,7 @@
       "headlines": 1,
       "direction": "negative",
       "strength": 2,
-      "points": -1.59,
+      "points": -1.26,
       "reaction": "muted",
       "change": 0.09
      },
@@ -4721,22 +4691,22 @@
       "headlines": 2,
       "direction": "negative",
       "strength": 2,
-      "points": -0.94,
+      "points": -0.75,
       "reaction": "muted",
       "change": -0.34
      },
      {
       "kind": "report",
-      "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia \u2018Counted Every One\u2019 of Its GPUs",
-      "url": "https://finnhub.io/api/news?id=c40c4f2e1a3ff54ec55a1f348ab68798dcc019e41671d0a2ee3d6c7651c913f1",
+      "title": "Trump: \u201cAlmost All Chips Are Made in China (Taiwan!).\u201d Here\u2019s the Downside Scenario for TSMC and Nvidia",
+      "url": "https://finnhub.io/api/news?id=defa140093ed58ff9caa9b78b2e5dcc44c82160548d366961d7c77c4e1c856f2",
       "source": "Yahoo",
-      "published": "2026-12-28T19:00+00:00",
+      "published": "2026-12-29T21:48+00:00",
       "headlines": 1,
       "direction": "negative",
       "strength": 1,
-      "points": -0.79,
-      "reaction": "muted",
-      "change": 0.09
+      "points": -0.75,
+      "reaction": "pending",
+      "change": null
      }
     ],
     "excess_pct": 2.12,
@@ -4744,14 +4714,14 @@
    },
    "XLF": {
     "name": "Financials",
-    "score": 3.8,
+    "score": 2.02,
     "tone": "positive",
-    "stories": 65,
+    "stories": 66,
     "reactions": {
      "confirmed": 11,
      "faded": 4,
-     "muted": 50,
-     "pending": 0
+     "muted": 46,
+     "pending": 5
     },
     "top": [
      {
@@ -4763,7 +4733,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 1.19,
+      "points": 0.94,
       "reaction": "muted",
       "change": 0.01
      },
@@ -4776,7 +4746,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
-      "points": 0.75,
+      "points": 0.6,
       "reaction": "muted",
       "change": 0.29
      },
@@ -4789,7 +4759,7 @@
       "headlines": 2,
       "direction": "positive",
       "strength": 1,
-      "points": 0.6,
+      "points": 0.47,
       "reaction": "muted",
       "change": 0.01
      }
@@ -4799,14 +4769,14 @@
    },
    "XLE": {
     "name": "Energy",
-    "score": 21.82,
+    "score": 19.79,
     "tone": "strongly positive",
-    "stories": 123,
+    "stories": 125,
     "reactions": {
      "confirmed": 61,
      "faded": 33,
-     "muted": 29,
-     "pending": 0
+     "muted": 24,
+     "pending": 7
     },
     "top": [
      {
@@ -4818,7 +4788,7 @@
       "headlines": 2,
       "direction": "positive",
       "strength": 2,
-      "points": 1.5,
+      "points": 1.19,
       "reaction": "confirmed",
       "change": 1.61
      },
@@ -4831,7 +4801,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 1.26,
+      "points": 1.0,
       "reaction": "muted",
       "change": 0.09
      },
@@ -4844,7 +4814,7 @@
       "headlines": 2,
       "direction": "positive",
       "strength": 2,
-      "points": 0.94,
+      "points": 0.75,
       "reaction": "muted",
       "change": 0.09
      }
@@ -4854,14 +4824,14 @@
    },
    "XLV": {
     "name": "Health care",
-    "score": 3.1,
-    "tone": "positive",
-    "stories": 66,
+    "score": 4.65,
+    "tone": "strongly positive",
+    "stories": 71,
     "reactions": {
-     "confirmed": 16,
-     "faded": 26,
+     "confirmed": 17,
+     "faded": 23,
      "muted": 24,
-     "pending": 0
+     "pending": 7
     },
     "top": [
      {
@@ -4873,35 +4843,35 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 1.59,
+      "points": 1.26,
       "reaction": "muted",
       "change": 0.15
      },
      {
       "kind": "report",
-      "title": "AbbVie licenses China\u2019s Raynovent obesity assets in $2.2bn deal",
-      "url": "https://finnhub.io/api/news?id=4f396eef67224854e982ee5382ae8692e111747dcee7f0915cfafb3b9b330af3",
-      "source": "Yahoo",
-      "published": "2026-12-21T17:47+00:00",
-      "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 0.63,
-      "reaction": "muted",
-      "change": -0.15
-     },
-     {
-      "kind": "report",
-      "title": "UnitedHealthcare and Jefferson Health renew relationship with multi-year agreement that expands access to care across Pennsylvania",
-      "url": "https://finnhub.io/api/news?id=308f4480f0b54ac14b5c88cd19b918497ec8c57f79ace5200023aa3312fd34a7",
-      "source": "Yahoo",
-      "published": "2026-12-24T17:28+00:00",
+      "title": "Stock Market Today: Alphabet Hack (GOOGL), Micron Slide (MU) and a Death Cross (SPY) Weigh on Wall Street",
+      "url": "https://finnhub.io/api/news?id=137b794b5498ae9d03f45dc452f2bb44c8fa280913db1cb9fdc1b10256b64bee",
+      "source": "ChartMill",
+      "published": "2026-12-30T10:52+00:00",
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
-      "points": 0.63,
-      "reaction": "muted",
-      "change": 0.17
+      "points": 0.75,
+      "reaction": "pending",
+      "change": null
+     },
+     {
+      "kind": "report",
+      "title": "Pulse Biosciences to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+      "url": "https://finnhub.io/api/news?id=cac3db8f7dbc0388a0eee030e38d36a54cc48c86333f476aebce567ffd691d71",
+      "source": "Yahoo",
+      "published": "2026-12-30T12:00+00:00",
+      "headlines": 1,
+      "direction": "positive",
+      "strength": 1,
+      "points": 0.75,
+      "reaction": "pending",
+      "change": null
      }
     ],
     "excess_pct": -1.25,
@@ -4909,54 +4879,54 @@
    },
    "XLY": {
     "name": "Consumer discretionary",
-    "score": 0.55,
+    "score": -0.0,
     "tone": "mixed or quiet",
-    "stories": 85,
+    "stories": 86,
     "reactions": {
-     "confirmed": 20,
-     "faded": 32,
+     "confirmed": 18,
+     "faded": 30,
      "muted": 33,
-     "pending": 0
+     "pending": 5
     },
     "top": [
      {
       "kind": "report",
-      "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
-      "url": "https://finnhub.io/api/news?id=597cc7fcdcfc86145585e55aa5f540ec64cadafc97368df3947f4776fd7d054e",
-      "source": "Yahoo",
-      "published": "2026-12-22T17:36+00:00",
+      "title": "Hyundai, Kia reach $80 million multistate settlement over engine fires - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdjZxVjIwTTZVaUJIOFJabEtGTzNlV19LR2t4WEFKbjN0VjBkLW9fVzA3S0E4N0xESXo4eEpiaTlXcm1kR1lFdlJXckxRNHdMREZRVVBobVItSzljUzQyYW8yOWZPX0c5MlNqM2JiaWxBUGg2WEN3SFpvbUNrWmJFX3Z4SkJBV1I4ME8xYmNhb09tcm5lVV9CSUl5UDZvVGF4VUZ1dkNLUkllUzZoMFFVekNnSzYtRVJtSnc0X2pB?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-30T00:23+00:00",
       "headlines": 1,
-      "direction": "positive",
-      "strength": 2,
-      "points": 0.6,
-      "reaction": "confirmed",
-      "change": 0.84
+      "direction": "negative",
+      "strength": 1,
+      "points": -0.75,
+      "reaction": "pending",
+      "change": null
      },
      {
       "kind": "report",
-      "title": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-      "url": "https://finnhub.io/api/news?id=057ba0561328c85ec5903a6055fb7626c85800a0be8d6d707d0c4303332b27d5",
-      "source": "Yahoo",
-      "published": "2026-12-24T17:27+00:00",
-      "headlines": 1,
-      "direction": "positive",
+      "title": "Nissan to recall more than 196,000 US vehicles over rearview camera glitch, NHTSA says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNm4wUnJiWThVUXlzelNJaUgzUGJBbzZ5NUEzTjB0cHFoR2pHOXNNTmFTYXF3V0wyNEFhcjJqaF8wZzRLZEJSdGRIcld1c05iYUs5MDhvMnZjUWhNYmIxeWdtWGkySlVuNDNTSURyQ3pHQ3lIVE1QdmtpYi10Rk1abU1HdjhtNGI2LVhFVFk0eUNfQk0yWlBZV3M2NjFLdHp6YkhyVFh5VVBoajRQcEstSGZrR1dGR1Y3NHpN?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-29T08:26+00:00",
+      "headlines": 2,
+      "direction": "negative",
       "strength": 1,
-      "points": 0.47,
+      "points": -0.6,
       "reaction": "muted",
-      "change": -0.26
+      "change": 0.24
      },
      {
       "kind": "report",
-      "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
-      "url": "https://finnhub.io/api/news?id=411744629f11baf7ae9633741db5b59078994a8a9a8de41e81361aeb953b6f58",
-      "source": "Yahoo",
-      "published": "2026-12-24T17:38+00:00",
+      "title": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFV1VnJHWUI0eW1BRTkweHkxcmowMVpsQ3FmVmJwUmU0TWc3R0JlcDhFeFdXREpzLXhoOHdHRGhBODRrS3VxMjV3eW5wcXFlX3ZYNkMxc2o5bGRSWjA5WnI5LTFvRGx4ZzdwVWJCUGpJZUhhZEVxVDlRN29qSnBXNk5adGU0a3NaWXp2VTFXcnhhVnFvNHJrS056cTlIcTlWYTBBWU9Bdw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-28T13:00+00:00",
       "headlines": 1,
-      "direction": "positive",
+      "direction": "negative",
       "strength": 1,
-      "points": 0.47,
+      "points": -0.47,
       "reaction": "muted",
-      "change": -0.26
+      "change": -0.2
      }
     ],
     "excess_pct": -2.11,
@@ -4964,14 +4934,14 @@
    },
    "XLP": {
     "name": "Consumer staples",
-    "score": 3.51,
+    "score": 2.71,
     "tone": "positive",
-    "stories": 47,
+    "stories": 46,
     "reactions": {
-     "confirmed": 19,
-     "faded": 18,
+     "confirmed": 18,
+     "faded": 16,
      "muted": 10,
-     "pending": 0
+     "pending": 2
     },
     "top": [
      {
@@ -4983,7 +4953,7 @@
       "headlines": 2,
       "direction": "positive",
       "strength": 2,
-      "points": 0.6,
+      "points": 0.47,
       "reaction": "confirmed",
       "change": 1.18
      },
@@ -4996,7 +4966,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
-      "points": 0.6,
+      "points": 0.47,
       "reaction": "confirmed",
       "change": 0.54
      },
@@ -5009,7 +4979,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
-      "points": 0.5,
+      "points": 0.4,
       "reaction": "muted",
       "change": 0.26
      }
@@ -5019,14 +4989,14 @@
    },
    "XLI": {
     "name": "Industrials",
-    "score": 0.93,
+    "score": 0.91,
     "tone": "mixed or quiet",
-    "stories": 101,
+    "stories": 97,
     "reactions": {
-     "confirmed": 20,
-     "faded": 30,
+     "confirmed": 15,
+     "faded": 28,
      "muted": 51,
-     "pending": 0
+     "pending": 3
     },
     "top": [
      {
@@ -5038,7 +5008,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 1.0,
+      "points": 0.79,
       "reaction": "muted",
       "change": 0.49
      },
@@ -5051,7 +5021,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 0.63,
+      "points": 0.5,
       "reaction": "muted",
       "change": 0.23
      },
@@ -5064,7 +5034,7 @@
       "headlines": 3,
       "direction": "positive",
       "strength": 1,
-      "points": 0.63,
+      "points": 0.5,
       "reaction": "muted",
       "change": -0.14
      }
@@ -5074,16 +5044,29 @@
    },
    "XLB": {
     "name": "Materials",
-    "score": -1.15,
+    "score": -1.14,
     "tone": "mixed or quiet",
-    "stories": 22,
+    "stories": 23,
     "reactions": {
-     "confirmed": 6,
+     "confirmed": 5,
      "faded": 4,
      "muted": 12,
-     "pending": 0
+     "pending": 2
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-30T10:26+00:00",
+      "headlines": 1,
+      "direction": "negative",
+      "strength": 1,
+      "points": -0.75,
+      "reaction": "pending",
+      "change": null
+     },
      {
       "kind": "report",
       "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
@@ -5093,7 +5076,7 @@
       "headlines": 2,
       "direction": "negative",
       "strength": 1,
-      "points": -0.47,
+      "points": -0.38,
       "reaction": "muted",
       "change": 0.06
      },
@@ -5106,20 +5089,7 @@
       "headlines": 1,
       "direction": "negative",
       "strength": 1,
-      "points": -0.38,
-      "reaction": "muted",
-      "change": 0.07
-     },
-     {
-      "kind": "report",
-      "title": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-23T12:21+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 1,
-      "points": -0.38,
+      "points": -0.3,
       "reaction": "muted",
       "change": 0.07
      }
@@ -5129,13 +5099,13 @@
    },
    "XLU": {
     "name": "Utilities",
-    "score": 4.54,
-    "tone": "strongly positive",
-    "stories": 64,
+    "score": 3.55,
+    "tone": "positive",
+    "stories": 59,
     "reactions": {
-     "confirmed": 15,
-     "faded": 20,
-     "muted": 29,
+     "confirmed": 14,
+     "faded": 18,
+     "muted": 27,
      "pending": 0
     },
     "top": [
@@ -5148,7 +5118,7 @@
       "headlines": 2,
       "direction": "positive",
       "strength": 1,
-      "points": 0.63,
+      "points": 0.5,
       "reaction": "muted",
       "change": -0.0
      },
@@ -5161,7 +5131,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 0.6,
+      "points": 0.47,
       "reaction": "confirmed",
       "change": 0.96
      },
@@ -5174,7 +5144,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 1,
-      "points": 0.6,
+      "points": 0.47,
       "reaction": "muted",
       "change": 0.09
      }
@@ -5184,12 +5154,12 @@
    },
    "XLRE": {
     "name": "Real estate",
-    "score": -0.64,
+    "score": -0.54,
     "tone": "mixed or quiet",
-    "stories": 38,
+    "stories": 36,
     "reactions": {
      "confirmed": 10,
-     "faded": 10,
+     "faded": 8,
      "muted": 18,
      "pending": 0
     },
@@ -5203,7 +5173,7 @@
       "headlines": 1,
       "direction": "negative",
       "strength": 2,
-      "points": -1.19,
+      "points": -0.94,
       "reaction": "muted",
       "change": 0.25
      },
@@ -5216,7 +5186,7 @@
       "headlines": 2,
       "direction": "negative",
       "strength": 2,
-      "points": -0.75,
+      "points": -0.6,
       "reaction": "muted",
       "change": 0.12
      },
@@ -5229,7 +5199,7 @@
       "headlines": 2,
       "direction": "negative",
       "strength": 2,
-      "points": -0.47,
+      "points": -0.38,
       "reaction": "muted",
       "change": -0.41
      }
@@ -5239,14 +5209,14 @@
    },
    "XLC": {
     "name": "Communication services",
-    "score": 2.43,
+    "score": 1.73,
     "tone": "positive",
     "stories": 61,
     "reactions": {
-     "confirmed": 20,
+     "confirmed": 17,
      "faded": 21,
      "muted": 20,
-     "pending": 0
+     "pending": 3
     },
     "top": [
      {
@@ -5258,7 +5228,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 1.26,
+      "points": 1.0,
       "reaction": "muted",
       "change": 0.42
      },
@@ -5271,7 +5241,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 0.75,
+      "points": 0.6,
       "reaction": "muted",
       "change": -0.45
      },
@@ -5284,7 +5254,7 @@
       "headlines": 1,
       "direction": "positive",
       "strength": 2,
-      "points": 0.63,
+      "points": 0.5,
       "reaction": "confirmed",
       "change": 0.85
      }
@@ -5294,16 +5264,29 @@
    },
    "SMH": {
     "name": "Semiconductors",
-    "score": -12.49,
+    "score": -10.53,
     "tone": "strongly negative",
-    "stories": 284,
+    "stories": 280,
     "reactions": {
-     "confirmed": 131,
-     "faded": 137,
+     "confirmed": 119,
+     "faded": 128,
      "muted": 16,
-     "pending": 0
+     "pending": 17
     },
     "top": [
+     {
+      "kind": "report",
+      "title": "What Next For Astera Labs Stock After The Drop?",
+      "url": "https://finnhub.io/api/news?id=58278d3ff049ea2cf7a7053ddc1cc0fba43a17625f1072193fc7fae6771c472b",
+      "source": "Yahoo",
+      "published": "2026-12-30T11:50+00:00",
+      "headlines": 1,
+      "direction": "negative",
+      "strength": 2,
+      "points": -2.0,
+      "reaction": "pending",
+      "change": null
+     },
      {
       "kind": "report",
       "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
@@ -5313,50 +5296,37 @@
       "headlines": 1,
       "direction": "negative",
       "strength": 3,
-      "points": -2.38,
+      "points": -1.89,
       "reaction": "faded",
       "change": 0.94
      },
      {
       "kind": "report",
-      "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia \u2018Counted Every One\u2019 of Its GPUs",
-      "url": "https://finnhub.io/api/news?id=c40c4f2e1a3ff54ec55a1f348ab68798dcc019e41671d0a2ee3d6c7651c913f1",
+      "title": "Trump: \u201cAlmost All Chips Are Made in China (Taiwan!).\u201d Here\u2019s the Downside Scenario for TSMC and Nvidia",
+      "url": "https://finnhub.io/api/news?id=defa140093ed58ff9caa9b78b2e5dcc44c82160548d366961d7c77c4e1c856f2",
       "source": "Yahoo",
-      "published": "2026-12-28T19:00+00:00",
-      "headlines": 1,
-      "direction": "negative",
-      "strength": 2,
-      "points": -1.59,
-      "reaction": "faded",
-      "change": 0.94
-     },
-     {
-      "kind": "report",
-      "title": "Forget Nvidia: Boeing Has More to Lose From China\u2019s Answer to the Chip Law",
-      "url": "https://finnhub.io/api/news?id=e298be09bbfff7e23c96d41b13de4330e441b960305c45e5a00ff5d8bc1d99da",
-      "source": "Yahoo",
-      "published": "2026-12-29T18:36+00:00",
+      "published": "2026-12-29T21:48+00:00",
       "headlines": 1,
       "direction": "negative",
       "strength": 2,
       "points": -1.5,
-      "reaction": "confirmed",
-      "change": -1.42
+      "reaction": "pending",
+      "change": null
      }
     ],
-    "excess_pct": -1.68,
+    "excess_pct": -1.64,
     "divergence": null
    },
    "LAZR": {
     "name": "Photonics",
-    "score": -2.35,
+    "score": -2.07,
     "tone": "negative",
-    "stories": 42,
+    "stories": 41,
     "reactions": {
-     "confirmed": 23,
+     "confirmed": 21,
      "faded": 19,
      "muted": 0,
-     "pending": 0
+     "pending": 1
     },
     "top": [
      {
@@ -5368,7 +5338,7 @@
       "headlines": 3,
       "direction": "negative",
       "strength": 3,
-      "points": -1.19,
+      "points": -0.94,
       "reaction": "confirmed",
       "change": -7.3
      },
@@ -5381,7 +5351,7 @@
       "headlines": 4,
       "direction": "negative",
       "strength": 3,
-      "points": -1.19,
+      "points": -0.94,
       "reaction": "confirmed",
       "change": -7.3
      },
@@ -5394,7 +5364,7 @@
       "headlines": 1,
       "direction": "negative",
       "strength": 2,
-      "points": -0.75,
+      "points": -0.6,
       "reaction": "faded",
       "change": 3.37
      }
