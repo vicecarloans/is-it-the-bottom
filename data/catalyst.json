@@ -35,8 +35,8 @@
   "accession": "0001045810-26-000100"
  },
  "watch": {
-  "note": "Headline 46 says \"Jensen Huang Is Back,\" and headline 52 reports President Trump defending backing Huang's return as Nvidia's CEO, so these reports say he has returned or may return as CEO.",
+  "note": "Headlines say Jensen Huang returned as Nvidia CEO and later gave back shares, and another headline says his CEO role has resigned or that he may be ousted; the reports conflict, so the status is unclear from these headlines.",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-31"
  }
 }
