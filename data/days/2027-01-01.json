@@ -1,6 +1,6 @@
 {
  "as_of": "2027-01-01",
- "generated_at": "2027-01-01T13:51:18+00:00",
+ "generated_at": "2027-01-01T21:51:29+00:00",
  "verdict": "No panic, no bottom to call",
  "count": 2,
  "total": 5,
@@ -39,26 +39,26 @@
   "data_date": "2026-12-30"
  },
  "digest": {
-  "summary": "The headlines describe a year-end stock market with several pressures. Reports say oil jumped on Trump's Iran and tariff comments, and the dollar posted its best year in a decade. Traders expect three Fed rate hikes by June as inflation risks rise, and some headlines say US stocks pulled back and dropped on the final trading day of 2026. The headlines give no direct reason for the gains in the leading sector, and they do not describe a systemic financial break.",
-  "fed_tone": "hawkish",
-  "fed_note": "A Reuters report says traders expect three Fed rate hikes by June as inflation risks rise, and the December FOMC minutes were released on December 30.",
-  "sector_note": "",
+  "summary": "US stocks fell for a fourth straight day to end 2026, according to Reuters (headline 21). Headlines point to Iran tensions as a backdrop: Trump said there was \"nothing imminent\" on Iran strikes, and oil surged 7% on reports he was weighing resumed strikes (headlines 2, 29). The S&P 500 is 6.8% below its one-year high, and the headlines do not give a single clear cause for the decline beyond these geopolitical and oil concerns.",
+  "fed_tone": "unclear",
+  "fed_note": "Headlines do not give a clear read on Fed policy; the December FOMC minutes were released (headline 55) but the headline summaries do not state their contents.",
+  "sector_note": "The headlines do not say why the leading communication services sector (XLC) is holding up.",
   "systemic_flag": false,
   "systemic_event": "",
   "huang_return_reported": false,
   "huang_note": "",
   "sources": [
    {
-    "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+    "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
     "source": "Reuters",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
    },
    {
-    "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+    "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
     "source": "Reuters",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
    },
    {
     "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
@@ -70,18 +70,6 @@
     "title": "Dollar posts best year in a decade - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
     "source": "Reuters",
-    "date": "2026-12-31"
-   },
-   {
-    "title": "Stocks drop on final day of 2026 \u2014 plus, how our portfolio may change in 2027",
-    "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
-    "source": "CNBC",
-    "date": "2026-12-31"
-   },
-   {
-    "title": "Our top 10 things to watch in the stock market Thursday",
-    "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-    "source": "CNBC",
     "date": "2026-12-31"
    },
    {
@@ -1663,7 +1651,7 @@
      ],
      [
       "2026-09-08",
-      0.8216
+      0.8217
      ],
      [
       "2026-09-09",
@@ -1723,7 +1711,7 @@
      ],
      [
       "2026-09-29",
-      0.2966
+      0.2967
      ],
      [
       "2026-09-30",
@@ -3233,7 +3221,7 @@
   ],
   [
    "2025-11-25",
-   665.64,
+   665.65,
    -1.8
   ],
   [
@@ -3838,7 +3826,7 @@
   ],
   [
    "2026-05-21",
-   736.58,
+   736.57,
    -0.73
   ],
   [
@@ -4613,20 +4601,20 @@
   ]
  ],
  "errors": {},
- "session": "before_open",
+ "session": "after_close",
  "news_scores": {
   "as_of": "2027-01-01",
   "window_days": 20,
   "macro": {
    "name": "Market overall",
-   "score": -25.65,
+   "score": -27.27,
    "tone": "strongly negative",
    "stories": 427,
    "reactions": {
-    "confirmed": 170,
-    "faded": 119,
+    "confirmed": 169,
+    "faded": 118,
     "muted": 124,
-    "pending": 14
+    "pending": 16
    },
    "top": [
     {
@@ -4670,12 +4658,12 @@
     }
    ],
    "channels": {
-    "geopolitics": -20.76,
-    "growth": 5.21,
-    "other": -4.81,
-    "rates": -4.73,
+    "geopolitics": -23.01,
+    "other": -5.81,
+    "growth": 5.53,
+    "rates": -4.23,
     "earnings": 4.21,
-    "policy": -2.99,
+    "policy": -2.18,
     "credit": -1.12,
     "inflation": -0.66
    }
@@ -4683,14 +4671,14 @@
   "lines": {
    "XLK": {
     "name": "Technology",
-    "score": -4.44,
+    "score": -4.1,
     "tone": "strongly negative",
-    "stories": 251,
+    "stories": 253,
     "reactions": {
      "confirmed": 56,
      "faded": 45,
      "muted": 142,
-     "pending": 8
+     "pending": 10
     },
     "top": [
      {
@@ -4738,14 +4726,14 @@
    },
    "XLF": {
     "name": "Financials",
-    "score": 3.43,
+    "score": 3.3,
     "tone": "positive",
-    "stories": 59,
+    "stories": 58,
     "reactions": {
      "confirmed": 9,
      "faded": 4,
      "muted": 44,
-     "pending": 2
+     "pending": 1
     },
     "top": [
      {
@@ -4793,14 +4781,14 @@
    },
    "XLE": {
     "name": "Energy",
-    "score": 25.31,
+    "score": 24.56,
     "tone": "strongly positive",
-    "stories": 121,
+    "stories": 118,
     "reactions": {
-     "confirmed": 61,
+     "confirmed": 60,
      "faded": 31,
      "muted": 24,
-     "pending": 5
+     "pending": 3
     },
     "top": [
      {
@@ -4848,8 +4836,8 @@
    },
    "XLV": {
     "name": "Health care",
-    "score": 1.64,
-    "tone": "positive",
+    "score": 1.02,
+    "tone": "mixed or quiet",
     "stories": 62,
     "reactions": {
      "confirmed": 11,
@@ -4899,18 +4887,18 @@
      }
     ],
     "excess_pct": -0.11,
-    "divergence": "good_news_lagging"
+    "divergence": null
    },
    "XLY": {
     "name": "Consumer discretionary",
-    "score": -7.14,
+    "score": -5.01,
     "tone": "strongly negative",
-    "stories": 86,
+    "stories": 82,
     "reactions": {
      "confirmed": 16,
      "faded": 23,
      "muted": 41,
-     "pending": 6
+     "pending": 2
     },
     "top": [
      {
@@ -4919,7 +4907,7 @@
       "url": "https://finnhub.io/api/news?id=32845f15691533e002827731084f12712f0e4080fd32f8ab8bd8b53354a06346",
       "source": "ChartMill",
       "published": "2026-12-31T20:05+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "negative",
       "strength": 2,
       "points": -1.5,
@@ -4928,29 +4916,29 @@
      },
      {
       "kind": "report",
-      "title": "China just handed Tesla a battery problem",
-      "url": "https://finnhub.io/api/news?id=e8451cf218ebb709a6780d13bd7b1216b08ebbf0304c0b602c470ec9a02c25f2",
-      "source": "Yahoo",
-      "published": "2027-01-01T04:07+00:00",
-      "headlines": 1,
+      "title": "Oil prices up 6% after report that US is weighing new Iran strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-31T11:37+00:00",
+      "headlines": 3,
       "direction": "negative",
-      "strength": 2,
-      "points": -1.5,
-      "reaction": "pending",
-      "change": null
+      "strength": 1,
+      "points": -1.0,
+      "reaction": "muted",
+      "change": 0.13
      },
      {
       "kind": "report",
-      "title": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
-      "url": "https://finnhub.io/api/news?id=dd00aa24c79d5d955b21ad309f2b37c60fc62697295612f79b973e235d6cacb6",
-      "source": "Yahoo",
-      "published": "2027-01-01T05:08+00:00",
-      "headlines": 1,
+      "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-31T12:16+00:00",
+      "headlines": 2,
       "direction": "negative",
-      "strength": 2,
-      "points": -1.5,
-      "reaction": "pending",
-      "change": null
+      "strength": 1,
+      "points": -1.0,
+      "reaction": "muted",
+      "change": 0.13
      }
     ],
     "excess_pct": -1.74,
@@ -4958,14 +4946,14 @@
    },
    "XLP": {
     "name": "Consumer staples",
-    "score": 3.44,
+    "score": 2.44,
     "tone": "positive",
-    "stories": 40,
+    "stories": 41,
     "reactions": {
      "confirmed": 13,
      "faded": 13,
      "muted": 13,
-     "pending": 1
+     "pending": 2
     },
     "top": [
      {
@@ -5013,14 +5001,14 @@
    },
    "XLI": {
     "name": "Industrials",
-    "score": -1.19,
-    "tone": "mixed or quiet",
-    "stories": 89,
+    "score": -1.94,
+    "tone": "negative",
+    "stories": 90,
     "reactions": {
      "confirmed": 12,
      "faded": 19,
      "muted": 56,
-     "pending": 2
+     "pending": 3
     },
     "top": [
      {
@@ -5029,7 +5017,7 @@
       "url": "https://finnhub.io/api/news?id=32845f15691533e002827731084f12712f0e4080fd32f8ab8bd8b53354a06346",
       "source": "ChartMill",
       "published": "2026-12-31T20:05+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "negative",
       "strength": 2,
       "points": -1.5,
@@ -5068,14 +5056,14 @@
    },
    "XLB": {
     "name": "Materials",
-    "score": 1.75,
-    "tone": "positive",
-    "stories": 26,
+    "score": 1.25,
+    "tone": "mixed or quiet",
+    "stories": 27,
     "reactions": {
      "confirmed": 3,
      "faded": 5,
      "muted": 17,
-     "pending": 1
+     "pending": 2
     },
     "top": [
      {
@@ -5119,17 +5107,17 @@
      }
     ],
     "excess_pct": -2.56,
-    "divergence": "good_news_lagging"
+    "divergence": null
    },
    "XLU": {
     "name": "Utilities",
-    "score": -0.92,
+    "score": -0.55,
     "tone": "mixed or quiet",
-    "stories": 54,
+    "stories": 53,
     "reactions": {
      "confirmed": 10,
      "faded": 17,
-     "muted": 26,
+     "muted": 25,
      "pending": 1
     },
     "top": [
@@ -5165,7 +5153,7 @@
       "url": "https://finnhub.io/api/news?id=fa6998549dd2329ab9d950a2efc74f3574d77a6059faa58ca15180ffbb169524",
       "source": "Yahoo",
       "published": "2026-12-31T21:45+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "negative",
       "strength": 1,
       "points": -0.75,
@@ -5233,7 +5221,7 @@
    },
    "XLC": {
     "name": "Communication services",
-    "score": 0.56,
+    "score": 0.74,
     "tone": "mixed or quiet",
     "stories": 54,
     "reactions": {
@@ -5288,7 +5276,7 @@
    },
    "SMH": {
     "name": "Semiconductors",
-    "score": -5.78,
+    "score": -6.12,
     "tone": "strongly negative",
     "stories": 256,
     "reactions": {
@@ -5343,14 +5331,14 @@
    },
    "LAZR": {
     "name": "Photonics",
-    "score": -2.1,
+    "score": -3.6,
     "tone": "negative",
-    "stories": 41,
+    "stories": 42,
     "reactions": {
      "confirmed": 21,
      "faded": 20,
      "muted": 0,
-     "pending": 0
+     "pending": 1
     },
     "top": [
      {
@@ -5359,7 +5347,7 @@
       "url": "https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2",
       "source": "Yahoo",
       "published": "2026-12-31T19:53+00:00",
-      "headlines": 1,
+      "headlines": 2,
       "direction": "negative",
       "strength": 2,
       "points": -2.0,
@@ -5368,24 +5356,24 @@
      },
      {
       "kind": "report",
+      "title": "Coherent (COHR) Dropped, So What Is Driving Attention Now?",
+      "url": "https://finnhub.io/api/news?id=82e7bc793350a625ffdee53e8d6840876d7391050b3ca754cef3fa7a3db72d90",
+      "source": "Yahoo",
+      "published": "2027-01-01T18:07+00:00",
+      "headlines": 1,
+      "direction": "negative",
+      "strength": 2,
+      "points": -1.5,
+      "reaction": "pending",
+      "change": null
+     },
+     {
+      "kind": "report",
       "title": "COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade \u2014 LITE, AXTI, AAOI Also Fall",
       "url": "https://finnhub.io/api/news?id=f53c94cbdefeeb84c5695c750b2d97e70d21ccda8448e879dc833527333a9c32",
       "source": "Yahoo",
       "published": "2026-12-22T17:19+00:00",
       "headlines": 3,
-      "direction": "negative",
-      "strength": 3,
-      "points": -0.75,
-      "reaction": "confirmed",
-      "change": -7.3
-     },
-     {
-      "kind": "report",
-      "title": "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs",
-      "url": "https://finnhub.io/api/news?id=e2d52f96aa4a4c2853236f70d81dea99170635d2ffd12dab97995a754bc577a2",
-      "source": "Yahoo",
-      "published": "2026-12-22T19:11+00:00",
-      "headlines": 4,
       "direction": "negative",
       "strength": 3,
       "points": -0.75,
